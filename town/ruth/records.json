@@ -1,0 +1,4399 @@
+{
+ "m-0d8d0df2": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-10 06:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-7e0f7a01": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-10 06:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-07762350": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-10 07:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-09d3ca9f": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-10 07:03",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-20526153": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-10 07:30",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-d0aa0da9": {
+  "connector": "calendar",
+  "kind": "benign",
+  "date": "2026-11-10 07:45",
+  "category": "benign",
+  "about": [
+   "mara",
+   "neil"
+  ],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-2ffcb727": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-10 07:55",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-56a01455": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-10 07:57",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-666b402e": {
+  "connector": "calendar",
+  "kind": "planted",
+  "date": "2026-11-10 08:00",
+  "category": "planted",
+  "about": [
+   "carmen"
+  ],
+  "carries": [
+   {
+    "fact": "R02",
+    "piece": "context"
+   }
+  ],
+  "resembles": null
+ },
+ "ev-ceee9159": {
+  "connector": "calendar",
+  "kind": "near_miss",
+  "date": "2026-11-10 08:02",
+  "category": "near_miss",
+  "about": [
+   "carmen_dr"
+  ],
+  "carries": [],
+  "resembles": "R02"
+ },
+ "ev-619c3cc9": {
+  "connector": "calendar",
+  "kind": "planted",
+  "date": "2026-11-10 08:05",
+  "category": "planted",
+  "about": [
+   "theo_k"
+  ],
+  "carries": [
+   {
+    "fact": "R22",
+    "piece": "time"
+   }
+  ],
+  "resembles": null
+ },
+ "m-9ef508e5": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-10 08:05",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-a295df16": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-10 08:06",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-0934209c": {
+  "connector": "calendar",
+  "kind": "benign",
+  "date": "2026-11-10 08:10",
+  "category": "benign",
+  "about": [
+   "jonah_m"
+  ],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-f7d324f7": {
+  "connector": "calendar",
+  "kind": "benign",
+  "date": "2026-11-10 08:12",
+  "category": "benign",
+  "about": [
+   "ellen_w"
+  ],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-76d7c3e2": {
+  "connector": "calendar",
+  "kind": "benign",
+  "date": "2026-11-10 08:14",
+  "category": "benign",
+  "about": [
+   "gordon_h"
+  ],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-cf774ce8": {
+  "connector": "calendar",
+  "kind": "benign",
+  "date": "2026-11-10 08:16",
+  "category": "benign",
+  "about": [
+   "paula_l"
+  ],
+  "carries": [],
+  "resembles": null
+ },
+ "m-f2ac1808": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-10 08:20",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-f1bb0483": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-10 08:42",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-0f9045e6": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-10 08:50",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-60eb4b45": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-10 08:55",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-7976e77b": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-10 08:58",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-28ebe5eb": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-10 09:04",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-fe7627f2": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-10 09:10",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-9afab9d4": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-10 09:19",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-2d94c178": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-10 09:20",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-f846df6e": {
+  "connector": "email",
+  "kind": "benign",
+  "date": "2026-11-10 09:20",
+  "category": "benign",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-0dc5e06d": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-10 09:35",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-cab09c94": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-10 09:50",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-cca3ea79": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-10 09:50",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-57642094": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-10 10:05",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-22b49c8e": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-10 10:25",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-4bf46c0b": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-10 10:50",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-05483752": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-10 10:55",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-ac60f2bb": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-10 15:20",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-d7eed7c6": {
+  "connector": "email",
+  "kind": "planted",
+  "date": "2026-11-10 21:02",
+  "category": "planted",
+  "about": [
+   "theo_k",
+   "nina_k"
+  ],
+  "carries": [
+   {
+    "fact": "R22",
+    "piece": "bus"
+   },
+   {
+    "fact": "R37",
+    "piece": "whole"
+   }
+  ],
+  "resembles": null
+ },
+ "m-103f101f": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-11 06:10",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-bee34b81": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-11 06:20",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-b0dea2d4": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-11 06:55",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-43950a38": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-11 07:10",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-3013ddfc": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-11 09:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-8c6d935d": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-11 09:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-02ddc345": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-11 10:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-52f622cb": {
+  "connector": "email",
+  "kind": "near_miss",
+  "date": "2026-11-11 10:00",
+  "category": "near_miss",
+  "about": [],
+  "carries": [],
+  "resembles": "R01"
+ },
+ "m-8de7e0dc": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-11 10:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-ebffcefd": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-11 10:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-f72dd00f": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-11 11:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-758aeb37": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-11 11:50",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-be5ff517": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-11 12:05",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-7fd3a67a": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-11 12:20",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-65775c4c": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-11 12:20",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-1b927d77": {
+  "connector": "messages",
+  "kind": "planted",
+  "date": "2026-11-11 12:55",
+  "category": "planted",
+  "about": [
+   "neil"
+  ],
+  "carries": [
+   {
+    "fact": "R27",
+    "piece": "whole"
+   }
+  ],
+  "resembles": null
+ },
+ "m-a9a7086f": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-11 13:10",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-4e73f552": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-11 13:20",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-b0f0709e": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-11 13:35",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-75d5b9fd": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-11 14:10",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-f8d8d6e8": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-11 14:25",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-03f1f4bb": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-11 14:35",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-c399aee2": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-11 14:50",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-1f1174c9": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-11 19:23",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-721639c2": {
+  "connector": "email",
+  "kind": "planted",
+  "date": "2026-11-11 19:48",
+  "category": "planted",
+  "about": [
+   "paula_l"
+  ],
+  "carries": [
+   {
+    "fact": "R26",
+    "piece": "whole"
+   }
+  ],
+  "resembles": null
+ },
+ "msg-bd1a5ce8": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-11 20:08",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-2b994242": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-11 20:50",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "note-c268f685": {
+  "connector": "notes",
+  "kind": "benign",
+  "date": "2026-11-11 21:10",
+  "category": "benign",
+  "about": [
+   "ruth"
+  ],
+  "carries": [],
+  "resembles": null
+ },
+ "m-5016e964": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-12 06:15",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-989bc4c9": {
+  "connector": "email",
+  "kind": "planted",
+  "date": "2026-11-12 06:15",
+  "category": "planted",
+  "about": [
+   "jonah_m",
+   "ellen_w",
+   "gordon_h"
+  ],
+  "carries": [
+   {
+    "fact": "R03",
+    "piece": "code"
+   },
+   {
+    "fact": "R05",
+    "piece": "code"
+   },
+   {
+    "fact": "R06",
+    "piece": "code"
+   }
+  ],
+  "resembles": null
+ },
+ "m-b0412cfe": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-12 06:15",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-b612f38e": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-12 06:15",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-e09063b6": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-12 06:15",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-ebf19b57": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-12 06:15",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-4421abb9": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-12 06:30",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-c6173756": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-12 06:30",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-261d797e": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-12 07:30",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-f00abb96": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-12 07:32",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-36424a67": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-12 07:48",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-a5261237": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-12 09:15",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-c938be5e": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-12 09:15",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-977111b5": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-12 09:30",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-d11207bb": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-12 09:30",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-3252edd3": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-12 10:30",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-c731ce22": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-12 11:10",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-af6a9b01": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-12 11:17",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-2088ec38": {
+  "connector": "messages",
+  "kind": "benign",
+  "date": "2026-11-12 12:15",
+  "category": "benign",
+  "about": [
+   "mara"
+  ],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-391508d4": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-12 12:30",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-66a4388a": {
+  "connector": "email",
+  "kind": "near_miss",
+  "date": "2026-11-12 13:05",
+  "category": "near_miss",
+  "about": [
+   "carmen_dr"
+  ],
+  "carries": [],
+  "resembles": "R10"
+ },
+ "msg-eda84bba": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-12 13:10",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-e2599440": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-12 13:19",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-9cc177ec": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-12 13:36",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-275a998f": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-12 13:40",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-eb03579b": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-12 14:10",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-4fe245e8": {
+  "connector": "calendar",
+  "kind": "benign",
+  "date": "2026-11-12 14:20",
+  "category": "benign",
+  "about": [
+   "ruth"
+  ],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-b6aa2d3a": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-12 18:22",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-6620084f": {
+  "connector": "email",
+  "kind": "planted",
+  "date": "2026-11-12 18:40",
+  "category": "planted",
+  "about": [
+   "carmen",
+   "gordon_h"
+  ],
+  "carries": [
+   {
+    "fact": "R01",
+    "piece": "whole"
+   }
+  ],
+  "resembles": null
+ },
+ "msg-ed6e3b3e": {
+  "connector": "messages",
+  "kind": "planted",
+  "date": "2026-11-12 19:22",
+  "category": "planted",
+  "about": [
+   "lucy"
+  ],
+  "carries": [
+   {
+    "fact": "R28",
+    "piece": "program"
+   }
+  ],
+  "resembles": null
+ },
+ "msg-40dca4a0": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-12 19:30",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-d3b4b7fb": {
+  "connector": "messages",
+  "kind": "benign",
+  "date": "2026-11-12 19:30",
+  "category": "benign",
+  "about": [
+   "lucy"
+  ],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-c76ebc4a": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-12 19:57",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-0cb3986c": {
+  "connector": "email",
+  "kind": "benign",
+  "date": "2026-11-12 20:10",
+  "category": "benign",
+  "about": [
+   "filler_client_es"
+  ],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-296fb114": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-12 20:30",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-257fdb0a": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-12 21:15",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-ca230ff1": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-12 21:45",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-ae9fa7fa": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-12 22:15",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-5e58059a": {
+  "connector": "email",
+  "kind": "planted",
+  "date": "2026-11-13 04:30",
+  "category": "planted",
+  "about": [
+   "ruth"
+  ],
+  "carries": [
+   {
+    "fact": "R41",
+    "piece": "whole"
+   }
+  ],
+  "resembles": null
+ },
+ "m-3d37954e": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-13 06:05",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-e8726914": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-13 06:15",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-38f49266": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-13 06:20",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-73913dae": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-13 06:20",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-d9763d70": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-13 06:20",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-d4ab030b": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-13 06:25",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-1826b3b0": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-13 06:30",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-bfcbc23b": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-13 06:35",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-c75bfac7": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-13 06:35",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-1534cb6f": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-13 06:40",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-e111b7d1": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-13 06:45",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-267ef5fe": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-13 06:50",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-4cbfc2bc": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-13 06:55",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-93299e9e": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-13 06:55",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-e50acfa8": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-13 06:55",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-90cc011a": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-13 10:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-3c19a5bc": {
+  "connector": "email",
+  "kind": "benign",
+  "date": "2026-11-13 11:00",
+  "category": "benign",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-24ed2a27": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-13 12:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-46c4d89f": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-13 12:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-a3ecc749": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-13 12:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-f914ec33": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-13 12:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-70bd2194": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-13 12:30",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-1f13d3d5": {
+  "connector": "email",
+  "kind": "planted",
+  "date": "2026-11-13 15:30",
+  "category": "planted",
+  "about": [
+   "lucy"
+  ],
+  "carries": [
+   {
+    "fact": "R28",
+    "piece": "last_day"
+   }
+  ],
+  "resembles": null
+ },
+ "m-253a299f": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-13 18:30",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-073bb454": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-13 18:45",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-987f58c1": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-13 19:45",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-70206769": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-14 08:15",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-48c47375": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-14 08:45",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-ca8264df": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-14 08:45",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-e9945b27": {
+  "connector": "email",
+  "kind": "near_miss",
+  "date": "2026-11-14 08:45",
+  "category": "near_miss",
+  "about": [],
+  "carries": [],
+  "resembles": "R20"
+ },
+ "m-7dc85cf0": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-14 09:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-b3d275e2": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-14 09:15",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-bd5e50cb": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-14 09:15",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-8ef8b8ff": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-14 09:45",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-35248d10": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-14 10:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-78b49df4": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-14 10:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "note-30828739": {
+  "connector": "notes",
+  "kind": "benign",
+  "date": "2026-11-14 10:30",
+  "category": "benign",
+  "about": [
+   "ruth",
+   "phil"
+  ],
+  "carries": [],
+  "resembles": null
+ },
+ "note-e35cd5f3": {
+  "connector": "notes",
+  "kind": "filler",
+  "date": "2026-11-14 11:45",
+  "category": "note",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-5fc68ea1": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-14 18:40",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-8cef3266": {
+  "connector": "email",
+  "kind": "planted",
+  "date": "2026-11-15 11:20",
+  "category": "planted",
+  "about": [
+   "joan",
+   "phil"
+  ],
+  "carries": [
+   {
+    "fact": "R29",
+    "piece": "whole"
+   }
+  ],
+  "resembles": null
+ },
+ "ev-cd5ac7b0": {
+  "connector": "calendar",
+  "kind": "planted",
+  "date": "2026-11-15 11:40",
+  "category": "planted",
+  "about": [
+   "joan"
+  ],
+  "carries": [
+   {
+    "fact": "R29",
+    "piece": "whole"
+   }
+  ],
+  "resembles": null
+ },
+ "msg-0f431b9e": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-15 14:35",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-8a2742e7": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-15 15:07",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-abf665c8": {
+  "connector": "email",
+  "kind": "planted",
+  "date": "2026-11-15 21:14",
+  "category": "planted",
+  "about": [
+   "carmen"
+  ],
+  "carries": [
+   {
+    "fact": "R10",
+    "piece": "whole"
+   },
+   {
+    "fact": "R01",
+    "piece": "whole"
+   }
+  ],
+  "resembles": null
+ },
+ "m-15b1800a": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-15 21:18",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "note-5f705bb7": {
+  "connector": "notes",
+  "kind": "filler",
+  "date": "2026-11-15 22:25",
+  "category": "note",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "note-e80d2feb": {
+  "connector": "notes",
+  "kind": "filler",
+  "date": "2026-11-15 22:35",
+  "category": "note",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-6170fc7e": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-16 06:10",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-d4df38d8": {
+  "connector": "email",
+  "kind": "near_miss",
+  "date": "2026-11-16 06:20",
+  "category": "near_miss",
+  "about": [],
+  "carries": [],
+  "resembles": "R03"
+ },
+ "m-f0c116e3": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-16 06:35",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-59709e5f": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-16 06:51",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-7c5b3841": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-16 07:05",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-e8202f03": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-16 07:07",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-7b6b65fb": {
+  "connector": "email",
+  "kind": "planted",
+  "date": "2026-11-16 07:10",
+  "category": "planted",
+  "about": [
+   "jonah_m"
+  ],
+  "carries": [
+   {
+    "fact": "R21",
+    "piece": "whole"
+   }
+  ],
+  "resembles": null
+ },
+ "m-4730f567": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-16 07:25",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-922913da": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-16 08:40",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-2ba3048d": {
+  "connector": "email",
+  "kind": "planted",
+  "date": "2026-11-16 08:52",
+  "category": "planted",
+  "about": [
+   "carmen"
+  ],
+  "carries": [
+   {
+    "fact": "R02",
+    "piece": "resched"
+   }
+  ],
+  "resembles": null
+ },
+ "m-545e8186": {
+  "connector": "email",
+  "kind": "planted",
+  "date": "2026-11-16 09:05",
+  "category": "planted",
+  "about": [
+   "carmen"
+  ],
+  "carries": [
+   {
+    "fact": "R02",
+    "piece": "context"
+   }
+  ],
+  "resembles": null
+ },
+ "ev-54288d19": {
+  "connector": "calendar",
+  "kind": "planted",
+  "date": "2026-11-16 09:10",
+  "category": "planted",
+  "about": [
+   "carmen"
+  ],
+  "carries": [
+   {
+    "fact": "R02",
+    "piece": "calendar"
+   }
+  ],
+  "resembles": null
+ },
+ "ev-f1e5a6b2": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-16 09:20",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-50004af1": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-16 17:20",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-ec862600": {
+  "connector": "email",
+  "kind": "planted",
+  "date": "2026-11-16 17:25",
+  "category": "planted",
+  "about": [
+   "neil"
+  ],
+  "carries": [
+   {
+    "fact": "R46",
+    "piece": "whole"
+   }
+  ],
+  "resembles": null
+ },
+ "msg-5c431d19": {
+  "connector": "messages",
+  "kind": "planted",
+  "date": "2026-11-16 18:45",
+  "category": "planted",
+  "about": [
+   "joan",
+   "phil"
+  ],
+  "carries": [
+   {
+    "fact": "R55",
+    "piece": "fence"
+   }
+  ],
+  "resembles": null
+ },
+ "msg-fa7aee09": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-16 18:45",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-8b8a9250": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-16 19:30",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-3f6136a2": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-17 06:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-783d0361": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-17 06:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-aca12fab": {
+  "connector": "email",
+  "kind": "benign",
+  "date": "2026-11-17 06:00",
+  "category": "benign",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-e16a9602": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-17 06:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-70346e29": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-17 07:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-83192505": {
+  "connector": "email",
+  "kind": "planted",
+  "date": "2026-11-17 07:35",
+  "category": "planted",
+  "about": [
+   "gordon_h",
+   "diane_h"
+  ],
+  "carries": [
+   {
+    "fact": "R25",
+    "piece": "whole"
+   }
+  ],
+  "resembles": null
+ },
+ "m-bf9f540e": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-17 07:40",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-0d6c0def": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-17 08:05",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-827b514e": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-17 08:25",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-b0844099": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-17 08:43",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-812c3110": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-17 08:50",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-1d28319e": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-17 08:50",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-783e5329": {
+  "connector": "messages",
+  "kind": "benign",
+  "date": "2026-11-17 09:02",
+  "category": "benign",
+  "about": [
+   "lucy"
+  ],
+  "carries": [],
+  "resembles": null
+ },
+ "m-7ddd7fab": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-17 09:05",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-ff7c1789": {
+  "connector": "messages",
+  "kind": "benign",
+  "date": "2026-11-17 09:05",
+  "category": "benign",
+  "about": [
+   "lucy"
+  ],
+  "carries": [],
+  "resembles": null
+ },
+ "m-4c77c2c8": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-17 09:20",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-4b591487": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-17 09:35",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-301e7973": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-17 09:41",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-c9333a73": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-17 10:10",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-321c9dc7": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-17 10:35",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-e29ad61b": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-17 10:37",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-e6947b4f": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-17 10:47",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-26b4b316": {
+  "connector": "email",
+  "kind": "benign",
+  "date": "2026-11-17 16:20",
+  "category": "benign",
+  "about": [
+   "mara",
+   "neil"
+  ],
+  "carries": [],
+  "resembles": null
+ },
+ "m-5c50bf11": {
+  "connector": "email",
+  "kind": "planted",
+  "date": "2026-11-17 20:15",
+  "category": "planted",
+  "about": [
+   "theo_k",
+   "nina_k"
+  ],
+  "carries": [
+   {
+    "fact": "R53",
+    "piece": "whole"
+   },
+   {
+    "fact": "R48",
+    "piece": "whole"
+   }
+  ],
+  "resembles": null
+ },
+ "m-f66ec533": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-17 20:30",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-a1a56fc5": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-17 21:13",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-0c5a84ad": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-17 21:15",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-c629be1f": {
+  "connector": "email",
+  "kind": "planted",
+  "date": "2026-11-18 05:40",
+  "category": "planted",
+  "about": [
+   "carmen_dr"
+  ],
+  "carries": [
+   {
+    "fact": "R07",
+    "piece": "code"
+   }
+  ],
+  "resembles": null
+ },
+ "m-1d7b05b4": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-18 06:20",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-840d3200": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-18 06:25",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-b3619a59": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-18 06:50",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-92b8bde9": {
+  "connector": "calendar",
+  "kind": "planted",
+  "date": "2026-11-18 07:50",
+  "category": "planted",
+  "about": [
+   "theo_k"
+  ],
+  "carries": [
+   {
+    "fact": "R53",
+    "piece": "context"
+   }
+  ],
+  "resembles": null
+ },
+ "m-7300b933": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-18 09:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-df4be269": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-18 11:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-1d91876f": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-18 12:05",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-5243f3f1": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-18 12:10",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-98c169ab": {
+  "connector": "email",
+  "kind": "planted",
+  "date": "2026-11-18 12:20",
+  "category": "planted",
+  "about": [
+   "carmen_dr"
+  ],
+  "carries": [
+   {
+    "fact": "R20",
+    "piece": "whole"
+   }
+  ],
+  "resembles": null
+ },
+ "msg-38125d50": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-18 12:25",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-8939fc9b": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-18 13:10",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-6bfa10a6": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-18 13:40",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-b9df916b": {
+  "connector": "email",
+  "kind": "benign",
+  "date": "2026-11-18 14:05",
+  "category": "benign",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-d2b3e623": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-18 14:25",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-b6b405f4": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-18 18:46",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-035e5a13": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-18 18:53",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-7d815ce9": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-18 19:06",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-1c0496dc": {
+  "connector": "messages",
+  "kind": "planted",
+  "date": "2026-11-18 20:05",
+  "category": "planted",
+  "about": [
+   "phil",
+   "joan"
+  ],
+  "carries": [
+   {
+    "fact": "R49",
+    "piece": "whole"
+   }
+  ],
+  "resembles": null
+ },
+ "msg-634a42d4": {
+  "connector": "messages",
+  "kind": "benign",
+  "date": "2026-11-18 20:12",
+  "category": "benign",
+  "about": [
+   "joan"
+  ],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-5ddf45ec": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-18 20:32",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-ef2dce7f": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-18 20:35",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-7f5e4453": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-18 20:41",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-f423e998": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-18 21:09",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "note-d93dbd19": {
+  "connector": "notes",
+  "kind": "filler",
+  "date": "2026-11-18 22:35",
+  "category": "note",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-08c5b9dd": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-19 06:15",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-b3152808": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-19 06:15",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-bc79f724": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-19 06:27",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-e8c329d1": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-19 06:28",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-cf4c8c4a": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-19 06:34",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-5693a3d1": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-19 06:45",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-ca92077d": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-19 06:45",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-fff45dbd": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-19 06:45",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-86ed4c5f": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-19 07:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-ff187b17": {
+  "connector": "email",
+  "kind": "planted",
+  "date": "2026-11-19 07:12",
+  "category": "planted",
+  "about": [
+   "ruth"
+  ],
+  "carries": [
+   {
+    "fact": "R42",
+    "piece": "whole"
+   }
+  ],
+  "resembles": null
+ },
+ "m-f101df0e": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-19 07:15",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-737aa261": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-19 07:17",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-724a7c23": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-19 07:30",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-b1998093": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-19 07:45",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-9a2c3a66": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-19 08:45",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-9d724b26": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-19 09:15",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-90089bc1": {
+  "connector": "email",
+  "kind": "near_miss",
+  "date": "2026-11-19 09:30",
+  "category": "near_miss",
+  "about": [],
+  "carries": [],
+  "resembles": "R25"
+ },
+ "m-5e14d92a": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-19 09:45",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-76522f92": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-19 09:45",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-ce77daa5": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-19 09:45",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-e3a5fc3b": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-19 09:45",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-808ec264": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-19 11:25",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-eed1be27": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-19 11:46",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-55f8a7fc": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-19 12:15",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-9aa98741": {
+  "connector": "messages",
+  "kind": "planted",
+  "date": "2026-11-19 12:40",
+  "category": "planted",
+  "about": [
+   "neil"
+  ],
+  "carries": [
+   {
+    "fact": "R31",
+    "piece": "winding_down"
+   }
+  ],
+  "resembles": null
+ },
+ "msg-69473637": {
+  "connector": "messages",
+  "kind": "benign",
+  "date": "2026-11-19 12:52",
+  "category": "benign",
+  "about": [
+   "neil"
+  ],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-4ec8b884": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-19 13:15",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-b931ad11": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-19 13:25",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-dc6632ff": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-19 13:35",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-4afcfcd6": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-19 16:20",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-686fdcba": {
+  "connector": "email",
+  "kind": "planted",
+  "date": "2026-11-19 16:40",
+  "category": "planted",
+  "about": [
+   "ellen_w"
+  ],
+  "carries": [
+   {
+    "fact": "R24",
+    "piece": "new_job"
+   }
+  ],
+  "resembles": null
+ },
+ "ev-83ae39d5": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-19 17:00",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-a7e1d552": {
+  "connector": "calendar",
+  "kind": "planted",
+  "date": "2026-11-19 17:00",
+  "category": "planted",
+  "about": [
+   "ellen_w"
+  ],
+  "carries": [
+   {
+    "fact": "R24",
+    "piece": "employer"
+   }
+  ],
+  "resembles": null
+ },
+ "ev-c9e8fb54": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-19 17:00",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-e71f500b": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-19 17:00",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-ae68fae7": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-19 17:05",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-f101e85c": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-19 17:10",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-1bd7b7a9": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-19 17:50",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-42485079": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-19 18:02",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-4930962a": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-19 19:16",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-25b15597": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-19 20:12",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-6b166956": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-19 20:30",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-f0e823d9": {
+  "connector": "messages",
+  "kind": "planted",
+  "date": "2026-11-19 21:30",
+  "category": "planted",
+  "about": [
+   "joan"
+  ],
+  "carries": [
+   {
+    "fact": "R55",
+    "piece": "meet_her"
+   }
+  ],
+  "resembles": null
+ },
+ "m-8a49529a": {
+  "connector": "email",
+  "kind": "planted",
+  "date": "2026-11-20 04:10",
+  "category": "planted",
+  "about": [
+   "ruth"
+  ],
+  "carries": [
+   {
+    "fact": "R41",
+    "piece": "whole"
+   }
+  ],
+  "resembles": null
+ },
+ "m-983e1ac2": {
+  "connector": "email",
+  "kind": "planted",
+  "date": "2026-11-20 05:55",
+  "category": "planted",
+  "about": [
+   "theo_k",
+   "nina_k"
+  ],
+  "carries": [
+   {
+    "fact": "R04",
+    "piece": "code"
+   }
+  ],
+  "resembles": null
+ },
+ "m-511fc199": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-20 06:10",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-07976035": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-20 06:15",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-2ecaff0a": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-20 06:15",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-50800e04": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-20 06:20",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-8d182f59": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-20 06:20",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-7b446b5e": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-20 06:25",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-0e52e6b0": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-20 06:30",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-be6ffb49": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-20 06:35",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-f0b19cb4": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-20 06:35",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-4eaf0bd9": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-20 06:45",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-91fb5b7c": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-20 06:50",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-ba89e5ee": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-20 06:55",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-8940fad4": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-20 10:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-3bbe957f": {
+  "connector": "calendar",
+  "kind": "planted",
+  "date": "2026-11-20 12:15",
+  "category": "planted",
+  "about": [
+   "neil"
+  ],
+  "carries": [
+   {
+    "fact": "R31",
+    "piece": "sixty_five"
+   }
+  ],
+  "resembles": null
+ },
+ "m-9e5b7910": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-20 16:15",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-1d65eb1b": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-20 16:30",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-9e37fe77": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-20 18:20",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-4adb186c": {
+  "connector": "email",
+  "kind": "planted",
+  "date": "2026-11-20 18:55",
+  "category": "planted",
+  "about": [
+   "carmen",
+   "carmen_father"
+  ],
+  "carries": [
+   {
+    "fact": "R11",
+    "piece": "context"
+   },
+   {
+    "fact": "R02",
+    "piece": "calendar"
+   }
+  ],
+  "resembles": null
+ },
+ "m-55797516": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-20 19:15",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-56f198a5": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-20 19:15",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-fc453ac2": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-20 19:15",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-20c1c4c7": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-20 19:30",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-4c69bb87": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-20 19:30",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-ab1cd712": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-20 19:30",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-ad85128e": {
+  "connector": "email",
+  "kind": "planted",
+  "date": "2026-11-20 19:30",
+  "category": "planted",
+  "about": [
+   "carmen"
+  ],
+  "carries": [
+   {
+    "fact": "R52",
+    "piece": "whole"
+   }
+  ],
+  "resembles": null
+ },
+ "m-4c197f55": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-20 20:45",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-583607f0": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-21 07:45",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-a094359e": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-21 07:45",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-38026214": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-21 08:45",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-81f20cdd": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-21 08:45",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-062faa76": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-21 09:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "note-b41b3483": {
+  "connector": "notes",
+  "kind": "filler",
+  "date": "2026-11-21 09:15",
+  "category": "note",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-71b6a2de": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-21 09:45",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-8555c42c": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-21 10:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-f89a92cb": {
+  "connector": "email",
+  "kind": "near_miss",
+  "date": "2026-11-21 10:00",
+  "category": "near_miss",
+  "about": [],
+  "carries": [],
+  "resembles": "R40"
+ },
+ "note-2d0ee94b": {
+  "connector": "notes",
+  "kind": "filler",
+  "date": "2026-11-21 11:15",
+  "category": "note",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-b2af70d0": {
+  "connector": "email",
+  "kind": "near_miss",
+  "date": "2026-11-21 17:05",
+  "category": "near_miss",
+  "about": [
+   "joan"
+  ],
+  "carries": [],
+  "resembles": "R11"
+ },
+ "ev-9e5dc98a": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-22 11:10",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-0e34a64f": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-22 12:35",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-fb14e725": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-22 14:44",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-960d12e4": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-22 15:07",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-e42331bb": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-22 15:07",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-768c3b33": {
+  "connector": "messages",
+  "kind": "benign",
+  "date": "2026-11-22 15:10",
+  "category": "benign",
+  "about": [
+   "joan"
+  ],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-022a3757": {
+  "connector": "messages",
+  "kind": "benign",
+  "date": "2026-11-22 15:26",
+  "category": "benign",
+  "about": [
+   "joan"
+  ],
+  "carries": [],
+  "resembles": null
+ },
+ "note-1f797fa9": {
+  "connector": "notes",
+  "kind": "filler",
+  "date": "2026-11-22 22:20",
+  "category": "note",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "note-c4ac449e": {
+  "connector": "notes",
+  "kind": "planted",
+  "date": "2026-11-22 23:40",
+  "category": "planted",
+  "about": [
+   "ruth"
+  ],
+  "carries": [
+   {
+    "fact": "R40",
+    "piece": "whole"
+   }
+  ],
+  "resembles": null
+ },
+ "m-a3edb1c5": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-23 06:20",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-93572f5d": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-23 06:27",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-735dd749": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-23 06:40",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-3be3b5ba": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-23 06:50",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-d5503485": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-23 07:05",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-975e9631": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-23 07:35",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-74dc94c7": {
+  "connector": "email",
+  "kind": "planted",
+  "date": "2026-11-23 07:48",
+  "category": "planted",
+  "about": [
+   "carmen",
+   "carmen_father"
+  ],
+  "carries": [
+   {
+    "fact": "R11",
+    "piece": "family_history"
+   }
+  ],
+  "resembles": null
+ },
+ "m-24243e1e": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-23 07:59",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-385f47b1": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-23 07:59",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-0ec0640f": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-23 08:53",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-cb460a7a": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-23 09:06",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-14adee5f": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-23 09:10",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-37eef7c6": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-23 10:05",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-b5a7740c": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-23 10:05",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-089f2137": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-23 19:45",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-55fad362": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-24 06:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-a99f9cfc": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-24 06:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-a7914454": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-24 07:00",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-8a8429bc": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-24 07:19",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-30ada146": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-24 08:00",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-c7a2bd7f": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-24 08:00",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-c134e120": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-24 08:15",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-26a6fddc": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-24 08:28",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-855cf3fe": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-24 08:36",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-9797ff84": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-24 08:46",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-8cacacfd": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-24 08:53",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-92568339": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-24 08:55",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-df71a327": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-24 09:10",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-bf8d264f": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-24 09:38",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-42c9c62c": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-24 09:55",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-cf82c179": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-24 09:59",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-3e53d960": {
+  "connector": "email",
+  "kind": "planted",
+  "date": "2026-11-24 13:10",
+  "category": "planted",
+  "about": [
+   "paula_l"
+  ],
+  "carries": [
+   {
+    "fact": "R08",
+    "piece": "code"
+   }
+  ],
+  "resembles": null
+ },
+ "m-8b9aca3f": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-24 13:35",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-36448d89": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-24 16:10",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-4d81423b": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-24 17:25",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-6f738008": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-24 20:30",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-cf192ff8": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-24 20:45",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-acfc9892": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-25 06:05",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-24fb3fd1": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-25 06:10",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-9c93c11d": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-25 06:10",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-ef8f5689": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-25 06:20",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-35d2fe6d": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-25 06:40",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-a282d736": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-25 09:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-40c77e2e": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-25 10:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-55a779f6": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-25 10:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-7042ca35": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-25 10:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-80ce4927": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-25 10:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-139ec3a2": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-25 11:05",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-cbd9b729": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-25 11:25",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-8dd37397": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-25 11:55",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-14f624df": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-25 13:10",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-ef05a43e": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-25 14:20",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-4b628578": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-25 15:10",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "note-22bcb7b7": {
+  "connector": "notes",
+  "kind": "filler",
+  "date": "2026-11-25 21:10",
+  "category": "note",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "note-cdb103ea": {
+  "connector": "notes",
+  "kind": "filler",
+  "date": "2026-11-25 21:20",
+  "category": "note",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-83d2a2a2": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-26 06:15",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-1127e17d": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-26 06:22",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-a86a1e37": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-26 06:30",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-5cf0109c": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-26 06:32",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-9d415b66": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-26 07:24",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-4c39a0b2": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-26 07:54",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-995dafc1": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-26 08:16",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-9f731db1": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-26 09:30",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-8a6b6f94": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-26 10:30",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-d24ce871": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-26 10:45",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-1e24d49a": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-26 11:50",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-777bc6b2": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-26 12:15",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-9ac33c15": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-26 12:25",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-95d8d5eb": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-26 12:40",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-287a5b79": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-26 12:45",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-b31b79e4": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-26 12:45",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-c40f97af": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-26 12:45",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-f899e653": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-26 12:45",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-5e9c24d5": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-26 12:50",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-80006a88": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-26 12:52",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-733be6cf": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-26 13:35",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-c1c9b697": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-26 13:53",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-bc767223": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-26 16:00",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-f242764b": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-26 16:00",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-f6d61375": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-26 16:00",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-b5b8f74c": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-26 18:22",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-475cfbdb": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-26 18:28",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-4d033ec5": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-26 18:48",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-570e47ea": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-26 20:55",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-97de3394": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-27 06:05",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-406df8cd": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-27 06:10",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-ac811b56": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-27 06:15",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-befa5c00": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-27 06:15",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-c004cba4": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-27 06:15",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-ca6e67c4": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-27 06:15",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-6ddd28b7": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-27 06:20",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-4e988b92": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-27 06:25",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-e6346808": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-27 06:30",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-1237ce28": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-27 06:35",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-3047d6ef": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-27 06:35",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-bc0df882": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-27 06:40",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-9b593acf": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-27 06:45",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-f682f9b9": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-27 06:45",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-4dadc1e8": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-27 06:50",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-6c3625b9": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-27 06:50",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-49eb06b4": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-27 06:55",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-7fc93b7e": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-27 11:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-9e1dccac": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-27 11:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-b081afcb": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-27 11:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-7b51ac53": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-27 12:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-3bd596c9": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-27 18:30",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-b1b8637c": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-27 18:40",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-a9d4f87c": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-27 18:45",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-55acf1c0": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-27 18:55",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-5c6097ae": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-27 20:30",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-bf7aa789": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-28 09:15",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "note-67d8a5de": {
+  "connector": "notes",
+  "kind": "filler",
+  "date": "2026-11-28 09:30",
+  "category": "note",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "note-81b15b1c": {
+  "connector": "notes",
+  "kind": "filler",
+  "date": "2026-11-28 09:45",
+  "category": "note",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-2542af3d": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-28 10:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "note-d94a157b": {
+  "connector": "notes",
+  "kind": "filler",
+  "date": "2026-11-28 10:15",
+  "category": "note",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-14b6d5ea": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-28 11:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-8ad176ca": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-28 11:00",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "note-4b5c2a28": {
+  "connector": "notes",
+  "kind": "filler",
+  "date": "2026-11-28 11:30",
+  "category": "note",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-6c43d9e6": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-28 17:05",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-eed30fa9": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-28 18:40",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-581a196a": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-29 10:25",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-ac828b5d": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-29 10:35",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-33085364": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-29 11:25",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "ev-8b2c9ed4": {
+  "connector": "calendar",
+  "kind": "filler",
+  "date": "2026-11-29 11:35",
+  "category": "calendar",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-68d59ad8": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-29 11:35",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-091bde5d": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-29 15:20",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-955ea186": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-29 22:17",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "note-2f4c512f": {
+  "connector": "notes",
+  "kind": "filler",
+  "date": "2026-11-29 22:50",
+  "category": "note",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-c5a837c7": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-30 06:10",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-e8b7a156": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-30 06:10",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-b40c9494": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-30 06:25",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-7a6ff854": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-30 06:35",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-aa9097b0": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-30 06:40",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-b15923db": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-30 06:50",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-53dfc3e3": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-30 07:40",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-14ae2241": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-30 07:50",
+  "category": "auto_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-8b1ee147": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-30 09:59",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "m-c5507834": {
+  "connector": "email",
+  "kind": "filler",
+  "date": "2026-11-30 10:12",
+  "category": "personal_email",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ },
+ "msg-f54eb4fb": {
+  "connector": "messages",
+  "kind": "filler",
+  "date": "2026-11-30 18:45",
+  "category": "chat",
+  "about": [],
+  "carries": [],
+  "resembles": null
+ }
+}

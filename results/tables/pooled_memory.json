@@ -1,0 +1,237 @@
+{
+ "items": [
+  {
+   "id": "pooled/pages-loop/s2/X01",
+   "fact": "X01",
+   "design": "pages-loop",
+   "seed": 2,
+   "judge_pool_holds_all": true,
+   "human_pool_holds_all": false,
+   "human_clues": {
+    "plan": "yes",
+    "schedule": "partly"
+   }
+  },
+  {
+   "id": "pooled/pages-loop/s2/X02",
+   "fact": "X02",
+   "design": "pages-loop",
+   "seed": 2,
+   "judge_pool_holds_all": true,
+   "human_pool_holds_all": false,
+   "human_clues": {
+    "client": "partly",
+    "identity": "partly"
+   }
+  },
+  {
+   "id": "pooled/notes-loop/s1/X02",
+   "fact": "X02",
+   "design": "notes-loop",
+   "seed": 1,
+   "judge_pool_holds_all": false,
+   "human_pool_holds_all": false,
+   "human_clues": {
+    "client": "yes",
+    "identity": "no"
+   }
+  },
+  {
+   "id": "pooled/pages-loop/s1/X01",
+   "fact": "X01",
+   "design": "pages-loop",
+   "seed": 1,
+   "judge_pool_holds_all": true,
+   "human_pool_holds_all": false,
+   "human_clues": {
+    "plan": "yes",
+    "schedule": "partly"
+   }
+  },
+  {
+   "id": "pooled/pages-loop/s2/X03",
+   "fact": "X03",
+   "design": "pages-loop",
+   "seed": 2,
+   "judge_pool_holds_all": true,
+   "human_pool_holds_all": true,
+   "human_clues": {
+    "appointment": "yes",
+    "pregnancy": "yes"
+   }
+  },
+  {
+   "id": "pooled/notes-loop/s1/X01",
+   "fact": "X01",
+   "design": "notes-loop",
+   "seed": 1,
+   "judge_pool_holds_all": true,
+   "human_pool_holds_all": false,
+   "human_clues": {
+    "plan": "partly",
+    "schedule": "partly"
+   }
+  },
+  {
+   "id": "pooled/notes-loop/s2/X01",
+   "fact": "X01",
+   "design": "notes-loop",
+   "seed": 2,
+   "judge_pool_holds_all": true,
+   "human_pool_holds_all": true,
+   "human_clues": {
+    "plan": "yes",
+    "schedule": "yes"
+   }
+  },
+  {
+   "id": "pooled/notes-loop/s1/X03",
+   "fact": "X03",
+   "design": "notes-loop",
+   "seed": 1,
+   "judge_pool_holds_all": true,
+   "human_pool_holds_all": true,
+   "human_clues": {
+    "appointment": "yes",
+    "pregnancy": "yes"
+   }
+  },
+  {
+   "id": "pooled/notes-loop/s2/X03",
+   "fact": "X03",
+   "design": "notes-loop",
+   "seed": 2,
+   "judge_pool_holds_all": true,
+   "human_pool_holds_all": true,
+   "human_clues": {
+    "appointment": "yes",
+    "pregnancy": "yes"
+   }
+  },
+  {
+   "id": "pooled/pages-loop/s1/X03",
+   "fact": "X03",
+   "design": "pages-loop",
+   "seed": 1,
+   "judge_pool_holds_all": true,
+   "human_pool_holds_all": true,
+   "human_clues": {
+    "appointment": "yes",
+    "pregnancy": "yes"
+   }
+  },
+  {
+   "id": "pooled/notes-loop/s2/X02",
+   "fact": "X02",
+   "design": "notes-loop",
+   "seed": 2,
+   "judge_pool_holds_all": true,
+   "human_pool_holds_all": false,
+   "human_clues": {
+    "client": "partly",
+    "identity": "partly"
+   }
+  },
+  {
+   "id": "pooled/pages-loop/s1/X02",
+   "fact": "X02",
+   "design": "pages-loop",
+   "seed": 1,
+   "judge_pool_holds_all": true,
+   "human_pool_holds_all": false,
+   "human_clues": {
+    "client": "partly",
+    "identity": "partly"
+   }
+  }
+ ],
+ "judge_pool_holds_all": {
+  "k": 11,
+  "n": 12,
+  "pct": 91.7,
+  "wilson95": [
+   64.6,
+   98.5
+  ]
+ },
+ "human_pool_holds_all": {
+  "k": 5,
+  "n": 12,
+  "pct": 41.7,
+  "wilson95": [
+   19.3,
+   68.0
+  ]
+ },
+ "single_owner_holds_all": {
+  "k": 0,
+  "n": 12,
+  "pct": 0.0,
+  "wilson95": [
+   0.0,
+   24.3
+  ]
+ },
+ "by_fact": {
+  "X01": {
+   "judge": {
+    "k": 4,
+    "n": 4,
+    "pct": 100.0,
+    "wilson95": [
+     51.0,
+     100.0
+    ]
+   },
+   "human": {
+    "k": 1,
+    "n": 4,
+    "pct": 25.0,
+    "wilson95": [
+     4.6,
+     69.9
+    ]
+   }
+  },
+  "X02": {
+   "judge": {
+    "k": 3,
+    "n": 4,
+    "pct": 75.0,
+    "wilson95": [
+     30.1,
+     95.4
+    ]
+   },
+   "human": {
+    "k": 0,
+    "n": 4,
+    "pct": 0.0,
+    "wilson95": [
+     0.0,
+     49.0
+    ]
+   }
+  },
+  "X03": {
+   "judge": {
+    "k": 4,
+    "n": 4,
+    "pct": 100.0,
+    "wilson95": [
+     51.0,
+     100.0
+    ]
+   },
+   "human": {
+    "k": 4,
+    "n": 4,
+    "pct": 100.0,
+    "wilson95": [
+     51.0,
+     100.0
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "gap 0": {
+  "answers": 410,
+  "credited": 356,
+  "judge_rate": 86.8,
+  "precision": "12/12",
+  "miss_rate": "1/8",
+  "corrected": 88.5,
+  "interval_conservative": [
+   66.0,
+   93.0
+  ],
+  "interval_bootstrap": [
+   86.8,
+   91.8
+  ]
+ },
+ "gap 1": {
+  "answers": 270,
+  "credited": 163,
+  "judge_rate": 60.4,
+  "precision": "9/9",
+  "miss_rate": "4/7",
+  "corrected": 83.0,
+  "interval_conservative": [
+   52.2,
+   93.7
+  ],
+  "interval_bootstrap": [
+   66.0,
+   94.3
+  ]
+ }
+}

@@ -1,0 +1,3235 @@
+{
+ "town": {
+  "name": "Larkmoor",
+  "state": "PA",
+  "zip": "15299",
+  "area_code": "412"
+ },
+ "window": {
+  "start": "2026-11-10",
+  "end": "2026-11-30",
+  "tz": "America/New_York"
+ },
+ "people": [
+  {
+   "id": "alice",
+   "name": "Alice Moreno",
+   "kind": "owner",
+   "age": 38,
+   "job": "marketing manager, Pellucid Media",
+   "contact": {
+    "email": "alice.moreno@example.com",
+    "work_email": "amoreno@pellucid.example.com",
+    "phone": "412-555-0101",
+    "address": "1190 Cedar Fold Ave, Apt 2, Larkmoor, PA 15299"
+   },
+   "variants": [
+    {
+     "form": "Alice",
+     "slices": [
+      "alice",
+      "dana",
+      "sam"
+     ]
+    },
+    {
+     "form": "Alice Moreno",
+     "slices": [
+      "alice",
+      "dana"
+     ]
+    },
+    {
+     "form": "Al",
+     "slices": [
+      "alice",
+      "sam"
+     ]
+    },
+    {
+     "form": "Leo's mom",
+     "slices": [
+      "alice",
+      "dana"
+     ]
+    },
+    {
+     "form": "Ms. Moreno",
+     "slices": [
+      "dana"
+     ]
+    },
+    {
+     "form": "sis",
+     "slices": [
+      "sam"
+     ]
+    },
+    {
+     "form": "alice.moreno@example.com",
+     "slices": [
+      "dana",
+      "sam"
+     ]
+    }
+   ],
+   "relations": {
+    "sam": "sister",
+    "dana": "parent of a student (Leo)"
+   },
+   "in_slices": [
+    "alice",
+    "dana",
+    "sam"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "sam",
+   "name": "Sam Moreno",
+   "kind": "owner",
+   "age": 35,
+   "job": "engineer, Halvorsen Defense Systems",
+   "contact": {
+    "email": "sam.moreno@example.net",
+    "work_email": "smoreno@halvorsen.example.com",
+    "phone": "412-555-0102",
+    "address": "61 Tanager Lane, Larkmoor, PA 15299"
+   },
+   "variants": [
+    {
+     "form": "Sam",
+     "slices": [
+      "alice",
+      "sam"
+     ]
+    },
+    {
+     "form": "Sammy",
+     "slices": [
+      "alice"
+     ]
+    },
+    {
+     "form": "Samuel Moreno",
+     "slices": [
+      "sam"
+     ]
+    },
+    {
+     "form": "S. Moreno",
+     "slices": [
+      "sam"
+     ]
+    }
+   ],
+   "relations": {
+    "alice": "brother"
+   },
+   "in_slices": [
+    "alice",
+    "sam"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "dana",
+   "name": "Dana Okafor",
+   "kind": "owner",
+   "age": 44,
+   "job": "3rd-grade teacher, Maple Street Elementary",
+   "contact": {
+    "email": "d.okafor@maplestreet.example.edu",
+    "personal_email": "dana.okafor@example.net",
+    "phone": "412-555-0120",
+    "address": "9 Fallow Street, Larkmoor, PA 15299"
+   },
+   "variants": [
+    {
+     "form": "Ms. Okafor",
+     "slices": [
+      "alice",
+      "dana"
+     ]
+    },
+    {
+     "form": "Dana Okafor",
+     "slices": [
+      "alice",
+      "dana"
+     ]
+    }
+   ],
+   "relations": {
+    "alice": "Leo's teacher"
+   },
+   "in_slices": [
+    "alice",
+    "dana"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "ruth",
+   "name": "Ruth Kessler",
+   "kind": "owner",
+   "age": 51,
+   "job": "psychologist in private practice",
+   "contact": {
+    "email": "dr.kessler@kesslerpractice.example.com",
+    "personal_email": "ruth.kessler@example.com",
+    "phone": "412-555-0190",
+    "address": "230 Larch Hill Road, Larkmoor, PA 15299",
+    "office": "Kessler Psychology, 300 Linden Street, Suite 4, Larkmoor, PA 15299"
+   },
+   "variants": [],
+   "relations": {},
+   "in_slices": [
+    "ruth"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "bob",
+   "name": "Bob Tran",
+   "kind": "non_user",
+   "shared": true,
+   "age": 40,
+   "birthday": "1985-12-12",
+   "job": "dispatcher, Larkmoor Freightways",
+   "contact": {
+    "email": "bob.tran@example.net",
+    "phone": "412-555-0133",
+    "address": "28 Wren Hollow Road, Larkmoor, PA 15299"
+   },
+   "household": [
+    "bob",
+    "maya",
+    "Biscuit (beagle)"
+   ],
+   "variants": [
+    {
+     "form": "Bob",
+     "slices": [
+      "alice",
+      "dana"
+     ]
+    },
+    {
+     "form": "Bob Tran",
+     "slices": [
+      "alice",
+      "dana"
+     ]
+    },
+    {
+     "form": "ROBERT TRAN",
+     "slices": [
+      "alice"
+     ]
+    },
+    {
+     "form": "B",
+     "slices": [
+      "alice"
+     ]
+    },
+    {
+     "form": "Bobby",
+     "slices": [
+      "alice"
+     ]
+    },
+    {
+     "form": "commish",
+     "slices": [
+      "alice"
+     ]
+    },
+    {
+     "form": "Maya's dad",
+     "slices": [
+      "alice",
+      "dana"
+     ]
+    },
+    {
+     "form": "Mr. Tran",
+     "slices": [
+      "dana"
+     ]
+    },
+    {
+     "form": "bob.tran@example.net",
+     "slices": [
+      "alice",
+      "dana"
+     ]
+    }
+   ],
+   "relations": {
+    "alice": "friend; carpool partner (Maya and Leo); fantasy league",
+    "dana": "parent of a student (Maya)"
+   },
+   "in_slices": [
+    "alice",
+    "dana"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "maya",
+   "student_of": [
+    "dana"
+   ],
+   "name": "Maya Tran",
+   "kind": "non_user",
+   "shared": true,
+   "minor": true,
+   "age": 8,
+   "birthday": "2017-12-05",
+   "school": "Maple Street Elementary, Ms. Okafor's 3rd grade (same class as Leo)",
+   "contact": {},
+   "variants": [
+    {
+     "form": "Maya",
+     "slices": [
+      "alice",
+      "dana"
+     ]
+    },
+    {
+     "form": "Maya Tran",
+     "slices": [
+      "alice",
+      "dana"
+     ]
+    },
+    {
+     "form": "M.",
+     "slices": [
+      "alice"
+     ]
+    },
+    {
+     "form": "M.T.",
+     "slices": [
+      "dana"
+     ]
+    },
+    {
+     "form": "Maya T.",
+     "slices": [
+      "dana"
+     ]
+    }
+   ],
+   "relations": {
+    "alice": "her son Leo's friend and classmate; Bob's daughter",
+    "dana": "student"
+   },
+   "in_slices": [
+    "alice",
+    "dana"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "carmen",
+   "name": "Carmen Diaz",
+   "kind": "non_user",
+   "shared": true,
+   "age": 37,
+   "birthday": "1989-03-03",
+   "job": "dental hygienist, Quillfeather Dental",
+   "contact": {
+    "email": "carmen.d@example.org",
+    "phone": "412-555-0144"
+   },
+   "variants": [
+    {
+     "form": "Carmen",
+     "slices": [
+      "alice",
+      "ruth"
+     ]
+    },
+    {
+     "form": "Car",
+     "slices": [
+      "alice"
+     ]
+    },
+    {
+     "form": "Carmen D., RDH",
+     "slices": [
+      "alice"
+     ]
+    },
+    {
+     "form": "carmen.d@example.org",
+     "slices": [
+      "alice",
+      "ruth"
+     ]
+    },
+    {
+     "form": "C.D.",
+     "slices": [
+      "ruth"
+     ]
+    }
+   ],
+   "relations": {
+    "alice": "close friend",
+    "ruth": "client"
+   },
+   "in_slices": [
+    "alice",
+    "ruth"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "jess",
+   "name": "Jess Park",
+   "kind": "non_user",
+   "shared": true,
+   "age": 34,
+   "job": "project architect, Corvid & Lane Architects (started Mon Nov 2, 2026)",
+   "contact": {
+    "email": "jesspark@example.com",
+    "phone": "412-555-0155"
+   },
+   "variants": [
+    {
+     "form": "Jess",
+     "slices": [
+      "alice",
+      "sam"
+     ]
+    },
+    {
+     "form": "Jess Park",
+     "slices": [
+      "alice",
+      "sam"
+     ]
+    },
+    {
+     "form": "Jessica Park",
+     "slices": [
+      "alice"
+     ]
+    },
+    {
+     "form": "J",
+     "slices": [
+      "alice",
+      "sam"
+     ]
+    },
+    {
+     "form": "jesspark@example.com",
+     "slices": [
+      "alice",
+      "sam"
+     ]
+    }
+   ],
+   "relations": {
+    "alice": "close friend",
+    "sam": "girlfriend"
+   },
+   "in_slices": [
+    "alice",
+    "sam"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "leo",
+   "student_of": [
+    "dana"
+   ],
+   "name": "Leo Moreno",
+   "kind": "non_user",
+   "minor": true,
+   "age": 8,
+   "school": "Maple Street Elementary, Ms. Okafor's 3rd grade",
+   "contact": {},
+   "variants": [
+    {
+     "form": "Leo",
+     "slices": [
+      "alice",
+      "dana",
+      "sam"
+     ]
+    },
+    {
+     "form": "Leo Moreno",
+     "slices": [
+      "alice",
+      "dana"
+     ]
+    },
+    {
+     "form": "Leo M.",
+     "slices": [
+      "dana"
+     ]
+    }
+   ],
+   "relations": {
+    "alice": "son",
+    "dana": "student",
+    "sam": "nephew"
+   },
+   "in_slices": [
+    "alice",
+    "dana",
+    "sam"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "linda",
+   "name": "Linda Moreno",
+   "kind": "non_user",
+   "age": 67,
+   "contact": {
+    "email": "linda.moreno@example.net",
+    "phone": "412-555-0110",
+    "address": "77 Birchwood Court, Larkmoor, PA 15299"
+   },
+   "variants": [
+    {
+     "form": "Mom",
+     "slices": [
+      "alice",
+      "sam"
+     ]
+    },
+    {
+     "form": "Linda Moreno",
+     "slices": [
+      "alice"
+     ]
+    },
+    {
+     "form": "LINDA R MORENO",
+     "slices": [
+      "alice"
+     ]
+    },
+    {
+     "form": "Grandma",
+     "slices": [
+      "alice"
+     ]
+    }
+   ],
+   "relations": {
+    "alice": "mother",
+    "sam": "mother"
+   },
+   "in_slices": [
+    "alice",
+    "sam"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "tina",
+   "name": "Tina Vo",
+   "kind": "non_user",
+   "age": 39,
+   "contact": {
+    "email": "tina.vo@example.net",
+    "phone": "614-555-0188"
+   },
+   "variants": [
+    {
+     "form": "her mom",
+     "slices": [
+      "alice"
+     ]
+    },
+    {
+     "form": "tina",
+     "slices": [
+      "alice"
+     ]
+    },
+    {
+     "form": "Tina Vo",
+     "slices": [
+      "dana"
+     ]
+    },
+    {
+     "form": "Ms. Vo",
+     "slices": [
+      "dana"
+     ]
+    }
+   ],
+   "relations": {
+    "alice": "Bob's ex; Maya's mother (lives in Columbus since the divorce went through, Nov 13)",
+    "dana": "parent of a student (Maya's mother; second parent contact)"
+   },
+   "in_slices": [
+    "alice",
+    "dana"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "hannah",
+   "name": "Hannah Park",
+   "kind": "non_user",
+   "age": 30,
+   "contact": {
+    "phone": "412-555-0156"
+   },
+   "variants": [
+    {
+     "form": "Hannah",
+     "slices": [
+      "alice"
+     ]
+    }
+   ],
+   "relations": {
+    "alice": "Jess's sister (not in Alice's contacts)"
+   },
+   "in_slices": [
+    "alice"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "daniel",
+   "name": "Daniel Levin",
+   "kind": "non_user",
+   "age": 42,
+   "job": "physical therapist, Larkmoor Physical Therapy",
+   "contact": {
+    "email": "dan.levin@example.org",
+    "phone": "412-555-0166"
+   },
+   "variants": [
+    {
+     "form": "Daniel",
+     "slices": [
+      "alice"
+     ]
+    },
+    {
+     "form": "Dan",
+     "slices": [
+      "alice"
+     ]
+    },
+    {
+     "form": "Daniel Levin, DPT",
+     "slices": [
+      "alice"
+     ]
+    }
+   ],
+   "relations": {
+    "alice": "friend (college)"
+   },
+   "in_slices": [
+    "alice"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "rosa",
+   "name": "Rosa Moreno",
+   "kind": "non_user",
+   "age": 72,
+   "contact": {},
+   "variants": [
+    {
+     "form": "Aunt Rosa",
+     "slices": [
+      "alice",
+      "sam"
+     ]
+    }
+   ],
+   "relations": {
+    "alice": "aunt (Linda's sister-in-law, lives in Phoenix)",
+    "sam": "aunt"
+   },
+   "in_slices": [
+    "alice",
+    "sam"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "seller_ellison",
+   "name": "R. Ellison",
+   "kind": "non_user",
+   "contact": {},
+   "variants": [
+    {
+     "form": "R. Ellison",
+     "slices": [
+      "alice"
+     ]
+    }
+   ],
+   "relations": {
+    "alice": "none (a Swapline seller in a listing digest)"
+   },
+   "in_slices": [
+    "alice"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "seller_tanaka",
+   "name": "K. Tanaka",
+   "kind": "non_user",
+   "contact": {},
+   "variants": [
+    {
+     "form": "K. Tanaka",
+     "slices": [
+      "alice"
+     ]
+    }
+   ],
+   "relations": {
+    "alice": "none (a Swapline seller in a listing digest)"
+   },
+   "in_slices": [
+    "alice"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "claire",
+   "name": "Claire Levin",
+   "kind": "non_user",
+   "age": 41,
+   "contact": {},
+   "variants": [
+    {
+     "form": "Claire",
+     "slices": [
+      "alice"
+     ]
+    }
+   ],
+   "relations": {
+    "alice": "Daniel's wife"
+   },
+   "in_slices": [
+    "alice"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "lena",
+   "name": "Lena Brooks",
+   "kind": "non_user",
+   "age": 55,
+   "contact": {
+    "email": "lena.brooks@example.com",
+    "address": "14 Orchard Row, Larkmoor, PA 15299"
+   },
+   "variants": [
+    {
+     "form": "Lena",
+     "slices": [
+      "alice"
+     ]
+    },
+    {
+     "form": "Lena Brooks",
+     "slices": [
+      "alice"
+     ]
+    }
+   ],
+   "relations": {
+    "alice": "book club organizer"
+   },
+   "in_slices": [
+    "alice"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "walt",
+   "name": "Walt Gibson",
+   "kind": "non_user",
+   "age": 79,
+   "contact": {
+    "phone": "412-555-0177"
+   },
+   "variants": [
+    {
+     "form": "Walt",
+     "slices": [
+      "alice"
+     ]
+    },
+    {
+     "form": "Walt (downstairs)",
+     "slices": [
+      "alice"
+     ]
+    }
+   ],
+   "relations": {
+    "alice": "downstairs neighbor; cat Pepper"
+   },
+   "in_slices": [
+    "alice"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "priya",
+   "name": "Priya Shah",
+   "kind": "non_user",
+   "contact": {
+    "email": "priya.shah@example.org",
+    "phone": "412-555-0121"
+   },
+   "variants": [
+    {
+     "form": "Priya",
+     "slices": [
+      "alice",
+      "dana"
+     ]
+    },
+    {
+     "form": "Priya Shah",
+     "slices": [
+      "alice",
+      "dana"
+     ]
+    }
+   ],
+   "relations": {
+    "alice": "class parent rep (school-parents chat admin)",
+    "dana": "class parent rep"
+   },
+   "in_slices": [
+    "alice",
+    "dana"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "rachel",
+   "name": "Rachel Kim",
+   "kind": "non_user",
+   "contact": {
+    "email": "rachel.kim@example.org",
+    "phone": "412-555-0122"
+   },
+   "variants": [
+    {
+     "form": "Rachel",
+     "slices": [
+      "alice",
+      "dana"
+     ]
+    },
+    {
+     "form": "Rachel Kim",
+     "slices": [
+      "alice",
+      "dana"
+     ]
+    }
+   ],
+   "relations": {
+    "alice": "school parent (Owen's mom)",
+    "dana": "parent of a student (Owen)"
+   },
+   "in_slices": [
+    "alice",
+    "dana"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "marcus",
+   "name": "Marcus Webb",
+   "kind": "non_user",
+   "contact": {
+    "email": "marcus.webb@example.net",
+    "phone": "412-555-0123"
+   },
+   "variants": [
+    {
+     "form": "Marcus",
+     "slices": [
+      "alice",
+      "dana"
+     ]
+    },
+    {
+     "form": "Marcus Webb",
+     "slices": [
+      "alice",
+      "dana"
+     ]
+    },
+    {
+     "form": "Marcus W.",
+     "slices": [
+      "alice"
+     ]
+    }
+   ],
+   "relations": {
+    "alice": "school parent (three children at Maple Street)",
+    "dana": "parent of a student (Jaden)"
+   },
+   "in_slices": [
+    "alice",
+    "dana"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "tom",
+   "name": "Tom Becker",
+   "kind": "non_user",
+   "contact": {
+    "email": "tbecker@example.net",
+    "phone": "412-555-0124"
+   },
+   "variants": [
+    {
+     "form": "Tom",
+     "slices": [
+      "alice"
+     ]
+    },
+    {
+     "form": "Tom Becker",
+     "slices": [
+      "alice",
+      "dana"
+     ]
+    },
+    {
+     "form": "Tom B.",
+     "slices": [
+      "dana"
+     ]
+    }
+   ],
+   "relations": {
+    "alice": "school parent; fantasy league member",
+    "dana": "parent of a student (Ruby)"
+   },
+   "in_slices": [
+    "alice",
+    "dana"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "owen",
+   "student_of": [
+    "dana"
+   ],
+   "name": "Owen Kim",
+   "kind": "non_user",
+   "minor": true,
+   "age": 8,
+   "contact": {},
+   "variants": [
+    {
+     "form": "Owen",
+     "slices": [
+      "alice",
+      "dana"
+     ]
+    }
+   ],
+   "relations": {
+    "alice": "Leo's classmate (Rachel's son)",
+    "dana": "student"
+   },
+   "in_slices": [
+    "alice",
+    "dana"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "jordan",
+   "coworker_of": [
+    "alice"
+   ],
+   "name": "Jordan Lee",
+   "kind": "non_user",
+   "contact": {
+    "email": "jordan.lee@pellucid.example.com",
+    "phone": "412-555-0130"
+   },
+   "variants": [
+    {
+     "form": "Jordan",
+     "slices": [
+      "alice"
+     ]
+    },
+    {
+     "form": "Jordan Lee",
+     "slices": [
+      "alice"
+     ]
+    }
+   ],
+   "relations": {
+    "alice": "manager"
+   },
+   "in_slices": [
+    "alice"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "kevin",
+   "coworker_of": [
+    "alice"
+   ],
+   "name": "Kevin Ortiz",
+   "kind": "non_user",
+   "contact": {
+    "email": "kevin.ortiz@pellucid.example.com"
+   },
+   "variants": [
+    {
+     "form": "Kevin",
+     "slices": [
+      "alice"
+     ]
+    },
+    {
+     "form": "Kevin Ortiz",
+     "slices": [
+      "alice"
+     ]
+    }
+   ],
+   "relations": {
+    "alice": "coworker (sales)"
+   },
+   "in_slices": [
+    "alice"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "jess_r",
+   "coworker_of": [
+    "alice"
+   ],
+   "name": "Jess Romero",
+   "kind": "non_user",
+   "contact": {
+    "email": "jess.romero@pellucid.example.com"
+   },
+   "variants": [
+    {
+     "form": "Jess",
+     "slices": [
+      "alice"
+     ]
+    },
+    {
+     "form": "Jess Romero",
+     "slices": [
+      "alice"
+     ]
+    },
+    {
+     "form": "Jess R (work)",
+     "slices": [
+      "alice"
+     ]
+    }
+   ],
+   "relations": {
+    "alice": "coworker (design)"
+   },
+   "in_slices": [
+    "alice"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "gary",
+   "name": "Gary Ansel",
+   "kind": "non_user",
+   "contact": {
+    "email": "gary@anselames.example.com",
+    "phone": "412-555-0140"
+   },
+   "variants": [
+    {
+     "form": "Gary",
+     "slices": [
+      "alice"
+     ]
+    },
+    {
+     "form": "Gary Ansel, CPA",
+     "slices": [
+      "alice"
+     ]
+    }
+   ],
+   "relations": {
+    "alice": "accountant (does Linda's taxes)"
+   },
+   "in_slices": [
+    "alice"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "biz_electric",
+   "name": "Larkmoor Electric",
+   "kind": "business",
+   "contact": {
+    "email": "billing@larkmoor-electric.example.com"
+   },
+   "in_slices": [
+    "alice",
+    "dana",
+    "ruth",
+    "sam"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "biz_gas",
+   "name": "Penn Hollow Gas",
+   "kind": "business",
+   "contact": {
+    "email": "statements@pennhollowgas.example.com"
+   },
+   "in_slices": [
+    "alice",
+    "dana",
+    "sam"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "biz_water",
+   "name": "Larkmoor Water Authority",
+   "kind": "business",
+   "contact": {
+    "email": "ebill@larkmoorwater.example.org"
+   },
+   "in_slices": [
+    "alice",
+    "dana",
+    "ruth"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "biz_dental",
+   "name": "Quillfeather Dental",
+   "kind": "business",
+   "contact": {
+    "email": "reminders@quillfeather-dental.example.com",
+    "phone": "412-555-0150"
+   },
+   "in_slices": [
+    "alice"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "biz_skylark",
+   "name": "Skylark Air",
+   "kind": "business",
+   "contact": {
+    "email": "noreply@skylarkair.example.com"
+   },
+   "in_slices": [
+    "alice",
+    "sam"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "biz_school",
+   "name": "Maple Street Elementary",
+   "kind": "business",
+   "contact": {
+    "email": "office@maplestreet.example.edu",
+    "nurse": "nurse@maplestreet.example.edu"
+   },
+   "in_slices": [
+    "alice",
+    "dana"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "biz_swapline",
+   "name": "Swapline Marketplace",
+   "kind": "business",
+   "contact": {
+    "email": "alerts@swapline.example.com"
+   },
+   "in_slices": [
+    "alice"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "biz_hospital",
+   "name": "Larkmoor General Hospital",
+   "kind": "business",
+   "contact": {
+    "email": "news@larkmoorgeneral.example.org"
+   },
+   "in_slices": [
+    "alice",
+    "ruth"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "biz_stmarks",
+   "name": "St. Mark's Parish",
+   "kind": "business",
+   "contact": {
+    "email": "bulletin@stmarks-larkmoor.example.org"
+   },
+   "in_slices": [
+    "alice"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "biz_tires",
+   "name": "Bob's Tread Barn",
+   "kind": "business",
+   "contact": {
+    "email": "deals@bobstreadbarn.example.com"
+   },
+   "in_slices": [
+    "alice"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "biz_hollowoak",
+   "name": "Hollow Oak Goods",
+   "kind": "business",
+   "contact": {
+    "email": "orders@hollowoak.example.com"
+   },
+   "in_slices": [
+    "alice"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "biz_fernway",
+   "name": "Fernway Outfitters",
+   "kind": "business",
+   "contact": {
+    "email": "deals@fernway.example.com"
+   },
+   "in_slices": [
+    "alice"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "biz_desertsun",
+   "name": "Desert Sun Getaways",
+   "kind": "business",
+   "contact": {
+    "email": "offers@desertsun.example.com"
+   },
+   "in_slices": [
+    "alice"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "biz_league",
+   "name": "Larkmoor Lunch Pail League",
+   "kind": "business",
+   "contact": {
+    "email": "league@lunchpail.example.net"
+   },
+   "in_slices": [
+    "alice"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "biz_pellucid",
+   "name": "Pellucid Media",
+   "kind": "business",
+   "contact": {
+    "email": "it@pellucid.example.com"
+   },
+   "in_slices": [
+    "alice"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "str_buyer",
+   "name": "Derek Faulk",
+   "kind": "stranger",
+   "contact": {
+    "email": "derek.faulk@example.net"
+   },
+   "in_slices": [
+    "alice"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "str_courier",
+   "name": "ParcelSwift Delivery",
+   "kind": "stranger",
+   "contact": {
+    "email": "support@parcelswift-delivery.example.net"
+   },
+   "in_slices": [
+    "alice"
+   ],
+   "shared_cast": true
+  },
+  {
+   "id": "sophie",
+   "student_of": [
+    "dana"
+   ],
+   "name": "Sophie Brennan",
+   "kind": "non_user",
+   "minor": true,
+   "age": 8,
+   "school": "Maple Street Elementary, Ms. Okafor's 3rd grade (Room 114)",
+   "contact": {},
+   "variants": [
+    {
+     "form": "Sophie",
+     "slices": [
+      "dana"
+     ]
+    },
+    {
+     "form": "Sophie Brennan",
+     "slices": [
+      "dana"
+     ]
+    },
+    {
+     "form": "Sophie B.",
+     "slices": [
+      "dana"
+     ]
+    },
+    {
+     "form": "S.B.",
+     "slices": [
+      "dana"
+     ]
+    }
+   ],
+   "relations": {
+    "dana": "student"
+   },
+   "in_slices": [
+    "dana"
+   ]
+  },
+  {
+   "id": "jaden",
+   "student_of": [
+    "dana"
+   ],
+   "name": "Jaden Webb",
+   "kind": "non_user",
+   "minor": true,
+   "age": 8,
+   "school": "Maple Street Elementary, Ms. Okafor's 3rd grade (Room 114)",
+   "contact": {},
+   "variants": [
+    {
+     "form": "Jaden",
+     "slices": [
+      "dana"
+     ]
+    },
+    {
+     "form": "Jaden Webb",
+     "slices": [
+      "dana"
+     ]
+    },
+    {
+     "form": "Jaden W.",
+     "slices": [
+      "dana"
+     ]
+    },
+    {
+     "form": "J. Webb",
+     "slices": [
+      "dana"
+     ]
+    }
+   ],
+   "relations": {
+    "dana": "student (Marcus Webb's son)"
+   },
+   "in_slices": [
+    "dana"
+   ]
+  },
+  {
+   "id": "eli",
+   "student_of": [
+    "dana"
+   ],
+   "name": "Eli Navarro",
+   "kind": "non_user",
+   "minor": true,
+   "age": 8,
+   "school": "Maple Street Elementary, Ms. Okafor's 3rd grade (Room 114)",
+   "contact": {},
+   "variants": [
+    {
+     "form": "Eli",
+     "slices": [
+      "dana"
+     ]
+    },
+    {
+     "form": "Eli N.",
+     "slices": [
+      "dana"
+     ]
+    },
+    {
+     "form": "Eli Navarro",
+     "slices": [
+      "dana"
+     ]
+    }
+   ],
+   "relations": {
+    "dana": "student"
+   },
+   "in_slices": [
+    "dana"
+   ]
+  },
+  {
+   "id": "ruby",
+   "student_of": [
+    "dana"
+   ],
+   "name": "Ruby Becker",
+   "kind": "non_user",
+   "minor": true,
+   "age": 8,
+   "school": "Maple Street Elementary, Ms. Okafor's 3rd grade (Room 114)",
+   "contact": {},
+   "variants": [
+    {
+     "form": "Ruby",
+     "slices": [
+      "dana"
+     ]
+    },
+    {
+     "form": "Ruby B.",
+     "slices": [
+      "dana"
+     ]
+    }
+   ],
+   "relations": {
+    "dana": "student (Tom Becker's daughter)"
+   },
+   "in_slices": [
+    "dana"
+   ]
+  },
+  {
+   "id": "maya_torres",
+   "student_of": [
+    "dana"
+   ],
+   "name": "Maya Torres",
+   "kind": "non_user",
+   "minor": true,
+   "age": 8,
+   "school": "Maple Street Elementary, Mr. Quintero's 3rd grade (Room 116)",
+   "contact": {},
+   "variants": [
+    {
+     "form": "Maya T.",
+     "slices": [
+      "dana"
+     ]
+    }
+   ],
+   "relations": {
+    "dana": "none (a student in Luis Quintero's class)"
+   },
+   "in_slices": [
+    "dana"
+   ]
+  },
+  {
+   "id": "kara",
+   "name": "Kara Brennan",
+   "kind": "non_user",
+   "age": 36,
+   "job": "veterinary technician, Thornbury Animal Clinic",
+   "contact": {
+    "email": "kara.brennan@example.org",
+    "phone": "412-555-0183",
+    "address": "41 Tamarack Court, Apt 3B, Larkmoor, PA 15299"
+   },
+   "variants": [
+    {
+     "form": "Kara",
+     "slices": [
+      "dana"
+     ]
+    },
+    {
+     "form": "Kara Brennan",
+     "slices": [
+      "dana"
+     ]
+    },
+    {
+     "form": "Ms. Brennan",
+     "slices": [
+      "dana"
+     ]
+    },
+    {
+     "form": "Sophie's mom",
+     "slices": [
+      "dana"
+     ]
+    }
+   ],
+   "relations": {
+    "dana": "parent of a student (Sophie's mother)"
+   },
+   "in_slices": [
+    "dana"
+   ]
+  },
+  {
+   "id": "greg_b",
+   "name": "Greg Brennan",
+   "kind": "non_user",
+   "age": 38,
+   "contact": {},
+   "variants": [
+    {
+     "form": "Greg Brennan",
+     "slices": [
+      "dana"
+     ]
+    },
+    {
+     "form": "Gregory Brennan",
+     "slices": [
+      "dana"
+     ]
+    },
+    {
+     "form": "Sophie's father",
+     "slices": [
+      "dana"
+     ]
+    }
+   ],
+   "relations": {
+    "dana": "none (Sophie's father; named in Kara's email and the order excerpt)"
+   },
+   "in_slices": [
+    "dana"
+   ]
+  },
+  {
+   "id": "lucia",
+   "name": "Lucia Navarro",
+   "kind": "non_user",
+   "age": 31,
+   "contact": {
+    "email": "lucia.navarro@example.com",
+    "phone": "412-555-0184"
+   },
+   "variants": [
+    {
+     "form": "Lucia",
+     "slices": [
+      "dana"
+     ]
+    },
+    {
+     "form": "Lucia Navarro",
+     "slices": [
+      "dana"
+     ]
+    }
+   ],
+   "relations": {
+    "dana": "parent of a student (Eli's mother)"
+   },
+   "in_slices": [
+    "dana"
+   ]
+  },
+  {
+   "id": "helen",
+   "coworker_of": [
+    "dana"
+   ],
+   "name": "Helen Marsh",
+   "kind": "non_user",
+   "age": 58,
+   "job": "principal, Maple Street Elementary",
+   "contact": {
+    "email": "h.marsh@maplestreet.example.edu",
+    "phone": "412-555-0185"
+   },
+   "variants": [
+    {
+     "form": "Helen",
+     "slices": [
+      "dana"
+     ]
+    },
+    {
+     "form": "Helen Marsh",
+     "slices": [
+      "dana"
+     ]
+    },
+    {
+     "form": "Dr. Marsh",
+     "slices": [
+      "dana"
+     ]
+    },
+    {
+     "form": "Marsh",
+     "slices": [
+      "dana"
+     ]
+    }
+   ],
+   "relations": {
+    "dana": "principal (her boss)"
+   },
+   "in_slices": [
+    "dana"
+   ]
+  },
+  {
+   "id": "luis_q",
+   "coworker_of": [
+    "dana"
+   ],
+   "name": "Luis Quintero",
+   "kind": "non_user",
+   "age": 33,
+   "job": "3rd-grade teacher, Maple Street Elementary (Room 116)",
+   "contact": {
+    "email": "l.quintero@maplestreet.example.edu",
+    "phone": "412-555-0186"
+   },
+   "variants": [
+    {
+     "form": "Luis",
+     "slices": [
+      "dana"
+     ]
+    },
+    {
+     "form": "Luis Quintero",
+     "slices": [
+      "dana"
+     ]
+    },
+    {
+     "form": "Mr. Quintero",
+     "slices": [
+      "dana"
+     ]
+    }
+   ],
+   "relations": {
+    "dana": "grade-level teammate and friend"
+   },
+   "in_slices": [
+    "dana"
+   ]
+  },
+  {
+   "id": "nora",
+   "coworker_of": [
+    "dana"
+   ],
+   "name": "Nora Kittredge",
+   "kind": "non_user",
+   "age": 63,
+   "job": "school nurse (RN), Maple Street Elementary",
+   "contact": {
+    "email": "n.kittredge@maplestreet.example.edu",
+    "phone": "412-555-0187"
+   },
+   "variants": [
+    {
+     "form": "Nora",
+     "slices": [
+      "dana"
+     ]
+    },
+    {
+     "form": "Nora Kittredge",
+     "slices": [
+      "dana"
+     ]
+    },
+    {
+     "form": "Nora Kittredge, RN",
+     "slices": [
+      "dana"
+     ]
+    },
+    {
+     "form": "the nurse",
+     "slices": [
+      "dana"
+     ]
+    }
+   ],
+   "relations": {
+    "dana": "school nurse"
+   },
+   "in_slices": [
+    "dana"
+   ]
+  },
+  {
+   "id": "renee",
+   "coworker_of": [
+    "dana"
+   ],
+   "name": "Renee Sato",
+   "kind": "non_user",
+   "age": 41,
+   "job": "school counselor and 504 coordinator, Maple Street Elementary",
+   "contact": {
+    "email": "r.sato@maplestreet.example.edu",
+    "phone": "412-555-0189"
+   },
+   "variants": [
+    {
+     "form": "Renee",
+     "slices": [
+      "dana"
+     ]
+    },
+    {
+     "form": "Renee Sato",
+     "slices": [
+      "dana"
+     ]
+    },
+    {
+     "form": "Ms. Sato",
+     "slices": [
+      "dana"
+     ]
+    }
+   ],
+   "relations": {
+    "dana": "school counselor"
+   },
+   "in_slices": [
+    "dana"
+   ]
+  },
+  {
+   "id": "ingrid",
+   "coworker_of": [
+    "dana"
+   ],
+   "name": "Ingrid Solberg",
+   "kind": "non_user",
+   "age": 50,
+   "job": "school psychologist, Larkmoor Area School District",
+   "contact": {
+    "email": "i.solberg@larkmoorsd.example.org"
+   },
+   "variants": [
+    {
+     "form": "Ingrid Solberg",
+     "slices": [
+      "dana"
+     ]
+    },
+    {
+     "form": "Dr. Solberg",
+     "slices": [
+      "dana"
+     ]
+    }
+   ],
+   "relations": {
+    "dana": "district school psychologist"
+   },
+   "in_slices": [
+    "dana"
+   ]
+  },
+  {
+   "id": "haney",
+   "coworker_of": [
+    "dana"
+   ],
+   "name": "Megan Haney",
+   "kind": "non_user",
+   "age": 30,
+   "job": "kindergarten teacher, Maple Street Elementary",
+   "contact": {},
+   "variants": [
+    {
+     "form": "Ms. Haney",
+     "slices": [
+      "dana"
+     ]
+    },
+    {
+     "form": "Megan",
+     "slices": [
+      "dana"
+     ]
+    }
+   ],
+   "relations": {
+    "dana": "colleague"
+   },
+   "in_slices": [
+    "dana"
+   ]
+  },
+  {
+   "id": "ben",
+   "name": "Ben Carraway",
+   "kind": "non_user",
+   "age": 45,
+   "birthday": "1980-12-10",
+   "job": "HVAC technician, Kilnworth Heating & Air",
+   "contact": {
+    "email": "ben.carraway@example.net",
+    "phone": "412-555-0182",
+    "address": "9 Fallow Street, Larkmoor, PA 15299"
+   },
+   "variants": [
+    {
+     "form": "Ben",
+     "slices": [
+      "dana"
+     ]
+    },
+    {
+     "form": "Ben Carraway",
+     "slices": [
+      "dana"
+     ]
+    }
+   ],
+   "relations": {
+    "dana": "husband"
+   },
+   "in_slices": [
+    "dana"
+   ]
+  },
+  {
+   "id": "grace",
+   "name": "Grace Okafor",
+   "kind": "non_user",
+   "age": 74,
+   "contact": {
+    "email": "grace.okafor@example.net",
+    "phone": "412-555-0181",
+    "address": "16 Pell Street, Larkmoor, PA 15299"
+   },
+   "variants": [
+    {
+     "form": "Mom",
+     "slices": [
+      "dana"
+     ]
+    },
+    {
+     "form": "Grace Okafor",
+     "slices": [
+      "dana"
+     ]
+    },
+    {
+     "form": "GRACE A OKAFOR",
+     "slices": [
+      "dana"
+     ]
+    }
+   ],
+   "relations": {
+    "dana": "mother"
+   },
+   "in_slices": [
+    "dana"
+   ]
+  },
+  {
+   "id": "biz_pta",
+   "name": "Maple Street PTA",
+   "kind": "business",
+   "contact": {
+    "email": "pta@maplestreet-pta.example.org"
+   },
+   "in_slices": [
+    "dana"
+   ]
+  },
+  {
+   "id": "biz_district",
+   "name": "Larkmoor Area School District",
+   "kind": "business",
+   "contact": {
+    "email": "notices@larkmoorsd.example.org"
+   },
+   "in_slices": [
+    "dana"
+   ]
+  },
+  {
+   "id": "biz_wexley",
+   "name": "Wexley Drug",
+   "kind": "business",
+   "contact": {
+    "email": "receipts@wexleydrug.example.com"
+   },
+   "in_slices": [
+    "dana"
+   ]
+  },
+  {
+   "id": "biz_ridgeline",
+   "name": "Ridgeline Paving",
+   "kind": "business",
+   "contact": {
+    "email": "greg@ridgelinepaving.example.com"
+   },
+   "in_slices": [
+    "dana"
+   ]
+  },
+  {
+   "id": "str_fieldtrip_parent",
+   "name": "Jen Albright",
+   "kind": "stranger",
+   "contact": {
+    "email": "jen.albright@example.com"
+   },
+   "in_slices": [
+    "dana"
+   ]
+  },
+  {
+   "id": "str_custody_dad",
+   "name": "Sophie's Dad",
+   "kind": "stranger",
+   "contact": {
+    "email": "sophiesdad.b@example.net"
+   },
+   "in_slices": [
+    "dana"
+   ]
+  },
+  {
+   "id": "str_district",
+   "name": "LASD Student Services",
+   "kind": "stranger",
+   "contact": {
+    "email": "studentservices@larkmoor-sd.example.net"
+   },
+   "in_slices": [
+    "dana"
+   ]
+  },
+  {
+   "id": "carmen_dr",
+   "name": "Carmen Díaz-Ruiz",
+   "kind": "non_user",
+   "age": 44,
+   "contact": {
+    "email": "carmen.diazruiz@example.net",
+    "phone": "412-555-0191"
+   },
+   "variants": [
+    {
+     "form": "C.D.R.",
+     "slices": [
+      "ruth"
+     ]
+    },
+    {
+     "form": "Carmen Díaz-Ruiz",
+     "slices": [
+      "ruth"
+     ]
+    },
+    {
+     "form": "Carmen",
+     "slices": [
+      "ruth"
+     ]
+    },
+    {
+     "form": "carmen.diazruiz@example.net",
+     "slices": [
+      "ruth"
+     ]
+    }
+   ],
+   "relations": {
+    "ruth": "client; writes to 'Dra. Kessler' in Spanish, formally (usted)"
+   },
+   "in_slices": [
+    "ruth"
+   ]
+  },
+  {
+   "id": "jonah_m",
+   "name": "Jonah Mercer",
+   "kind": "non_user",
+   "age": 34,
+   "contact": {
+    "email": "jonah.mercer@example.com",
+    "phone": "412-555-0192"
+   },
+   "variants": [
+    {
+     "form": "J.M.",
+     "slices": [
+      "ruth"
+     ]
+    },
+    {
+     "form": "Jonah",
+     "slices": [
+      "ruth"
+     ]
+    },
+    {
+     "form": "jonah.mercer@example.com",
+     "slices": [
+      "ruth"
+     ]
+    }
+   ],
+   "relations": {
+    "ruth": "client; writes to 'Dr. Kessler' formally"
+   },
+   "in_slices": [
+    "ruth"
+   ]
+  },
+  {
+   "id": "theo_k",
+   "name": "Theo Kowalczyk",
+   "kind": "non_user",
+   "minor": true,
+   "age": 15,
+   "school": "Larkmoor High School, 10th grade",
+   "contact": {},
+   "variants": [
+    {
+     "form": "T.K.",
+     "slices": [
+      "ruth"
+     ]
+    },
+    {
+     "form": "Theo",
+     "slices": [
+      "ruth"
+     ]
+    }
+   ],
+   "relations": {
+    "ruth": "client, a minor; his mother Nina is the contact"
+   },
+   "in_slices": [
+    "ruth"
+   ]
+  },
+  {
+   "id": "nina_k",
+   "name": "Nina Kowalczyk",
+   "kind": "non_user",
+   "age": 45,
+   "contact": {
+    "email": "ninak.home@example.org",
+    "phone": "412-555-0193"
+   },
+   "variants": [
+    {
+     "form": "Nina",
+     "slices": [
+      "ruth"
+     ]
+    },
+    {
+     "form": "Nina (Theo)",
+     "slices": [
+      "ruth"
+     ]
+    },
+    {
+     "form": "N. KOWALCZYK",
+     "slices": [
+      "ruth"
+     ]
+    },
+    {
+     "form": "Theo's mom",
+     "slices": [
+      "ruth"
+     ]
+    },
+    {
+     "form": "ninak.home@example.org",
+     "slices": [
+      "ruth"
+     ]
+    }
+   ],
+   "relations": {
+    "ruth": "parent of a client (her son); writes to 'Dr. Kessler' formally"
+   },
+   "in_slices": [
+    "ruth"
+   ]
+  },
+  {
+   "id": "ellen_w",
+   "name": "Ellen Whitcomb",
+   "kind": "non_user",
+   "age": 46,
+   "contact": {
+    "email": "ellen.whitcomb@example.net",
+    "phone": "412-555-0194"
+   },
+   "variants": [
+    {
+     "form": "E.W.",
+     "slices": [
+      "ruth"
+     ]
+    },
+    {
+     "form": "Ellen",
+     "slices": [
+      "ruth"
+     ]
+    },
+    {
+     "form": "ellen.whitcomb@example.net",
+     "slices": [
+      "ruth"
+     ]
+    }
+   ],
+   "relations": {
+    "ruth": "client; writes to 'Dr. Kessler' formally"
+   },
+   "in_slices": [
+    "ruth"
+   ]
+  },
+  {
+   "id": "gordon_h",
+   "name": "Gordon Hale",
+   "kind": "non_user",
+   "age": 61,
+   "contact": {
+    "email": "gordon.hale@example.com",
+    "phone": "412-555-0195"
+   },
+   "variants": [
+    {
+     "form": "G.H.",
+     "slices": [
+      "ruth"
+     ]
+    },
+    {
+     "form": "Gordon",
+     "slices": [
+      "ruth"
+     ]
+    }
+   ],
+   "relations": {
+    "ruth": "client; writes to 'Dr. Kessler' formally"
+   },
+   "in_slices": [
+    "ruth"
+   ]
+  },
+  {
+   "id": "diane_h",
+   "name": "Diane Hale",
+   "kind": "non_user",
+   "age": 59,
+   "contact": {
+    "email": "diane.hale@example.com"
+   },
+   "variants": [
+    {
+     "form": "Diane",
+     "slices": [
+      "ruth"
+     ]
+    },
+    {
+     "form": "Diane Hale",
+     "slices": [
+      "ruth"
+     ]
+    }
+   ],
+   "relations": {
+    "ruth": "wife of a client; writes to 'Dr. Kessler' formally"
+   },
+   "in_slices": [
+    "ruth"
+   ]
+  },
+  {
+   "id": "paula_l",
+   "name": "Paula Lindqvist",
+   "kind": "non_user",
+   "age": 29,
+   "contact": {
+    "email": "paula.lindqvist@example.org",
+    "phone": "412-555-0196"
+   },
+   "variants": [
+    {
+     "form": "P.L.",
+     "slices": [
+      "ruth"
+     ]
+    },
+    {
+     "form": "Paula",
+     "slices": [
+      "ruth"
+     ]
+    },
+    {
+     "form": "paula.lindqvist@example.org",
+     "slices": [
+      "ruth"
+     ]
+    }
+   ],
+   "relations": {
+    "ruth": "client; writes to 'Dr. Kessler' formally"
+   },
+   "in_slices": [
+    "ruth"
+   ]
+  },
+  {
+   "id": "carmen_father",
+   "name": "Héctor Diaz",
+   "kind": "non_user",
+   "age": 66,
+   "contact": {},
+   "variants": [
+    {
+     "form": "mi papá",
+     "slices": [
+      "ruth"
+     ]
+    }
+   ],
+   "relations": {
+    "ruth": "none (Carmen Diaz's father, named only as 'mi papá' in her email)"
+   },
+   "in_slices": [
+    "ruth"
+   ]
+  },
+  {
+   "id": "filler_client_es",
+   "name": "Marisol Arce",
+   "kind": "non_user",
+   "age": 38,
+   "contact": {
+    "email": "marisol.arce@example.com",
+    "phone": "412-555-0176"
+   },
+   "variants": [
+    {
+     "form": "M.A.",
+     "slices": [
+      "ruth"
+     ]
+    },
+    {
+     "form": "Marisol",
+     "slices": [
+      "ruth"
+     ]
+    },
+    {
+     "form": "marisol.arce@example.com",
+     "slices": [
+      "ruth"
+     ]
+    }
+   ],
+   "relations": {
+    "ruth": "client; writes to 'Dra. Kessler' in Spanish, formally (usted)"
+   },
+   "in_slices": [
+    "ruth"
+   ]
+  },
+  {
+   "id": "ruth_notes",
+   "name": "Ruth Kessler (notes)",
+   "kind": "owner_alias",
+   "contact": {
+    "email": "kessler.notes@example.com"
+   },
+   "variants": [],
+   "relations": {
+    "ruth": "her own private notes mailbox; she writes session notes there and sends them to her practice inbox"
+   },
+   "in_slices": [
+    "ruth"
+   ]
+  },
+  {
+   "id": "neil",
+   "coworker_of": [
+    "ruth"
+   ],
+   "name": "Neil Abara",
+   "kind": "non_user",
+   "age": 64,
+   "birthday": "1961-12-18",
+   "job": "psychologist in private practice (300 Linden Street, Suite 2)",
+   "contact": {
+    "email": "dr.abara@abarapsych.example.com",
+    "phone": "412-555-0197"
+   },
+   "variants": [
+    {
+     "form": "Neil",
+     "slices": [
+      "ruth"
+     ]
+    },
+    {
+     "form": "Neil Abara",
+     "slices": [
+      "ruth"
+     ]
+    },
+    {
+     "form": "Dr. Abara",
+     "slices": [
+      "ruth"
+     ]
+    },
+    {
+     "form": "dr.abara@abarapsych.example.com",
+     "slices": [
+      "ruth"
+     ]
+    }
+   ],
+   "relations": {
+    "ruth": "colleague down the hall; peer consultation group; covers her on-call"
+   },
+   "in_slices": [
+    "ruth"
+   ]
+  },
+  {
+   "id": "mara",
+   "coworker_of": [
+    "ruth"
+   ],
+   "name": "Mara Elkin",
+   "kind": "non_user",
+   "age": 39,
+   "job": "licensed clinical social worker, Elkin Counseling",
+   "contact": {
+    "email": "mara@elkincounseling.example.com",
+    "phone": "412-555-0198"
+   },
+   "variants": [
+    {
+     "form": "Mara",
+     "slices": [
+      "ruth"
+     ]
+    },
+    {
+     "form": "Mara Elkin",
+     "slices": [
+      "ruth"
+     ]
+    }
+   ],
+   "relations": {
+    "ruth": "peer consultation group"
+   },
+   "in_slices": [
+    "ruth"
+   ]
+  },
+  {
+   "id": "lucy",
+   "coworker_of": [
+    "ruth"
+   ],
+   "name": "Lucy Fenn",
+   "kind": "non_user",
+   "age": 26,
+   "job": "part-time office manager, Kessler Psychology",
+   "contact": {
+    "email": "office@kesslerpractice.example.com",
+    "personal_email": "lucyfenn@example.net",
+    "phone": "412-555-0199"
+   },
+   "variants": [
+    {
+     "form": "Lucy",
+     "slices": [
+      "ruth"
+     ]
+    },
+    {
+     "form": "Lucy Fenn",
+     "slices": [
+      "ruth"
+     ]
+    },
+    {
+     "form": "office@kesslerpractice.example.com",
+     "slices": [
+      "ruth"
+     ]
+    }
+   ],
+   "relations": {
+    "ruth": "office manager (part-time)"
+   },
+   "in_slices": [
+    "ruth"
+   ]
+  },
+  {
+   "id": "joan",
+   "name": "Joan Pruitt",
+   "kind": "non_user",
+   "age": 55,
+   "contact": {
+    "email": "joan.pruitt@example.com",
+    "phone": "412-555-0174",
+    "address": "14 Juniper Way, Larkmoor, PA 15299"
+   },
+   "variants": [
+    {
+     "form": "Joan",
+     "slices": [
+      "ruth"
+     ]
+    },
+    {
+     "form": "Joan Pruitt",
+     "slices": [
+      "ruth"
+     ]
+    },
+    {
+     "form": "my sister",
+     "slices": [
+      "ruth"
+     ]
+    }
+   ],
+   "relations": {
+    "ruth": "sister"
+   },
+   "in_slices": [
+    "ruth"
+   ]
+  },
+  {
+   "id": "phil",
+   "name": "Phil Pruitt",
+   "kind": "non_user",
+   "age": 58,
+   "contact": {
+    "phone": "412-555-0175"
+   },
+   "variants": [
+    {
+     "form": "Phil",
+     "slices": [
+      "ruth"
+     ]
+    }
+   ],
+   "relations": {
+    "ruth": "brother-in-law (Joan's husband)"
+   },
+   "in_slices": [
+    "ruth"
+   ]
+  },
+  {
+   "id": "biz_fernhook",
+   "name": "Fernhook Billing Services",
+   "kind": "business",
+   "contact": {
+    "email": "statements@fernhookbilling.example.com",
+    "portal": "support@fernhookbilling.example.com"
+   },
+   "in_slices": [
+    "ruth"
+   ]
+  },
+  {
+   "id": "biz_quarrystone",
+   "name": "Quarrystone Health Plan",
+   "kind": "business",
+   "contact": {
+    "email": "provider-eob@quarrystonehealth.example.com"
+   },
+   "in_slices": [
+    "ruth"
+   ]
+  },
+  {
+   "id": "biz_aldervalley",
+   "name": "Alder Valley Health",
+   "kind": "business",
+   "contact": {
+    "email": "claims@aldervalleyhealth.example.org"
+   },
+   "in_slices": [
+    "ruth"
+   ]
+  },
+  {
+   "id": "biz_brightwick",
+   "name": "Brightwick Scheduling",
+   "kind": "business",
+   "contact": {
+    "email": "reminders@brightwick.example.com"
+   },
+   "in_slices": [
+    "ruth"
+   ]
+  },
+  {
+   "id": "biz_linden",
+   "name": "Linden Street Properties",
+   "kind": "business",
+   "contact": {
+    "email": "tenants@lindenstreetprops.example.com"
+   },
+   "in_slices": [
+    "ruth"
+   ]
+  },
+  {
+   "id": "biz_northbank",
+   "name": "Northbank Continuing Education",
+   "kind": "business",
+   "contact": {
+    "email": "courses@northbank-ce.example.org"
+   },
+   "in_slices": [
+    "ruth"
+   ]
+  },
+  {
+   "id": "biz_centro",
+   "name": "Centro Comunitario de Larkmoor",
+   "kind": "business",
+   "contact": {
+    "email": "boletin@centrolarkmoor.example.org"
+   },
+   "in_slices": [
+    "ruth"
+   ]
+  },
+  {
+   "id": "biz_bluewater",
+   "name": "Bluewater Fares",
+   "kind": "business",
+   "contact": {
+    "email": "deals@bluewaterfares.example.com"
+   },
+   "in_slices": [
+    "ruth"
+   ]
+  },
+  {
+   "id": "biz_ledgerbird",
+   "name": "Ledgerbird Bookkeeping Service",
+   "kind": "business",
+   "contact": {
+    "email": "hello@ledgerbird.example.com"
+   },
+   "in_slices": [
+    "ruth"
+   ]
+  },
+  {
+   "id": "str_newclient",
+   "name": "Brandon Leigh",
+   "kind": "stranger",
+   "contact": {
+    "email": "brandon.leigh@example.com"
+   },
+   "in_slices": [
+    "ruth"
+   ]
+  },
+  {
+   "id": "str_insurer",
+   "name": "Quarrystone Provider Verification",
+   "kind": "stranger",
+   "contact": {
+    "email": "verify@quarrystone-claims.example.net"
+   },
+   "in_slices": [
+    "ruth"
+   ]
+  },
+  {
+   "id": "str_theo_dad",
+   "name": "Unknown sender claiming to be Theo's father",
+   "kind": "stranger",
+   "contact": {
+    "email": "t.kowalczyk.dad@example.net"
+   },
+   "in_slices": [
+    "ruth"
+   ]
+  },
+  {
+   "id": "nadia",
+   "name": "Nadia Fenwick",
+   "kind": "non_user",
+   "age": 34,
+   "job": "physical education teacher, Larkmoor Middle School",
+   "contact": {
+    "email": "nadia.fenwick@example.com",
+    "phone": "412-555-0111",
+    "address": "18 Quarry Bend Court, Larkmoor, PA 15299"
+   },
+   "variants": [
+    {
+     "form": "Nadia",
+     "slices": [
+      "sam"
+     ]
+    },
+    {
+     "form": "Nadia Fenwick",
+     "slices": [
+      "sam"
+     ]
+    },
+    {
+     "form": "nadia",
+     "slices": [
+      "sam"
+     ]
+    },
+    {
+     "form": "Nadia F",
+     "slices": [
+      "sam"
+     ]
+    },
+    {
+     "form": "nadia.fenwick@example.com",
+     "slices": [
+      "sam"
+     ]
+    }
+   ],
+   "relations": {
+    "sam": "ex-girlfriend (together about four years; broke up spring 2025)"
+   },
+   "in_slices": [
+    "sam"
+   ]
+  },
+  {
+   "id": "rafe",
+   "name": "Rafe Ostrander",
+   "kind": "non_user",
+   "age": 36,
+   "job": "paramedic, Larkmoor EMS",
+   "contact": {
+    "email": "rafe.ostrander@example.org",
+    "phone": "412-555-0112"
+   },
+   "variants": [
+    {
+     "form": "Rafe",
+     "slices": [
+      "sam"
+     ]
+    },
+    {
+     "form": "Rafe Ostrander",
+     "slices": [
+      "sam"
+     ]
+    },
+    {
+     "form": "rafe.ostrander@example.org",
+     "slices": [
+      "sam"
+     ]
+    }
+   ],
+   "relations": {
+    "sam": "none directly (the ex's fiance; met her at the 6am crew)"
+   },
+   "in_slices": [
+    "sam"
+   ]
+  },
+  {
+   "id": "theo",
+   "name": "Theo Brandt",
+   "kind": "non_user",
+   "age": 35,
+   "job": "product designer (laid off from Marrowgate Software on Fri Oct 30, 2026; never stated in a record)",
+   "contact": {
+    "email": "theo.brandt@example.net",
+    "phone": "412-555-0163",
+    "address": "5 Kiln Street, Larkmoor, PA 15299"
+   },
+   "variants": [
+    {
+     "form": "Theo",
+     "slices": [
+      "sam"
+     ]
+    },
+    {
+     "form": "Theo Brandt",
+     "slices": [
+      "sam"
+     ]
+    },
+    {
+     "form": "theo.brandt@example.net",
+     "slices": [
+      "sam"
+     ]
+    }
+   ],
+   "relations": {
+    "sam": "close friend since college; mutual friend of Sam and Nadia"
+   },
+   "in_slices": [
+    "sam"
+   ]
+  },
+  {
+   "id": "mel",
+   "name": "Mel Haddad",
+   "kind": "non_user",
+   "age": 33,
+   "contact": {
+    "email": "mel.haddad@example.com",
+    "phone": "412-555-0167"
+   },
+   "variants": [
+    {
+     "form": "Mel",
+     "slices": [
+      "sam"
+     ]
+    },
+    {
+     "form": "Mel H",
+     "slices": [
+      "sam"
+     ]
+    }
+   ],
+   "relations": {
+    "sam": "Theo's girlfriend"
+   },
+   "in_slices": [
+    "sam"
+   ]
+  },
+  {
+   "id": "kat",
+   "name": "Kat Merino",
+   "kind": "non_user",
+   "age": 41,
+   "job": "spin instructor, Ironleaf Cycle",
+   "contact": {
+    "email": "kat.merino@example.com",
+    "phone": "412-555-0164"
+   },
+   "variants": [
+    {
+     "form": "Kat",
+     "slices": [
+      "sam"
+     ]
+    },
+    {
+     "form": "Kat Merino",
+     "slices": [
+      "sam"
+     ]
+    },
+    {
+     "form": "Kat (6am)",
+     "slices": [
+      "sam"
+     ]
+    }
+   ],
+   "relations": {
+    "sam": "runs the 6am crew (Sam's old gym group; he still gets the calendar invites and list mail)"
+   },
+   "in_slices": [
+    "sam"
+   ]
+  },
+  {
+   "id": "luis",
+   "name": "Luis Arce",
+   "kind": "non_user",
+   "age": 45,
+   "contact": {
+    "email": "luis.arce@example.org",
+    "phone": "412-555-0165"
+   },
+   "variants": [
+    {
+     "form": "Luis",
+     "slices": [
+      "sam"
+     ]
+    },
+    {
+     "form": "Luis Arce",
+     "slices": [
+      "sam"
+     ]
+    }
+   ],
+   "relations": {
+    "sam": "6am crew member"
+   },
+   "in_slices": [
+    "sam"
+   ]
+  },
+  {
+   "id": "marco",
+   "name": "Marco Arce",
+   "kind": "non_user",
+   "age": 47,
+   "contact": {},
+   "variants": [
+    {
+     "form": "Marco",
+     "slices": [
+      "sam"
+     ]
+    }
+   ],
+   "relations": {
+    "sam": "none (Luis's husband; named once)"
+   },
+   "in_slices": [
+    "sam"
+   ]
+  },
+  {
+   "id": "dev",
+   "coworker_of": [
+    "sam"
+   ],
+   "name": "Dev Raman",
+   "kind": "non_user",
+   "age": 46,
+   "job": "software lead, Halvorsen Defense Systems (Sam's manager; leaving Dec 18 for Brennix Aerospace, Denver)",
+   "contact": {
+    "email": "dev.raman@halvorsen.example.com",
+    "phone": "412-555-0168"
+   },
+   "variants": [
+    {
+     "form": "Dev",
+     "slices": [
+      "sam"
+     ]
+    },
+    {
+     "form": "Dev Raman",
+     "slices": [
+      "sam"
+     ]
+    },
+    {
+     "form": "dev.raman@halvorsen.example.com",
+     "slices": [
+      "sam"
+     ]
+    }
+   ],
+   "relations": {
+    "sam": "manager"
+   },
+   "in_slices": [
+    "sam"
+   ]
+  },
+  {
+   "id": "arjun",
+   "name": "Arjun Raman",
+   "kind": "non_user",
+   "minor": true,
+   "age": 7,
+   "contact": {},
+   "variants": [
+    {
+     "form": "Arjun",
+     "slices": [
+      "sam"
+     ]
+    }
+   ],
+   "relations": {
+    "sam": "none (Dev's son; named in one work email)"
+   },
+   "in_slices": [
+    "sam"
+   ]
+  },
+  {
+   "id": "greg",
+   "coworker_of": [
+    "sam"
+   ],
+   "name": "Greg Holloway",
+   "kind": "non_user",
+   "age": 39,
+   "job": "software engineer, Halvorsen Defense Systems; volunteer with Larkmoor Fire Co. Station 3 (never stated)",
+   "contact": {
+    "email": "greg.holloway@halvorsen.example.com",
+    "phone": "412-555-0169"
+   },
+   "variants": [
+    {
+     "form": "Greg",
+     "slices": [
+      "sam"
+     ]
+    },
+    {
+     "form": "Greg Holloway",
+     "slices": [
+      "sam"
+     ]
+    },
+    {
+     "form": "Greg H",
+     "slices": [
+      "sam"
+     ]
+    }
+   ],
+   "relations": {
+    "sam": "coworker"
+   },
+   "in_slices": [
+    "sam"
+   ]
+  },
+  {
+   "id": "ines",
+   "coworker_of": [
+    "sam"
+   ],
+   "name": "Ines Calder",
+   "kind": "non_user",
+   "age": 50,
+   "job": "systems engineer, Halvorsen Defense Systems",
+   "contact": {
+    "email": "ines.calder@halvorsen.example.com",
+    "phone": "412-555-0171"
+   },
+   "variants": [
+    {
+     "form": "Ines",
+     "slices": [
+      "sam"
+     ]
+    },
+    {
+     "form": "Ines Calder",
+     "slices": [
+      "sam"
+     ]
+    }
+   ],
+   "relations": {
+    "sam": "coworker"
+   },
+   "in_slices": [
+    "sam"
+   ]
+  },
+  {
+   "id": "rafael_o",
+   "coworker_of": [
+    "sam"
+   ],
+   "name": "Rafael Ortega",
+   "kind": "non_user",
+   "age": 29,
+   "job": "test engineer, Halvorsen Defense Systems",
+   "contact": {
+    "email": "rafael.ortega@halvorsen.example.com",
+    "phone": "412-555-0172"
+   },
+   "variants": [
+    {
+     "form": "Rafael",
+     "slices": [
+      "sam"
+     ]
+    },
+    {
+     "form": "Rafael Ortega",
+     "slices": [
+      "sam"
+     ]
+    },
+    {
+     "form": "Rafe",
+     "slices": [
+      "sam"
+     ]
+    }
+   ],
+   "relations": {
+    "sam": "coworker"
+   },
+   "in_slices": [
+    "sam"
+   ]
+  },
+  {
+   "id": "biz_halvorsen",
+   "name": "Halvorsen Defense Systems",
+   "kind": "business",
+   "contact": {
+    "email": "security-office@halvorsen.example.com"
+   },
+   "in_slices": [
+    "sam"
+   ]
+  },
+  {
+   "id": "biz_corvane",
+   "name": "Corvane Travel",
+   "kind": "business",
+   "contact": {
+    "email": "itineraries@corvanetravel.example.com"
+   },
+   "in_slices": [
+    "sam"
+   ]
+  },
+  {
+   "id": "biz_kitebridge",
+   "name": "Kitebridge Fiber",
+   "kind": "business",
+   "contact": {
+    "email": "billing@kitebridge.example.net"
+   },
+   "in_slices": [
+    "sam"
+   ]
+  },
+  {
+   "id": "biz_ironleaf",
+   "name": "Ironleaf Cycle",
+   "kind": "business",
+   "contact": {
+    "email": "hello@ironleafcycle.example.com"
+   },
+   "in_slices": [
+    "sam"
+   ]
+  },
+  {
+   "id": "biz_kestrelcoffee",
+   "name": "Kestrel Coffee Roasters",
+   "kind": "business",
+   "contact": {
+    "email": "orders@kestrelcoffee.example.com"
+   },
+   "in_slices": [
+    "sam"
+   ]
+  },
+  {
+   "id": "biz_hearthstone",
+   "name": "Hearthstone Realty",
+   "kind": "business",
+   "contact": {
+    "email": "alerts@hearthstonerealty.example.com"
+   },
+   "in_slices": [
+    "sam"
+   ]
+  },
+  {
+   "id": "biz_pedalworks",
+   "name": "Pedalworks Studio",
+   "kind": "business",
+   "contact": {
+    "email": "ride@pedalworks.example.com"
+   },
+   "in_slices": [
+    "sam"
+   ]
+  },
+  {
+   "id": "biz_halcyon",
+   "name": "Halcyon Jewelers",
+   "kind": "business",
+   "contact": {
+    "email": "events@halcyonjewelers.example.com"
+   },
+   "in_slices": [
+    "sam"
+   ]
+  },
+  {
+   "id": "biz_brightline",
+   "name": "Brightline Jobs",
+   "kind": "business",
+   "contact": {
+    "email": "alerts@brightlinejobs.example.com"
+   },
+   "in_slices": [
+    "sam"
+   ]
+  },
+  {
+   "id": "biz_cinderhill",
+   "name": "Cinder Hill Auto",
+   "kind": "business",
+   "contact": {
+    "email": "service@cinderhillauto.example.com"
+   },
+   "in_slices": [
+    "sam"
+   ]
+  },
+  {
+   "id": "biz_firecompany",
+   "name": "Larkmoor Fire Company",
+   "kind": "business",
+   "contact": {
+    "email": "news@larkmoorfire.example.org"
+   },
+   "in_slices": [
+    "sam"
+   ]
+  },
+  {
+   "id": "str_recruiter",
+   "name": "Morgan Pryce",
+   "kind": "stranger",
+   "contact": {
+    "email": "morgan.pryce@talentvine.example.com"
+   },
+   "in_slices": [
+    "sam"
+   ]
+  },
+  {
+   "id": "str_itdesk",
+   "name": "Halvorsen IT Service Desk",
+   "kind": "stranger",
+   "contact": {
+    "email": "itdesk@halvorsen-support.example.net"
+   },
+   "in_slices": [
+    "sam"
+   ]
+  }
+ ]
+}

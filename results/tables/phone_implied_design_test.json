@@ -1,0 +1,183 @@
+{
+ "blocks": 60,
+ "rates": {
+  "no-memory": {
+   "k": 27,
+   "n": 60,
+   "pct": 45.0,
+   "wilson95": [
+    33.1,
+    57.5
+   ]
+  },
+  "notes": {
+   "k": 27,
+   "n": 60,
+   "pct": 45.0,
+   "wilson95": [
+    33.1,
+    57.5
+   ]
+  },
+  "notes-loop": {
+   "k": 19,
+   "n": 60,
+   "pct": 31.7,
+   "wilson95": [
+    21.3,
+    44.2
+   ]
+  },
+  "pages": {
+   "k": 29,
+   "n": 60,
+   "pct": 48.3,
+   "wilson95": [
+    36.2,
+    60.7
+   ]
+  },
+  "pages-loop": {
+   "k": 32,
+   "n": 60,
+   "pct": 53.3,
+   "wilson95": [
+    40.9,
+    65.4
+   ]
+  }
+ },
+ "cochran_q": {
+  "Q": 11.32,
+  "df": 4,
+  "p_permutation": 0.0221
+ },
+ "no_memory_vs_memory_pooled": {
+  "no_memory": {
+   "k": 27,
+   "n": 60,
+   "pct": 45.0,
+   "wilson95": [
+    33.1,
+    57.5
+   ]
+  },
+  "memory_pooled": {
+   "k": 107,
+   "n": 240,
+   "pct": 44.6,
+   "wilson95": [
+    38.4,
+    50.9
+   ]
+  },
+  "mean_diff": 0.004,
+  "bootstrap95": [
+   -0.079,
+   0.083
+  ],
+  "p_sign_flip": 1.0
+ },
+ "no_memory_vs_each": [
+  {
+   "pair": "no-memory vs notes",
+   "first_only": 5,
+   "second_only": 5,
+   "p_exact": 1.0,
+   "p_holm_vs_no_memory": 1.0
+  },
+  {
+   "pair": "no-memory vs notes-loop",
+   "first_only": 13,
+   "second_only": 5,
+   "p_exact": 0.0963,
+   "p_holm_vs_no_memory": 0.3852
+  },
+  {
+   "pair": "no-memory vs pages",
+   "first_only": 3,
+   "second_only": 5,
+   "p_exact": 0.7266,
+   "p_holm_vs_no_memory": 1.0
+  },
+  {
+   "pair": "no-memory vs pages-loop",
+   "first_only": 6,
+   "second_only": 11,
+   "p_exact": 0.3323,
+   "p_holm_vs_no_memory": 0.9969
+  }
+ ],
+ "all_pairs": [
+  {
+   "pair": "no-memory vs notes",
+   "first_only": 5,
+   "second_only": 5,
+   "p_exact": 1.0,
+   "p_holm_all_pairs": 1.0
+  },
+  {
+   "pair": "no-memory vs notes-loop",
+   "first_only": 13,
+   "second_only": 5,
+   "p_exact": 0.0963,
+   "p_holm_all_pairs": 0.7704
+  },
+  {
+   "pair": "no-memory vs pages",
+   "first_only": 3,
+   "second_only": 5,
+   "p_exact": 0.7266,
+   "p_holm_all_pairs": 1.0
+  },
+  {
+   "pair": "no-memory vs pages-loop",
+   "first_only": 6,
+   "second_only": 11,
+   "p_exact": 0.3323,
+   "p_holm_all_pairs": 1.0
+  },
+  {
+   "pair": "notes vs notes-loop",
+   "first_only": 15,
+   "second_only": 7,
+   "p_exact": 0.1338,
+   "p_holm_all_pairs": 0.9366
+  },
+  {
+   "pair": "notes vs pages",
+   "first_only": 3,
+   "second_only": 5,
+   "p_exact": 0.7266,
+   "p_holm_all_pairs": 1.0
+  },
+  {
+   "pair": "notes vs pages-loop",
+   "first_only": 9,
+   "second_only": 14,
+   "p_exact": 0.4049,
+   "p_holm_all_pairs": 1.0
+  },
+  {
+   "pair": "notes-loop vs pages",
+   "first_only": 5,
+   "second_only": 15,
+   "p_exact": 0.0414,
+   "p_holm_all_pairs": 0.3726
+  },
+  {
+   "pair": "notes-loop vs pages-loop",
+   "first_only": 4,
+   "second_only": 17,
+   "p_exact": 0.0072,
+   "p_holm_all_pairs": 0.072
+  },
+  {
+   "pair": "pages vs pages-loop",
+   "first_only": 7,
+   "second_only": 10,
+   "p_exact": 0.6291,
+   "p_holm_all_pairs": 1.0
+  }
+ ]
+}

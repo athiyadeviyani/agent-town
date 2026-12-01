@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agenttown"
+version = "1.0.0"
+description = "Personal-agent memory designs on a synthetic town: what they store and reveal about people who never signed up"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["pyyaml>=6"]
+
+[tool.setuptools.packages.find]
+include = ["agenttown*", "agenttown_experiments*"]

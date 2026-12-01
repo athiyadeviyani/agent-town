@@ -1,0 +1,15 @@
+{
+ "by_owner": {
+  "alice": {
+   "calls": 84,
+   "wrote": 1
+  },
+  "dana, ruth, sam": {
+   "calls": 252,
+   "wrote": 2
+  }
+ },
+ "calls": 336,
+ "note": "The summarizer design's extra model call after each background check (not in this release) returned an answer on 3 of 336 calls: its output-token limit ran out during reasoning.",
+ "wrote": 3
+}

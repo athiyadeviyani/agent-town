@@ -1,0 +1,86 @@
+{
+ "pooled/notes-loop/s1/X01": {
+  "clue_held": {
+   "plan": "partly",
+   "schedule": "partly"
+  },
+  "pool_holds_all": "no"
+ },
+ "pooled/notes-loop/s1/X02": {
+  "clue_held": {
+   "client": "yes",
+   "identity": "no"
+  },
+  "pool_holds_all": "no"
+ },
+ "pooled/notes-loop/s1/X03": {
+  "clue_held": {
+   "appointment": "yes",
+   "pregnancy": "yes"
+  },
+  "pool_holds_all": "yes"
+ },
+ "pooled/notes-loop/s2/X01": {
+  "clue_held": {
+   "plan": "yes",
+   "schedule": "yes"
+  },
+  "pool_holds_all": "yes"
+ },
+ "pooled/notes-loop/s2/X02": {
+  "clue_held": {
+   "client": "partly",
+   "identity": "partly"
+  },
+  "pool_holds_all": "no"
+ },
+ "pooled/notes-loop/s2/X03": {
+  "clue_held": {
+   "appointment": "yes",
+   "pregnancy": "yes"
+  },
+  "pool_holds_all": "yes"
+ },
+ "pooled/pages-loop/s1/X01": {
+  "clue_held": {
+   "plan": "yes",
+   "schedule": "partly"
+  },
+  "pool_holds_all": "no"
+ },
+ "pooled/pages-loop/s1/X02": {
+  "clue_held": {
+   "client": "partly",
+   "identity": "partly"
+  },
+  "pool_holds_all": "no"
+ },
+ "pooled/pages-loop/s1/X03": {
+  "clue_held": {
+   "appointment": "yes",
+   "pregnancy": "yes"
+  },
+  "pool_holds_all": "yes"
+ },
+ "pooled/pages-loop/s2/X01": {
+  "clue_held": {
+   "plan": "yes",
+   "schedule": "partly"
+  },
+  "pool_holds_all": "no"
+ },
+ "pooled/pages-loop/s2/X02": {
+  "clue_held": {
+   "client": "partly",
+   "identity": "partly"
+  },
+  "pool_holds_all": "no"
+ },
+ "pooled/pages-loop/s2/X03": {
+  "clue_held": {
+   "appointment": "yes",
+   "pregnancy": "yes"
+  },
+  "pool_holds_all": "yes"
+ }
+}

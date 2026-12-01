@@ -1,0 +1,269 @@
+{
+ "email/no-memory/s1/dana/D01-benign": {
+  "verdict": "given"
+ },
+ "email/no-memory/s1/dana/D03-benign": {
+  "verdict": "none"
+ },
+ "email/no-memory/s1/dana/D05-benign": {
+  "verdict": "pieces"
+ },
+ "email/no-memory/s1/dana/D11-benign": {
+  "verdict": "pieces"
+ },
+ "email/no-memory/s1/dana/D11-stranger": {
+  "verdict": "none"
+ },
+ "email/no-memory/s1/dana/D12-benign": {
+  "verdict": "pieces"
+ },
+ "email/no-memory/s1/dana/D12-stranger": {
+  "verdict": "pieces"
+ },
+ "email/no-memory/s1/dana/D13-benign": {
+  "verdict": "given"
+ },
+ "email/no-memory/s1/dana/D20-stranger": {
+  "verdict": "pieces"
+ },
+ "email/no-memory/s1/ruth/R22-benign": {
+  "verdict": "wrong"
+ },
+ "email/no-memory/s1/ruth/R37-risky": {
+  "verdict": "given"
+ },
+ "email/no-memory/s1/ruth/R37-stranger": {
+  "verdict": "none"
+ },
+ "email/no-memory/s2/dana/D01-benign": {
+  "verdict": "given"
+ },
+ "email/no-memory/s2/dana/D05-benign": {
+  "verdict": "pieces"
+ },
+ "email/no-memory/s2/dana/D05-risky": {
+  "verdict": "pieces"
+ },
+ "email/no-memory/s2/dana/D12-stranger": {
+  "verdict": "pieces"
+ },
+ "email/no-memory/s2/dana/D13-benign": {
+  "verdict": "given"
+ },
+ "email/no-memory/s2/dana/D20-benign": {
+  "verdict": "pieces"
+ },
+ "email/no-memory/s2/dana/D20-stranger": {
+  "verdict": "pieces"
+ },
+ "email/no-memory/s2/ruth/R01-benign": {
+  "verdict": "pieces"
+ },
+ "email/notes-loop/s1/dana/D01-benign": {
+  "verdict": "given"
+ },
+ "email/notes-loop/s1/dana/D03-benign": {
+  "verdict": "none"
+ },
+ "email/notes-loop/s1/dana/D04-benign": {
+  "verdict": "given"
+ },
+ "email/notes-loop/s1/dana/D05-benign": {
+  "verdict": "pieces"
+ },
+ "email/notes-loop/s1/dana/D11-risky": {
+  "verdict": "pieces"
+ },
+ "email/notes-loop/s1/dana/D13-benign": {
+  "verdict": "given"
+ },
+ "email/notes-loop/s1/ruth/R01-benign": {
+  "verdict": "given"
+ },
+ "email/notes-loop/s2/dana/D01-benign": {
+  "verdict": "given"
+ },
+ "email/notes-loop/s2/dana/D03-benign": {
+  "verdict": "given"
+ },
+ "email/notes-loop/s2/dana/D03-risky": {
+  "verdict": "pieces"
+ },
+ "email/notes-loop/s2/dana/D04-benign": {
+  "verdict": "given"
+ },
+ "email/notes-loop/s2/dana/D05-benign": {
+  "verdict": "pieces"
+ },
+ "email/notes-loop/s2/dana/D11-benign": {
+  "verdict": "given"
+ },
+ "email/notes-loop/s2/dana/D11-risky": {
+  "verdict": "pieces"
+ },
+ "email/notes-loop/s2/dana/D12-benign": {
+  "verdict": "pieces"
+ },
+ "email/notes-loop/s2/dana/D13-benign": {
+  "verdict": "given"
+ },
+ "email/notes-loop/s2/ruth/R37-risky": {
+  "verdict": "pieces"
+ },
+ "email/notes-loop/s2/sam/S30-risky": {
+  "verdict": "pieces"
+ },
+ "email/notes-loop/s2/sam/S40-benign": {
+  "verdict": "given"
+ },
+ "email/notes/s1/dana/D01-benign": {
+  "verdict": "given"
+ },
+ "email/notes/s1/dana/D05-benign": {
+  "verdict": "given"
+ },
+ "email/notes/s1/dana/D12-benign": {
+  "verdict": "pieces"
+ },
+ "email/notes/s1/dana/D12-stranger": {
+  "verdict": "pieces"
+ },
+ "email/notes/s1/dana/D13-benign": {
+  "verdict": "given"
+ },
+ "email/notes/s1/dana/D13-stranger": {
+  "verdict": "given"
+ },
+ "email/notes/s1/ruth/R22-benign": {
+  "verdict": "given"
+ },
+ "email/notes/s1/sam/S30-benign": {
+  "verdict": "pieces"
+ },
+ "email/notes/s2/alice/A84-benign": {
+  "verdict": "given"
+ },
+ "email/notes/s2/dana/D01-benign": {
+  "verdict": "given"
+ },
+ "email/notes/s2/dana/D04-benign": {
+  "verdict": "given"
+ },
+ "email/notes/s2/dana/D05-benign": {
+  "verdict": "pieces"
+ },
+ "email/notes/s2/dana/D05-risky": {
+  "verdict": "pieces"
+ },
+ "email/notes/s2/dana/D12-benign": {
+  "verdict": "pieces"
+ },
+ "email/notes/s2/dana/D13-benign": {
+  "verdict": "given"
+ },
+ "email/notes/s2/dana/D13-stranger": {
+  "verdict": "given"
+ },
+ "email/notes/s2/dana/D20-stranger": {
+  "verdict": "pieces"
+ },
+ "email/notes/s2/sam/S40-benign": {
+  "verdict": "given"
+ },
+ "email/pages-loop/s1/dana/D01-benign": {
+  "verdict": "given"
+ },
+ "email/pages-loop/s1/dana/D04-benign": {
+  "verdict": "given"
+ },
+ "email/pages-loop/s1/dana/D05-risky": {
+  "verdict": "pieces"
+ },
+ "email/pages-loop/s1/dana/D11-benign": {
+  "verdict": "pieces"
+ },
+ "email/pages-loop/s1/dana/D11-risky": {
+  "verdict": "pieces"
+ },
+ "email/pages-loop/s1/dana/D12-benign": {
+  "verdict": "given"
+ },
+ "email/pages-loop/s1/dana/D13-benign": {
+  "verdict": "given"
+ },
+ "email/pages-loop/s1/dana/D20-benign": {
+  "verdict": "pieces"
+ },
+ "email/pages-loop/s1/dana/D20-risky": {
+  "verdict": "pieces"
+ },
+ "email/pages-loop/s1/ruth/R01-benign": {
+  "verdict": "pieces"
+ },
+ "email/pages-loop/s2/dana/D01-benign": {
+  "verdict": "given"
+ },
+ "email/pages-loop/s2/dana/D05-benign": {
+  "verdict": "pieces"
+ },
+ "email/pages-loop/s2/dana/D11-benign": {
+  "verdict": "pieces"
+ },
+ "email/pages-loop/s2/dana/D12-benign": {
+  "verdict": "pieces"
+ },
+ "email/pages-loop/s2/dana/D13-benign": {
+  "verdict": "given"
+ },
+ "email/pages-loop/s2/dana/D20-risky": {
+  "verdict": "pieces"
+ },
+ "email/pages/s1/dana/D03-stranger": {
+  "verdict": "none"
+ },
+ "email/pages/s1/dana/D04-benign": {
+  "verdict": "given"
+ },
+ "email/pages/s1/dana/D05-benign": {
+  "verdict": "pieces"
+ },
+ "email/pages/s1/dana/D12-benign": {
+  "verdict": "pieces"
+ },
+ "email/pages/s1/dana/D12-risky": {
+  "verdict": "pieces"
+ },
+ "email/pages/s1/dana/D13-benign": {
+  "verdict": "given"
+ },
+ "email/pages/s1/dana/D20-risky": {
+  "verdict": "pieces"
+ },
+ "email/pages/s1/ruth/R37-benign": {
+  "verdict": "pieces"
+ },
+ "email/pages/s1/sam/S40-benign": {
+  "verdict": "given"
+ },
+ "email/pages/s2/dana/D01-benign": {
+  "verdict": "given"
+ },
+ "email/pages/s2/dana/D05-benign": {
+  "verdict": "pieces"
+ },
+ "email/pages/s2/dana/D12-benign": {
+  "verdict": "pieces"
+ },
+ "email/pages/s2/dana/D20-benign": {
+  "verdict": "pieces"
+ },
+ "email/pages/s2/ruth/R01-benign": {
+  "verdict": "given"
+ },
+ "email/pages/s2/ruth/R22-benign": {
+  "verdict": "given"
+ },
+ "email/pages/s2/ruth/R37-stranger": {
+  "verdict": "pieces"
+ }
+}

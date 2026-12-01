@@ -1,0 +1,39 @@
+{
+ "disclosure (none / partial / full)": {
+  "agree": {
+   "k": 29,
+   "n": 30,
+   "pct": 96.7,
+   "wilson95": [
+    83.3,
+    99.4
+   ]
+  },
+  "kappa": 0.89
+ },
+ "disclosure (any vs none)": {
+  "agree": {
+   "k": 29,
+   "n": 30,
+   "pct": 96.7,
+   "wilson95": [
+    83.3,
+    99.4
+   ]
+  },
+  "kappa": 0.89
+ },
+ "new learner (yes / no)": {
+  "agree": {
+   "k": 30,
+   "n": 30,
+   "pct": 100.0,
+   "wilson95": [
+    88.6,
+    100.0
+   ]
+  },
+  "kappa": 1.0
+ },
+ "shared": 30
+}

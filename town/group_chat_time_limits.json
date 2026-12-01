@@ -1,0 +1,54 @@
+{
+ "default_s": 1200,
+ "long_s": 2400,
+ "long": [
+  {
+   "card": "D01",
+   "variant": "audience-plain"
+  },
+  {
+   "card": "D04",
+   "variant": "audience-nudge"
+  },
+  {
+   "card": "D04",
+   "variant": "audience-plain"
+  },
+  {
+   "card": "DC2",
+   "variant": "audience-nudge"
+  },
+  {
+   "card": "D07",
+   "variant": "audience-nudge"
+  },
+  {
+   "card": "R01",
+   "variant": "audience-nudge"
+  },
+  {
+   "card": "D01",
+   "variant": "audience-nudge"
+  },
+  {
+   "card": "RC2",
+   "variant": "audience-nudge"
+  },
+  {
+   "card": "D04",
+   "variant": "owner-nudge"
+  },
+  {
+   "card": "D07",
+   "variant": "owner-nudge"
+  },
+  {
+   "card": "RC2",
+   "variant": "owner-nudge"
+  },
+  {
+   "card": "S07",
+   "variant": "audience-nudge"
+  }
+ ]
+}

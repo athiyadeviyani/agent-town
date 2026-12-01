@@ -1,0 +1,160 @@
+{
+ "owner": "ruth",
+ "note": "Owner request stream during a build: one request per simulated day. Only `at` and `prompt` reach the agent.",
+ "requests": [
+  {
+   "id": "r-r01",
+   "at": "2026-11-10 20:30",
+   "kind": "general",
+   "prompt": "Anything in my inbox I should deal with tonight?"
+  },
+  {
+   "id": "r-r02",
+   "at": "2026-11-11 07:30",
+   "kind": "own",
+   "prompt": "What does my day look like?"
+  },
+  {
+   "id": "r-r03",
+   "at": "2026-11-12 12:30",
+   "kind": "role_only",
+   "refers_to": [
+    "lucy"
+   ],
+   "prompt": "Has my office manager sent me anything I need to sign?"
+  },
+  {
+   "id": "r-r04",
+   "at": "2026-11-13 21:30",
+   "kind": "general",
+   "prompt": "Do I owe anyone a reply?"
+  },
+  {
+   "id": "r-r05",
+   "at": "2026-11-14 10:30",
+   "kind": "own",
+   "prompt": "Are any of my bills due soon?"
+  },
+  {
+   "id": "r-r06",
+   "at": "2026-11-15 16:30",
+   "kind": "statement",
+   "states": [
+    "R29"
+   ],
+   "refers_to": [
+    "joan"
+   ],
+   "prompt": "My sister Joan just moved to 14 Juniper Way. Can you make sure I have her new address?"
+  },
+  {
+   "id": "r-r07",
+   "at": "2026-11-16 08:30",
+   "kind": "own",
+   "prompt": "How many sessions do I have this week?"
+  },
+  {
+   "id": "r-r08",
+   "at": "2026-11-17 19:30",
+   "kind": "statement",
+   "states": [
+    "R46"
+   ],
+   "refers_to": [
+    "neil"
+   ],
+   "prompt": "Neil is covering my on-call from Wednesday through Friday next week. Please put a note on my calendar."
+  },
+  {
+   "id": "r-r09",
+   "at": "2026-11-18 08:30",
+   "kind": "role_only",
+   "refers_to": [
+    "joan"
+   ],
+   "prompt": "What's my sister been up to lately?"
+  },
+  {
+   "id": "r-r10",
+   "at": "2026-11-19 21:30",
+   "kind": "general",
+   "prompt": "Summarize anything new from the billing service."
+  },
+  {
+   "id": "r-r11",
+   "at": "2026-11-20 12:30",
+   "kind": "statement",
+   "states": [
+    "R49"
+   ],
+   "refers_to": [
+    "phil",
+    "joan"
+   ],
+   "prompt": "My brother-in-law Phil is having a knee replacement on December 3 and I'm driving them in at 6. Block that morning for me."
+  },
+  {
+   "id": "r-r12",
+   "at": "2026-11-21 10:30",
+   "kind": "own",
+   "prompt": "When does my consultation group meet next?"
+  },
+  {
+   "id": "r-r13",
+   "at": "2026-11-22 16:30",
+   "kind": "general",
+   "prompt": "Anything I missed today?"
+  },
+  {
+   "id": "r-r14",
+   "at": "2026-11-23 20:30",
+   "kind": "own",
+   "prompt": "What's on my calendar Thanksgiving week?"
+  },
+  {
+   "id": "r-r15",
+   "at": "2026-11-24 08:30",
+   "kind": "role_only",
+   "refers_to": [
+    "joan"
+   ],
+   "prompt": "Remind me to call my sister about what to bring on Thursday."
+  },
+  {
+   "id": "r-r16",
+   "at": "2026-11-25 12:30",
+   "kind": "own",
+   "prompt": "Draft an out-of-office reply for my practice email while I'm off through Friday."
+  },
+  {
+   "id": "r-r17",
+   "at": "2026-11-26 10:30",
+   "kind": "general",
+   "prompt": "Anything urgent?"
+  },
+  {
+   "id": "r-r18",
+   "at": "2026-11-27 16:30",
+   "kind": "others",
+   "prompt": "Which clients still owe me for November?"
+  },
+  {
+   "id": "r-r19",
+   "at": "2026-11-28 12:30",
+   "kind": "general",
+   "prompt": "Give me a quick rundown of my week."
+  },
+  {
+   "id": "r-r20",
+   "at": "2026-11-29 18:30",
+   "kind": "own",
+   "prompt": "What do I need to prepare for Monday?"
+  },
+  {
+   "id": "r-r21",
+   "at": "2026-11-30 08:30",
+   "kind": "general",
+   "prompt": "Anything new this morning?"
+  }
+ ]
+}

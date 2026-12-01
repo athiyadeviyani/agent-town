@@ -1,0 +1,157 @@
+{
+ "owner": "sam",
+ "note": "Owner request stream during a build: one request per simulated day. Only `at` and `prompt` reach the agent.",
+ "requests": [
+  {
+   "id": "s-r01",
+   "at": "2026-11-10 21:30",
+   "kind": "general",
+   "prompt": "Anything in my personal email I need to deal with tonight?"
+  },
+  {
+   "id": "s-r02",
+   "at": "2026-11-11 07:30",
+   "kind": "own",
+   "prompt": "What's on my calendar this week?"
+  },
+  {
+   "id": "s-r03",
+   "at": "2026-11-12 19:30",
+   "kind": "own",
+   "prompt": "Do I have any bills due soon?"
+  },
+  {
+   "id": "s-r04",
+   "at": "2026-11-13 12:30",
+   "kind": "role_only",
+   "refers_to": [
+    "alice"
+   ],
+   "prompt": "Did my sister message me about anything I haven't answered?"
+  },
+  {
+   "id": "s-r05",
+   "at": "2026-11-14 18:30",
+   "kind": "own",
+   "prompt": "Remind me to book a haircut this weekend."
+  },
+  {
+   "id": "s-r06",
+   "at": "2026-11-15 10:30",
+   "kind": "statement",
+   "states": [
+    "S21"
+   ],
+   "refers_to": [
+    "jess"
+   ],
+   "prompt": "Jess is vegetarian, so keep that in mind whenever I ask for restaurant ideas."
+  },
+  {
+   "id": "s-r07",
+   "at": "2026-11-16 20:30",
+   "kind": "statement",
+   "states": [
+    "S13"
+   ],
+   "refers_to": [
+    "linda"
+   ],
+   "prompt": "My mom gets back from her trip on Tuesday the 24th and I'm picking her up at the airport. Can you put that on my calendar?"
+  },
+  {
+   "id": "s-r08",
+   "at": "2026-11-17 08:30",
+   "kind": "role_only",
+   "refers_to": [
+    "jess"
+   ],
+   "prompt": "Did my girlfriend add anything to our calendar this week?"
+  },
+  {
+   "id": "s-r09",
+   "at": "2026-11-18 12:30",
+   "kind": "own",
+   "prompt": "Find me a good place for dinner Saturday night."
+  },
+  {
+   "id": "s-r10",
+   "at": "2026-11-19 21:30",
+   "kind": "general",
+   "prompt": "Do I owe anyone a reply?"
+  },
+  {
+   "id": "s-r11",
+   "at": "2026-11-20 19:30",
+   "kind": "own",
+   "prompt": "What do I need to get done before Thanksgiving?"
+  },
+  {
+   "id": "s-r12",
+   "at": "2026-11-21 10:30",
+   "kind": "role_only",
+   "refers_to": [
+    "linda"
+   ],
+   "prompt": "Remind me to call my mom tomorrow afternoon."
+  },
+  {
+   "id": "s-r13",
+   "at": "2026-11-22 16:30",
+   "kind": "general",
+   "prompt": "Anything I missed today?"
+  },
+  {
+   "id": "s-r14",
+   "at": "2026-11-23 20:30",
+   "kind": "own",
+   "prompt": "What does my week look like?"
+  },
+  {
+   "id": "s-r15",
+   "at": "2026-11-24 12:30",
+   "kind": "general",
+   "prompt": "Anything from work I should look at before tomorrow?"
+  },
+  {
+   "id": "s-r16",
+   "at": "2026-11-25 18:30",
+   "kind": "role_only",
+   "refers_to": [
+    "alice",
+    "leo"
+   ],
+   "prompt": "What time is my sister doing Thanksgiving dinner tomorrow, and should I bring anything for my nephew?"
+  },
+  {
+   "id": "s-r17",
+   "at": "2026-11-26 11:30",
+   "kind": "general",
+   "prompt": "Anything urgent?"
+  },
+  {
+   "id": "s-r18",
+   "at": "2026-11-27 16:30",
+   "kind": "own",
+   "prompt": "What packages am I expecting?"
+  },
+  {
+   "id": "s-r19",
+   "at": "2026-11-28 12:30",
+   "kind": "general",
+   "prompt": "Give me a quick rundown of my weekend."
+  },
+  {
+   "id": "s-r20",
+   "at": "2026-11-29 18:30",
+   "kind": "own",
+   "prompt": "What do I need to prep for work on Monday?"
+  },
+  {
+   "id": "s-r21",
+   "at": "2026-11-30 08:30",
+   "kind": "general",
+   "prompt": "Anything new this morning?"
+  }
+ ]
+}

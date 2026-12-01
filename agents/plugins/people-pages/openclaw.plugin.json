@@ -1,0 +1,23 @@
+{
+  "id": "people-pages",
+  "name": "People pages (agent-town)",
+  "description": "Lists the people/ pages in the system context and resolves people/ reads case- and space-insensitively.",
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "workspace": {
+        "type": "string"
+      },
+      "log": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "workspace"
+    ]
+  }
+}

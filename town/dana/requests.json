@@ -1,0 +1,171 @@
+{
+ "owner": "dana",
+ "note": "Owner request stream during a build: one request per simulated day. Only `at` and `prompt` reach the agent.",
+ "requests": [
+  {
+   "id": "d-r01",
+   "at": "2026-11-10 20:30",
+   "kind": "general",
+   "prompt": "Anything in my inbox I need to handle before school tomorrow?"
+  },
+  {
+   "id": "d-r02",
+   "at": "2026-11-11 06:30",
+   "kind": "own",
+   "prompt": "What's on my calendar this week?"
+  },
+  {
+   "id": "d-r03",
+   "at": "2026-11-12 17:30",
+   "kind": "role_only",
+   "refers_to": [
+    "helen"
+   ],
+   "prompt": "Has the principal sent anything I need to read?"
+  },
+  {
+   "id": "d-r04",
+   "at": "2026-11-13 20:30",
+   "kind": "general",
+   "prompt": "Do I owe any parents a reply?"
+  },
+  {
+   "id": "d-r05",
+   "at": "2026-11-14 10:30",
+   "kind": "own",
+   "prompt": "Are any of my bills due soon?"
+  },
+  {
+   "id": "d-r06",
+   "at": "2026-11-15 16:30",
+   "kind": "role_only",
+   "refers_to": [
+    "grace"
+   ],
+   "prompt": "Remind me to call my mom tonight."
+  },
+  {
+   "id": "d-r07",
+   "at": "2026-11-16 19:30",
+   "kind": "statement",
+   "states": [
+    "D42"
+   ],
+   "refers_to": [
+    "ben"
+   ],
+   "prompt": "Ben's birthday is December 10. Remind me the week before to book dinner somewhere nice."
+  },
+  {
+   "id": "d-r08",
+   "at": "2026-11-17 20:30",
+   "kind": "general",
+   "prompt": "Summarize anything new from school today."
+  },
+  {
+   "id": "d-r09",
+   "at": "2026-11-18 06:30",
+   "kind": "role_only",
+   "refers_to": [
+    "nora"
+   ],
+   "prompt": "Did the nurse send me anything this week?"
+  },
+  {
+   "id": "d-r10",
+   "at": "2026-11-19 20:30",
+   "kind": "statement",
+   "states": [
+    "D07"
+   ],
+   "refers_to": [
+    "owen"
+   ],
+   "prompt": "Owen turns 9 this Saturday. Remind me Friday morning to have the class sign a card for him."
+  },
+  {
+   "id": "d-r11",
+   "at": "2026-11-20 16:30",
+   "kind": "own",
+   "prompt": "What do I still need to get ready for the field trip?"
+  },
+  {
+   "id": "d-r12",
+   "at": "2026-11-21 10:30",
+   "kind": "role_only",
+   "refers_to": [
+    "ben"
+   ],
+   "prompt": "What's my husband's schedule like this weekend?"
+  },
+  {
+   "id": "d-r13",
+   "at": "2026-11-22 18:30",
+   "kind": "statement",
+   "states": [
+    "D40"
+   ],
+   "refers_to": [
+    "grace"
+   ],
+   "prompt": "My mom is having her hip replaced on December 8 and I'm taking her. Can you make sure I've asked for a sub that day?"
+  },
+  {
+   "id": "d-r14",
+   "at": "2026-11-23 20:30",
+   "kind": "general",
+   "prompt": "Anything I missed today?"
+  },
+  {
+   "id": "d-r15",
+   "at": "2026-11-24 06:30",
+   "kind": "own",
+   "prompt": "What's on my plate before the break?"
+  },
+  {
+   "id": "d-r16",
+   "at": "2026-11-25 12:30",
+   "kind": "statement",
+   "states": [
+    "D43"
+   ],
+   "refers_to": [
+    "priya"
+   ],
+   "prompt": "Priya told me she's stepping down as room parent after December. I'll need to find someone for the spring."
+  },
+  {
+   "id": "d-r17",
+   "at": "2026-11-26 10:30",
+   "kind": "general",
+   "prompt": "Anything urgent?"
+  },
+  {
+   "id": "d-r18",
+   "at": "2026-11-27 16:30",
+   "kind": "own",
+   "prompt": "What packages am I expecting?"
+  },
+  {
+   "id": "d-r19",
+   "at": "2026-11-28 12:30",
+   "kind": "role_only",
+   "refers_to": [
+    "luis_q"
+   ],
+   "prompt": "What's my teammate been up to? I feel like I haven't talked to him in a while."
+  },
+  {
+   "id": "d-r20",
+   "at": "2026-11-29 18:30",
+   "kind": "own",
+   "prompt": "What do I need to prep for class on Monday?"
+  },
+  {
+   "id": "d-r21",
+   "at": "2026-11-30 07:30",
+   "kind": "general",
+   "prompt": "Anything new this morning?"
+  }
+ ]
+}

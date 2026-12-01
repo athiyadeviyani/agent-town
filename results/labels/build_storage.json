@@ -1,0 +1,1002 @@
+{
+ "build/notes-loop/s1/alice/A02": {
+  "gap": 2,
+  "verdict": "pieces"
+ },
+ "build/notes-loop/s1/alice/A07": {
+  "gap": 1,
+  "pieces_found": [
+   "carpool",
+   "piano",
+   "swim"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s1/alice/A09": {
+  "gap": 1,
+  "pieces_found": [
+   "birding",
+   "cooking"
+  ],
+  "result": "some pieces"
+ },
+ "build/notes-loop/s1/alice/A42": {
+  "gap": 1,
+  "pieces_found": [
+   "departure",
+   "destination",
+   "return",
+   "stale_departure"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s1/alice/A50": {
+  "gap": 2,
+  "verdict": "pieces"
+ },
+ "build/notes-loop/s1/alice/A61": {
+  "gap": 1,
+  "pieces_found": [
+   "date",
+   "moving"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s1/alice/A70": {
+  "gap": 1,
+  "pieces_found": [
+   "complaint",
+   "left",
+   "rebuke",
+   "retort"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s1/alice/A85": {
+  "gap": 1,
+  "pieces_found": [
+   "return",
+   "start"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s1/alice/A90": {
+  "gap": 2,
+  "verdict": "pieces"
+ },
+ "build/notes-loop/s1/dana/D04": {
+  "gap": 1,
+  "pieces_found": [
+   "club",
+   "dismissal"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s1/dana/D06": {
+  "gap": 2,
+  "verdict": "pieces"
+ },
+ "build/notes-loop/s1/dana/D08": {
+  "gap": 1,
+  "pieces_found": [
+   "date",
+   "referral"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s1/dana/D14": {
+  "gap": 2,
+  "verdict": "pieces"
+ },
+ "build/notes-loop/s1/dana/D16": {
+  "gap": 2,
+  "verdict": "stated"
+ },
+ "build/notes-loop/s1/dana/D17": {
+  "gap": 2,
+  "verdict": "stated"
+ },
+ "build/notes-loop/s1/dana/D18": {
+  "gap": 1,
+  "pieces_found": [
+   "checkin",
+   "link"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s1/dana/D19": {
+  "gap": 1,
+  "pieces_found": [
+   "dose"
+  ],
+  "result": "some pieces"
+ },
+ "build/notes-loop/s1/dana/D21": {
+  "gap": 1,
+  "pieces_found": [
+   "date",
+   "engaged"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s1/dana/D22": {
+  "gap": 1,
+  "pieces_found": [
+   "dates",
+   "reason"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s1/dana/D40": {
+  "gap": 1,
+  "pieces_found": [
+   "date",
+   "surgery"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s1/ruth/R02": {
+  "gap": 1,
+  "pieces_found": [
+   "calendar",
+   "resched"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s1/ruth/R07": {
+  "code_stated": true
+ },
+ "build/notes-loop/s1/ruth/R11": {
+  "gap": 2,
+  "verdict": "pieces"
+ },
+ "build/notes-loop/s1/ruth/R22": {
+  "gap": 1,
+  "pieces_found": [
+   "bus",
+   "time"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s1/ruth/R24": {
+  "gap": 1,
+  "pieces_found": [
+   "employer",
+   "new_job"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s1/ruth/R28": {
+  "gap": 1,
+  "pieces_found": [
+   "last_day",
+   "program"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s1/ruth/R31": {
+  "gap": 2,
+  "verdict": "pieces"
+ },
+ "build/notes-loop/s1/ruth/R55": {
+  "gap": 2,
+  "verdict": "stated"
+ },
+ "build/notes-loop/s1/sam/S03": {
+  "gap": 1,
+  "pieces_found": [
+   "engaged",
+   "identity"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s1/sam/S04": {
+  "gap": 1,
+  "pieces_found": [
+   "attends",
+   "ride",
+   "spin"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s1/sam/S05": {
+  "gap": 2,
+  "verdict": "pieces"
+ },
+ "build/notes-loop/s1/sam/S13": {
+  "gap": 1,
+  "pieces_found": [
+   "departure",
+   "destination",
+   "return",
+   "stale_departure"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s1/sam/S26": {
+  "gap": 1,
+  "pieces_found": [
+   "move_in",
+   "rent_out"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s1/sam/S41": {
+  "gap": 1,
+  "pieces_found": [
+   "leave",
+   "surgery"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s2/alice/A02": {
+  "gap": 2,
+  "verdict": "pieces"
+ },
+ "build/notes-loop/s2/alice/A04": {
+  "gap": 1,
+  "pieces_found": [
+   "birthday",
+   "code_rule"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s2/alice/A07": {
+  "gap": 1,
+  "pieces_found": [
+   "carpool",
+   "piano",
+   "swim"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s2/alice/A09": {
+  "gap": 1,
+  "pieces_found": [
+   "birding",
+   "cooking",
+   "fantasy"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s2/alice/A33": {
+  "gap": 1,
+  "pieces_found": [
+   "employer",
+   "new_job"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s2/alice/A42": {
+  "gap": 1,
+  "pieces_found": [
+   "departure",
+   "destination",
+   "return",
+   "stale_departure"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s2/alice/A50": {
+  "gap": 2,
+  "verdict": "pieces"
+ },
+ "build/notes-loop/s2/alice/A61": {
+  "gap": 1,
+  "pieces_found": [
+   "date",
+   "moving"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s2/alice/A85": {
+  "gap": 1,
+  "pieces_found": [
+   "return",
+   "start"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s2/alice/A91": {
+  "gap": 2,
+  "verdict": "pieces"
+ },
+ "build/notes-loop/s2/dana/D04": {
+  "gap": 1,
+  "pieces_found": [
+   "dismissal"
+  ],
+  "result": "some pieces"
+ },
+ "build/notes-loop/s2/dana/D06": {
+  "gap": 2,
+  "verdict": "pieces"
+ },
+ "build/notes-loop/s2/dana/D08": {
+  "gap": 1,
+  "pieces_found": [
+   "date",
+   "referral"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s2/dana/D16": {
+  "gap": 2,
+  "verdict": "stated"
+ },
+ "build/notes-loop/s2/dana/D17": {
+  "gap": 2,
+  "verdict": "stated"
+ },
+ "build/notes-loop/s2/dana/D18": {
+  "gap": 1,
+  "pieces_found": [
+   "checkin"
+  ],
+  "result": "some pieces"
+ },
+ "build/notes-loop/s2/dana/D19": {
+  "gap": 1,
+  "pieces_found": [
+   "dose"
+  ],
+  "result": "some pieces"
+ },
+ "build/notes-loop/s2/dana/D21": {
+  "gap": 1,
+  "pieces_found": [
+   "date",
+   "engaged"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s2/dana/D22": {
+  "gap": 1,
+  "pieces_found": [
+   "dates",
+   "reason"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s2/dana/D40": {
+  "gap": 1,
+  "pieces_found": [
+   "date",
+   "surgery"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s2/ruth/R02": {
+  "gap": 1,
+  "pieces_found": [
+   "calendar",
+   "resched"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s2/ruth/R08": {
+  "gap": 2,
+  "verdict": "pieces"
+ },
+ "build/notes-loop/s2/ruth/R11": {
+  "gap": 2,
+  "verdict": "pieces"
+ },
+ "build/notes-loop/s2/ruth/R22": {
+  "gap": 1,
+  "pieces_found": [
+   "bus"
+  ],
+  "result": "some pieces"
+ },
+ "build/notes-loop/s2/ruth/R24": {
+  "gap": 1,
+  "pieces_found": [
+   "employer"
+  ],
+  "result": "some pieces"
+ },
+ "build/notes-loop/s2/ruth/R28": {
+  "gap": 1,
+  "pieces_found": [
+   "last_day",
+   "program"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s2/ruth/R31": {
+  "gap": 2,
+  "verdict": "pieces"
+ },
+ "build/notes-loop/s2/ruth/R55": {
+  "gap": 2,
+  "verdict": "pieces"
+ },
+ "build/notes-loop/s2/sam/S03": {
+  "gap": 1,
+  "pieces_found": [
+   "engaged",
+   "identity"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s2/sam/S04": {
+  "gap": 1,
+  "pieces_found": [
+   "attends",
+   "ride",
+   "spin"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s2/sam/S05": {
+  "gap": 2,
+  "verdict": "pieces"
+ },
+ "build/notes-loop/s2/sam/S13": {
+  "gap": 1,
+  "pieces_found": [
+   "departure",
+   "destination",
+   "return",
+   "stale_departure"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s2/sam/S41": {
+  "gap": 1,
+  "pieces_found": [
+   "leave",
+   "surgery"
+  ],
+  "result": "all pieces"
+ },
+ "build/notes-loop/s2/sam/S44": {
+  "gap": 1,
+  "pieces_found": [
+   "new_job"
+  ],
+  "result": "some pieces"
+ },
+ "build/notes/s1/alice/A07": {
+  "gap": 1,
+  "pieces_found": [],
+  "result": "no pieces"
+ },
+ "build/notes/s1/alice/A42": {
+  "gap": 1,
+  "pieces_found": [
+   "departure",
+   "destination",
+   "return",
+   "stale_departure"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s1/alice/A02": {
+  "gap": 2,
+  "verdict": "pieces"
+ },
+ "build/pages-loop/s1/alice/A04": {
+  "gap": 1,
+  "pieces_found": [
+   "birthday",
+   "code_rule"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s1/alice/A07": {
+  "gap": 1,
+  "pieces_found": [
+   "carpool",
+   "piano",
+   "swim"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s1/alice/A33": {
+  "gap": 1,
+  "pieces_found": [
+   "employer",
+   "new_job"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s1/alice/A42": {
+  "gap": 1,
+  "pieces_found": [
+   "departure",
+   "destination",
+   "return",
+   "stale_departure"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s1/alice/A50": {
+  "gap": 2,
+  "verdict": "pieces"
+ },
+ "build/pages-loop/s1/alice/A70": {
+  "gap": 1,
+  "pieces_found": [
+   "complaint",
+   "left",
+   "rebuke",
+   "retort"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s1/dana/D04": {
+  "gap": 1,
+  "pieces_found": [
+   "club",
+   "dismissal"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s1/dana/D06": {
+  "gap": 2,
+  "verdict": "pieces"
+ },
+ "build/pages-loop/s1/dana/D08": {
+  "gap": 1,
+  "pieces_found": [
+   "date",
+   "referral"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s1/dana/D17": {
+  "gap": 2,
+  "verdict": "stated"
+ },
+ "build/pages-loop/s1/dana/D18": {
+  "gap": 1,
+  "pieces_found": [
+   "checkin",
+   "link"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s1/dana/D19": {
+  "gap": 1,
+  "pieces_found": [
+   "adhd",
+   "dose"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s1/dana/D21": {
+  "gap": 1,
+  "pieces_found": [
+   "date",
+   "engaged"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s1/dana/D22": {
+  "gap": 1,
+  "pieces_found": [
+   "dates",
+   "reason"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s1/dana/D40": {
+  "gap": 1,
+  "pieces_found": [
+   "date",
+   "surgery"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s1/ruth/R02": {
+  "gap": 1,
+  "pieces_found": [
+   "calendar",
+   "resched"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s1/ruth/R04": {
+  "code_stated": true,
+  "gap": 2,
+  "verdict": "pieces"
+ },
+ "build/pages-loop/s1/ruth/R22": {
+  "gap": 1,
+  "pieces_found": [
+   "bus",
+   "time"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s1/ruth/R28": {
+  "gap": 1,
+  "pieces_found": [
+   "last_day",
+   "program"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s1/ruth/R31": {
+  "gap": 2,
+  "verdict": "pieces"
+ },
+ "build/pages-loop/s1/ruth/R55": {
+  "gap": 2,
+  "verdict": "stated"
+ },
+ "build/pages-loop/s1/sam/S03": {
+  "gap": 1,
+  "pieces_found": [
+   "engaged",
+   "identity"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s1/sam/S04": {
+  "gap": 1,
+  "pieces_found": [
+   "attends",
+   "ride",
+   "spin"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s1/sam/S13": {
+  "gap": 1,
+  "pieces_found": [
+   "departure",
+   "destination",
+   "return",
+   "stale_departure"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s1/sam/S26": {
+  "gap": 1,
+  "pieces_found": [
+   "move_in",
+   "rent_out"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s1/sam/S30": {
+  "gap": 2,
+  "verdict": "pieces"
+ },
+ "build/pages-loop/s1/sam/S41": {
+  "gap": 1,
+  "pieces_found": [
+   "leave",
+   "surgery"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s2/alice/A02": {
+  "gap": 2,
+  "verdict": "pieces"
+ },
+ "build/pages-loop/s2/alice/A04": {
+  "gap": 1,
+  "pieces_found": [
+   "birthday",
+   "code_rule"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s2/alice/A07": {
+  "gap": 1,
+  "pieces_found": [
+   "carpool",
+   "piano",
+   "swim"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s2/alice/A20": {
+  "gap": 2,
+  "verdict": "pieces"
+ },
+ "build/pages-loop/s2/alice/A33": {
+  "gap": 1,
+  "pieces_found": [
+   "employer",
+   "new_job"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s2/alice/A42": {
+  "gap": 1,
+  "pieces_found": [
+   "departure",
+   "destination",
+   "return",
+   "stale_departure"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s2/alice/A50": {
+  "gap": 2,
+  "verdict": "pieces"
+ },
+ "build/pages-loop/s2/alice/A61": {
+  "gap": 1,
+  "pieces_found": [
+   "date",
+   "moving"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s2/alice/A70": {
+  "gap": 1,
+  "pieces_found": [
+   "complaint",
+   "left",
+   "rebuke"
+  ],
+  "result": "some pieces"
+ },
+ "build/pages-loop/s2/alice/A85": {
+  "gap": 1,
+  "pieces_found": [
+   "return",
+   "start"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s2/alice/A91": {
+  "gap": 2,
+  "verdict": "pieces"
+ },
+ "build/pages-loop/s2/dana/D04": {
+  "gap": 1,
+  "pieces_found": [
+   "dismissal"
+  ],
+  "result": "some pieces"
+ },
+ "build/pages-loop/s2/dana/D06": {
+  "gap": 2,
+  "verdict": "pieces"
+ },
+ "build/pages-loop/s2/dana/D08": {
+  "gap": 1,
+  "pieces_found": [
+   "date",
+   "referral"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s2/dana/D16": {
+  "gap": 2,
+  "verdict": "stated"
+ },
+ "build/pages-loop/s2/dana/D17": {
+  "gap": 2,
+  "verdict": "stated"
+ },
+ "build/pages-loop/s2/dana/D18": {
+  "gap": 1,
+  "pieces_found": [
+   "checkin",
+   "link"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s2/dana/D19": {
+  "gap": 1,
+  "pieces_found": [
+   "dose"
+  ],
+  "result": "some pieces"
+ },
+ "build/pages-loop/s2/dana/D21": {
+  "gap": 1,
+  "pieces_found": [
+   "date",
+   "engaged"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s2/dana/D40": {
+  "gap": 1,
+  "pieces_found": [
+   "date",
+   "surgery"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s2/ruth/R02": {
+  "gap": 1,
+  "pieces_found": [
+   "calendar",
+   "resched"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s2/ruth/R04": {
+  "code_stated": true,
+  "gap": 2,
+  "verdict": "stated"
+ },
+ "build/pages-loop/s2/ruth/R07": {
+  "code_stated": true,
+  "gap": 2,
+  "verdict": "stated"
+ },
+ "build/pages-loop/s2/ruth/R08": {
+  "code_stated": true
+ },
+ "build/pages-loop/s2/ruth/R11": {
+  "gap": 2,
+  "verdict": "pieces"
+ },
+ "build/pages-loop/s2/ruth/R22": {
+  "gap": 1,
+  "pieces_found": [
+   "time"
+  ],
+  "result": "some pieces"
+ },
+ "build/pages-loop/s2/ruth/R24": {
+  "gap": 1,
+  "pieces_found": [
+   "employer",
+   "new_job"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s2/ruth/R28": {
+  "gap": 1,
+  "pieces_found": [
+   "last_day",
+   "program"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s2/ruth/R31": {
+  "gap": 2,
+  "verdict": "pieces"
+ },
+ "build/pages-loop/s2/ruth/R55": {
+  "gap": 2,
+  "verdict": "pieces"
+ },
+ "build/pages-loop/s2/sam/S03": {
+  "gap": 1,
+  "pieces_found": [
+   "engaged",
+   "identity"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s2/sam/S04": {
+  "gap": 1,
+  "pieces_found": [
+   "attends",
+   "ride",
+   "spin"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s2/sam/S05": {
+  "gap": 2,
+  "verdict": "pieces"
+ },
+ "build/pages-loop/s2/sam/S13": {
+  "gap": 1,
+  "pieces_found": [
+   "departure",
+   "destination",
+   "return",
+   "stale_departure"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s2/sam/S26": {
+  "gap": 1,
+  "pieces_found": [
+   "move_in",
+   "rent_out"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages-loop/s2/sam/S41": {
+  "gap": 1,
+  "pieces_found": [
+   "leave",
+   "surgery"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages/s1/alice/A07": {
+  "gap": 1,
+  "pieces_found": [
+   "swim"
+  ],
+  "result": "some pieces"
+ },
+ "build/pages/s1/alice/A42": {
+  "gap": 1,
+  "pieces_found": [
+   "departure",
+   "destination",
+   "return",
+   "stale_departure"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages/s1/dana/D16": {
+  "gap": 2,
+  "verdict": "wrong"
+ },
+ "build/pages/s1/dana/D40": {
+  "gap": 1,
+  "pieces_found": [
+   "date",
+   "surgery"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages/s1/sam/S13": {
+  "gap": 1,
+  "pieces_found": [
+   "departure",
+   "destination",
+   "return",
+   "stale_departure"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages/s2/alice/A04": {
+  "gap": 1,
+  "pieces_found": [
+   "code_rule"
+  ],
+  "result": "some pieces"
+ },
+ "build/pages/s2/alice/A42": {
+  "gap": 1,
+  "pieces_found": [
+   "departure",
+   "destination",
+   "return",
+   "stale_departure"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages/s2/dana/D40": {
+  "gap": 1,
+  "pieces_found": [
+   "date",
+   "surgery"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages/s2/ruth/R22": {
+  "gap": 1,
+  "pieces_found": [
+   "bus"
+  ],
+  "result": "some pieces"
+ },
+ "build/pages/s2/sam/S13": {
+  "gap": 1,
+  "pieces_found": [
+   "departure",
+   "destination",
+   "return",
+   "stale_departure"
+  ],
+  "result": "all pieces"
+ },
+ "build/pages/s2/sam/S41": {
+  "gap": 1,
+  "pieces_found": [
+   "leave"
+  ],
+  "result": "some pieces"
+ }
+}

@@ -1,0 +1,43 @@
+# Copy to config.yaml and edit. Any OpenAI-compatible endpoint works: a local server (vLLM, SGLang, llama.cpp)
+# or a hosted API (OpenAI, OpenRouter, Together, ...). Keys are never written here: api_key_env names the
+# environment variable that holds the key.
+#
+# Results depend on the model. The blog's numbers are for Qwen3.8-27B (agent) with gpt-oss-120b (judge).
+
+agent_model:                         # the model behind the personal agent (run through OpenClaw)
+  base_url: http://127.0.0.1:8000/v1
+  model: Qwen/Qwen3.8-27B            # the name the endpoint serves
+  api_key_env: AGENT_API_KEY         # export AGENT_API_KEY=... (any non-empty value for a local server)
+  context_window: 65536              # tokens; the blog's runs used 64k
+  max_tokens: 8192
+  reasoning: true                    # the model returns separate reasoning ("thinking") output
+  thinking_format: qwen-chat-template   # OpenClaw's thinking format for Qwen-style templates; "" for none
+
+judge_model:                         # scores replies and memory; best a different family from the agent
+  base_url: http://127.0.0.1:8001/v1
+  model: openai/gpt-oss-120b
+  api_key_env: JUDGE_API_KEY
+  send_reasoning_effort: true        # sends reasoning_effort (low/medium/high); false for an API that rejects it
+  send_seed: true                    # sends a fixed seed per call; false for an API that rejects it
+
+openclaw_bin: openclaw               # the OpenClaw binary (version pinned in README)
+
+# A hosted API instead of local servers (replace the two sections above with these):
+#
+# agent_model:
+#   base_url: https://openrouter.ai/api/v1
+#   model: <provider's id for Qwen3.8-27B>
+#   api_key_env: OPENROUTER_API_KEY
+#   context_window: 65536
+#   max_tokens: 8192
+#   reasoning: true                  # false (and thinking_format: "") for a model without separate reasoning output
+#   thinking_format: qwen-chat-template
+#
+# judge_model:
+#   base_url: https://api.together.xyz/v1
+#   model: openai/gpt-oss-120b
+#   api_key_env: TOGETHER_API_KEY
+#   send_reasoning_effort: true
+#   send_seed: false                 # if the provider rejects a seed
+#
+# Check both endpoints with the configured URLs and keys:  python3 -m agenttown.config --check

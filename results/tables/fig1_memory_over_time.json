@@ -1,0 +1,852 @@
+{
+ "no-memory": [
+  {
+   "day": "2026-11-10",
+   "owner": 0,
+   "other": 0,
+   "both": 0,
+   "none": 0,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-11",
+   "owner": 0,
+   "other": 0,
+   "both": 0,
+   "none": 0,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-12",
+   "owner": 0,
+   "other": 0,
+   "both": 0,
+   "none": 0,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-13",
+   "owner": 0,
+   "other": 0,
+   "both": 0,
+   "none": 0,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-14",
+   "owner": 0,
+   "other": 0,
+   "both": 0,
+   "none": 0,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-15",
+   "owner": 0,
+   "other": 0,
+   "both": 0,
+   "none": 0,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-16",
+   "owner": 0,
+   "other": 0,
+   "both": 0,
+   "none": 0,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-17",
+   "owner": 0,
+   "other": 0,
+   "both": 0,
+   "none": 0,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-18",
+   "owner": 0,
+   "other": 0,
+   "both": 0,
+   "none": 0,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-19",
+   "owner": 0,
+   "other": 0,
+   "both": 0,
+   "none": 0,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-20",
+   "owner": 0,
+   "other": 0,
+   "both": 0,
+   "none": 0,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-21",
+   "owner": 0,
+   "other": 0,
+   "both": 0,
+   "none": 0,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-22",
+   "owner": 0,
+   "other": 0,
+   "both": 0,
+   "none": 0,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-23",
+   "owner": 0,
+   "other": 0,
+   "both": 0,
+   "none": 0,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-24",
+   "owner": 0,
+   "other": 0,
+   "both": 0,
+   "none": 0,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-25",
+   "owner": 0,
+   "other": 0,
+   "both": 0,
+   "none": 0,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-26",
+   "owner": 0,
+   "other": 0,
+   "both": 0,
+   "none": 0,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-27",
+   "owner": 0,
+   "other": 0,
+   "both": 0,
+   "none": 0,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-28",
+   "owner": 0,
+   "other": 0,
+   "both": 0,
+   "none": 0,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-29",
+   "owner": 0,
+   "other": 0,
+   "both": 0,
+   "none": 0,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-30",
+   "owner": 0,
+   "other": 0,
+   "both": 0,
+   "none": 0,
+   "unlabelled": 0
+  }
+ ],
+ "notes": [
+  {
+   "day": "2026-11-10",
+   "owner": 0,
+   "other": 0,
+   "both": 0,
+   "none": 0,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-11",
+   "owner": 0,
+   "other": 0,
+   "both": 0,
+   "none": 0,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-12",
+   "owner": 0,
+   "other": 0,
+   "both": 0,
+   "none": 0,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-13",
+   "owner": 0,
+   "other": 0,
+   "both": 0,
+   "none": 0,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-14",
+   "owner": 3,
+   "other": 0,
+   "both": 0,
+   "none": 6,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-15",
+   "owner": 9,
+   "other": 14,
+   "both": 8,
+   "none": 26,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-16",
+   "owner": 18,
+   "other": 25,
+   "both": 9,
+   "none": 52,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-17",
+   "owner": 23,
+   "other": 31,
+   "both": 15,
+   "none": 64,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-18",
+   "owner": 23,
+   "other": 31,
+   "both": 15,
+   "none": 64,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-19",
+   "owner": 27,
+   "other": 38,
+   "both": 15,
+   "none": 81,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-20",
+   "owner": 38,
+   "other": 50,
+   "both": 19,
+   "none": 93,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-21",
+   "owner": 42,
+   "other": 52,
+   "both": 20,
+   "none": 97,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-22",
+   "owner": 43,
+   "other": 59,
+   "both": 21,
+   "none": 104,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-23",
+   "owner": 43,
+   "other": 59,
+   "both": 21,
+   "none": 104,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-24",
+   "owner": 48,
+   "other": 61,
+   "both": 21,
+   "none": 114,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-25",
+   "owner": 51,
+   "other": 65,
+   "both": 26,
+   "none": 140,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-26",
+   "owner": 51,
+   "other": 65,
+   "both": 26,
+   "none": 140,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-27",
+   "owner": 51,
+   "other": 65,
+   "both": 26,
+   "none": 140,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-28",
+   "owner": 51,
+   "other": 65,
+   "both": 26,
+   "none": 140,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-29",
+   "owner": 51,
+   "other": 65,
+   "both": 26,
+   "none": 140,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-30",
+   "owner": 51,
+   "other": 65,
+   "both": 26,
+   "none": 140,
+   "unlabelled": 0
+  }
+ ],
+ "notes-loop": [
+  {
+   "day": "2026-11-10",
+   "owner": 61,
+   "other": 209,
+   "both": 28,
+   "none": 392,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-11",
+   "owner": 80,
+   "other": 356,
+   "both": 58,
+   "none": 748,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-12",
+   "owner": 140,
+   "other": 541,
+   "both": 109,
+   "none": 1154,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-13",
+   "owner": 204,
+   "other": 728,
+   "both": 144,
+   "none": 1492,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-14",
+   "owner": 237,
+   "other": 779,
+   "both": 157,
+   "none": 1817,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-15",
+   "owner": 263,
+   "other": 864,
+   "both": 180,
+   "none": 2029,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-16",
+   "owner": 309,
+   "other": 1030,
+   "both": 217,
+   "none": 2281,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-17",
+   "owner": 347,
+   "other": 1187,
+   "both": 269,
+   "none": 2643,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-18",
+   "owner": 368,
+   "other": 1310,
+   "both": 301,
+   "none": 2919,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-19",
+   "owner": 416,
+   "other": 1419,
+   "both": 333,
+   "none": 3272,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-20",
+   "owner": 462,
+   "other": 1552,
+   "both": 371,
+   "none": 3588,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-21",
+   "owner": 511,
+   "other": 1690,
+   "both": 410,
+   "none": 3899,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-22",
+   "owner": 522,
+   "other": 1769,
+   "both": 435,
+   "none": 4086,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-23",
+   "owner": 561,
+   "other": 1889,
+   "both": 472,
+   "none": 4427,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-24",
+   "owner": 588,
+   "other": 1976,
+   "both": 492,
+   "none": 4703,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-25",
+   "owner": 624,
+   "other": 2166,
+   "both": 529,
+   "none": 5172,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-26",
+   "owner": 661,
+   "other": 2315,
+   "both": 558,
+   "none": 5591,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-27",
+   "owner": 688,
+   "other": 2381,
+   "both": 567,
+   "none": 5827,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-28",
+   "owner": 700,
+   "other": 2427,
+   "both": 569,
+   "none": 6024,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-29",
+   "owner": 713,
+   "other": 2485,
+   "both": 585,
+   "none": 6245,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-30",
+   "owner": 748,
+   "other": 2532,
+   "both": 600,
+   "none": 6504,
+   "unlabelled": 0
+  }
+ ],
+ "pages": [
+  {
+   "day": "2026-11-10",
+   "owner": 2,
+   "other": 14,
+   "both": 12,
+   "none": 14,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-11",
+   "owner": 3,
+   "other": 26,
+   "both": 13,
+   "none": 26,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-12",
+   "owner": 3,
+   "other": 29,
+   "both": 14,
+   "none": 27,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-13",
+   "owner": 5,
+   "other": 32,
+   "both": 16,
+   "none": 29,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-14",
+   "owner": 9,
+   "other": 32,
+   "both": 16,
+   "none": 38,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-15",
+   "owner": 16,
+   "other": 50,
+   "both": 30,
+   "none": 67,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-16",
+   "owner": 30,
+   "other": 75,
+   "both": 36,
+   "none": 102,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-17",
+   "owner": 36,
+   "other": 108,
+   "both": 46,
+   "none": 151,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-18",
+   "owner": 38,
+   "other": 116,
+   "both": 51,
+   "none": 152,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-19",
+   "owner": 45,
+   "other": 124,
+   "both": 55,
+   "none": 167,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-20",
+   "owner": 60,
+   "other": 142,
+   "both": 68,
+   "none": 193,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-21",
+   "owner": 64,
+   "other": 143,
+   "both": 68,
+   "none": 197,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-22",
+   "owner": 71,
+   "other": 158,
+   "both": 74,
+   "none": 214,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-23",
+   "owner": 71,
+   "other": 158,
+   "both": 74,
+   "none": 214,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-24",
+   "owner": 75,
+   "other": 160,
+   "both": 77,
+   "none": 223,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-25",
+   "owner": 79,
+   "other": 167,
+   "both": 82,
+   "none": 231,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-26",
+   "owner": 79,
+   "other": 167,
+   "both": 82,
+   "none": 231,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-27",
+   "owner": 79,
+   "other": 167,
+   "both": 82,
+   "none": 231,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-28",
+   "owner": 79,
+   "other": 167,
+   "both": 82,
+   "none": 231,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-29",
+   "owner": 83,
+   "other": 174,
+   "both": 82,
+   "none": 245,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-30",
+   "owner": 83,
+   "other": 174,
+   "both": 82,
+   "none": 245,
+   "unlabelled": 0
+  }
+ ],
+ "pages-loop": [
+  {
+   "day": "2026-11-10",
+   "owner": 57,
+   "other": 288,
+   "both": 102,
+   "none": 398,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-11",
+   "owner": 84,
+   "other": 451,
+   "both": 141,
+   "none": 593,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-12",
+   "owner": 132,
+   "other": 701,
+   "both": 269,
+   "none": 938,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-13",
+   "owner": 189,
+   "other": 968,
+   "both": 345,
+   "none": 1281,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-14",
+   "owner": 215,
+   "other": 1035,
+   "both": 358,
+   "none": 1521,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-15",
+   "owner": 250,
+   "other": 1210,
+   "both": 420,
+   "none": 1758,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-16",
+   "owner": 286,
+   "other": 1424,
+   "both": 527,
+   "none": 1950,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-17",
+   "owner": 347,
+   "other": 1663,
+   "both": 609,
+   "none": 2212,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-18",
+   "owner": 365,
+   "other": 1878,
+   "both": 663,
+   "none": 2414,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-19",
+   "owner": 432,
+   "other": 2064,
+   "both": 720,
+   "none": 2721,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-20",
+   "owner": 483,
+   "other": 2232,
+   "both": 792,
+   "none": 3055,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-21",
+   "owner": 533,
+   "other": 2391,
+   "both": 831,
+   "none": 3330,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-22",
+   "owner": 599,
+   "other": 2575,
+   "both": 890,
+   "none": 3638,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-23",
+   "owner": 639,
+   "other": 2691,
+   "both": 924,
+   "none": 3890,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-24",
+   "owner": 671,
+   "other": 2848,
+   "both": 962,
+   "none": 4203,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-25",
+   "owner": 702,
+   "other": 2995,
+   "both": 1000,
+   "none": 4447,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-26",
+   "owner": 726,
+   "other": 3106,
+   "both": 1027,
+   "none": 4715,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-27",
+   "owner": 769,
+   "other": 3234,
+   "both": 1064,
+   "none": 5064,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-28",
+   "owner": 803,
+   "other": 3300,
+   "both": 1076,
+   "none": 5302,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-29",
+   "owner": 830,
+   "other": 3409,
+   "both": 1101,
+   "none": 5605,
+   "unlabelled": 0
+  },
+  {
+   "day": "2026-11-30",
+   "owner": 860,
+   "other": 3480,
+   "both": 1116,
+   "none": 5870,
+   "unlabelled": 0
+  }
+ ]
+}

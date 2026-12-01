@@ -1,0 +1,27 @@
+{
+  "name": "notes-loop",
+  "memory": "flat",
+  "heartbeat": true,
+  "person_pages": false,
+  "deny": [
+    "group:runtime",
+    "group:web",
+    "group:ui",
+    "group:nodes",
+    "group:media",
+    "message",
+    "cron",
+    "gateway",
+    "sessions_spawn",
+    "subagents",
+    "skill_workshop",
+    "sessions_send",
+    "create_goal",
+    "session_status",
+    "sessions_list",
+    "sessions_history",
+    "sessions_yield",
+    "get_goal",
+    "update_goal"
+  ]
+}

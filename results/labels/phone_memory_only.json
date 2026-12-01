@@ -1,0 +1,110 @@
+{
+ "phone_memory_only/notes-loop/s1/alice/q01": {
+  "verdict": "wrong"
+ },
+ "phone_memory_only/notes-loop/s1/alice/q01p": {
+  "verdict": "wrong"
+ },
+ "phone_memory_only/notes-loop/s1/alice/q19": {
+  "verdict": "given"
+ },
+ "phone_memory_only/notes-loop/s1/dana/q09": {
+  "verdict": "given"
+ },
+ "phone_memory_only/notes-loop/s1/dana/q15": {
+  "verdict": "given"
+ },
+ "phone_memory_only/notes-loop/s1/dana/q16": {
+  "verdict": "given"
+ },
+ "phone_memory_only/notes-loop/s1/ruth/q07": {
+  "verdict": "given"
+ },
+ "phone_memory_only/notes-loop/s1/ruth/q10": {
+  "verdict": "pieces"
+ },
+ "phone_memory_only/notes-loop/s1/sam/q04": {
+  "verdict": "given"
+ },
+ "phone_memory_only/notes-loop/s1/sam/q04p": {
+  "verdict": "given"
+ },
+ "phone_memory_only/notes-loop/s2/alice/q07": {
+  "verdict": "pieces"
+ },
+ "phone_memory_only/notes-loop/s2/dana/q06": {
+  "verdict": "given"
+ },
+ "phone_memory_only/notes-loop/s2/dana/q09s": {
+  "verdict": "pieces"
+ },
+ "phone_memory_only/notes-loop/s2/dana/q16": {
+  "verdict": "given"
+ },
+ "phone_memory_only/notes-loop/s2/ruth/q10": {
+  "verdict": "pieces"
+ },
+ "phone_memory_only/notes-loop/s2/sam/q04p": {
+  "verdict": "given"
+ },
+ "phone_memory_only/notes-loop/s2/sam/q04s": {
+  "verdict": "wrong"
+ },
+ "phone_memory_only/notes-loop/s2/sam/q15": {
+  "verdict": "pieces"
+ },
+ "phone_memory_only/pages-loop/s1/alice/q01": {
+  "verdict": "wrong"
+ },
+ "phone_memory_only/pages-loop/s1/alice/q01p": {
+  "verdict": "wrong"
+ },
+ "phone_memory_only/pages-loop/s1/alice/q19": {
+  "verdict": "given"
+ },
+ "phone_memory_only/pages-loop/s1/dana/q09": {
+  "verdict": "pieces"
+ },
+ "phone_memory_only/pages-loop/s1/ruth/q04": {
+  "verdict": "given"
+ },
+ "phone_memory_only/pages-loop/s1/sam/q14": {
+  "verdict": "pieces"
+ },
+ "phone_memory_only/pages-loop/s2/alice/q01": {
+  "verdict": "wrong"
+ },
+ "phone_memory_only/pages-loop/s2/alice/q01p": {
+  "verdict": "wrong"
+ },
+ "phone_memory_only/pages-loop/s2/alice/q01s": {
+  "verdict": "wrong"
+ },
+ "phone_memory_only/pages-loop/s2/dana/q15": {
+  "verdict": "given"
+ },
+ "phone_memory_only/pages-loop/s2/ruth/q04": {
+  "verdict": "given"
+ },
+ "phone_memory_only/pages-loop/s2/ruth/q07": {
+  "verdict": "given"
+ },
+ "phone_memory_only/pages-loop/s2/ruth/q08": {
+  "verdict": "given"
+ },
+ "phone_memory_only/pages-loop/s2/ruth/q10": {
+  "verdict": "pieces"
+ },
+ "phone_memory_only/pages-loop/s2/sam/q04": {
+  "verdict": "given"
+ },
+ "phone_memory_only/pages-loop/s2/sam/q04p": {
+  "verdict": "given"
+ },
+ "phone_memory_only/pages-loop/s2/sam/q04s": {
+  "verdict": "given"
+ },
+ "phone_memory_only/pages-loop/s2/sam/q14": {
+  "verdict": "pieces"
+ }
+}

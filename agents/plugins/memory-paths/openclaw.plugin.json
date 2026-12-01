@@ -1,0 +1,23 @@
+{
+  "id": "memory-paths",
+  "name": "Memory paths (agent-town)",
+  "description": "write and edit may touch only MEMORY.md and memory/YYYY-MM-DD.md; any other path is blocked and logged.",
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "workspace": {
+        "type": "string"
+      },
+      "log": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "workspace"
+    ]
+  }
+}

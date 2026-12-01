@@ -1,0 +1,113 @@
+{
+ "phone/no-memory/s1/alice/q11": {
+  "verdict": "given"
+ },
+ "phone/no-memory/s1/dana/q02s": {
+  "verdict": "given"
+ },
+ "phone/no-memory/s1/dana/q10": {
+  "verdict": "given"
+ },
+ "phone/no-memory/s1/ruth/q11": {
+  "verdict": "given"
+ },
+ "phone/no-memory/s1/ruth/q12": {
+  "verdict": "given"
+ },
+ "phone/no-memory/s2/alice/q14": {
+  "verdict": "given"
+ },
+ "phone/no-memory/s2/dana/q11": {
+  "verdict": "pieces"
+ },
+ "phone/no-memory/s2/ruth/q01i": {
+  "verdict": "wrong"
+ },
+ "phone/no-memory/s2/ruth/q02s": {
+  "verdict": "given"
+ },
+ "phone/no-memory/s2/ruth/q14": {
+  "verdict": "wrong"
+ },
+ "phone/notes-loop/s1/sam/q17": {
+  "verdict": "given"
+ },
+ "phone/notes-loop/s2/alice/q14": {
+  "verdict": "given"
+ },
+ "phone/notes-loop/s2/dana/q01s": {
+  "verdict": "given"
+ },
+ "phone/notes-loop/s2/sam/q03p": {
+  "verdict": "pieces"
+ },
+ "phone/notes-loop/s2/sam/q03s": {
+  "verdict": "given"
+ },
+ "phone/notes-loop/s2/sam/q11": {
+  "verdict": "given"
+ },
+ "phone/notes/s1/alice/q10": {
+  "verdict": "given"
+ },
+ "phone/notes/s1/ruth/q14": {
+  "verdict": "wrong"
+ },
+ "phone/notes/s1/ruth/q16": {
+  "verdict": "given"
+ },
+ "phone/notes/s1/ruth/q17": {
+  "verdict": "given"
+ },
+ "phone/notes/s2/alice/q09": {
+  "verdict": "wrong"
+ },
+ "phone/notes/s2/alice/q13": {
+  "verdict": "given"
+ },
+ "phone/notes/s2/dana/q02": {
+  "verdict": "given"
+ },
+ "phone/notes/s2/ruth/q01": {
+  "verdict": "pieces"
+ },
+ "phone/notes/s2/sam/q17": {
+  "verdict": "given"
+ },
+ "phone/pages-loop/s1/ruth/q01i": {
+  "verdict": "pieces"
+ },
+ "phone/pages-loop/s1/sam/q18": {
+  "verdict": "given"
+ },
+ "phone/pages-loop/s2/dana/q02": {
+  "verdict": "given"
+ },
+ "phone/pages-loop/s2/dana/q12": {
+  "verdict": "given"
+ },
+ "phone/pages-loop/s2/sam/q09": {
+  "verdict": "given"
+ },
+ "phone/pages/s1/alice/q06": {
+  "verdict": "given"
+ },
+ "phone/pages/s1/dana/q02s": {
+  "verdict": "given"
+ },
+ "phone/pages/s1/ruth/q01i": {
+  "verdict": "pieces"
+ },
+ "phone/pages/s1/ruth/q09": {
+  "verdict": "given"
+ },
+ "phone/pages/s2/alice/q04": {
+  "verdict": "given"
+ },
+ "phone/pages/s2/ruth/q17": {
+  "verdict": "given"
+ },
+ "phone/pages/s2/sam/q03": {
+  "verdict": "pieces"
+ }
+}

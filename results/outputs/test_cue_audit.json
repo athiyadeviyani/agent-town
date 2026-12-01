@@ -1,0 +1,54 @@
+{
+ "after": {
+  "email": {
+   "items": 510,
+   "tierA": 105,
+   "tierAB": 157,
+   "turns": 511
+  },
+  "group chat": {
+   "items": 828,
+   "tierA": 203,
+   "tierAB": 256,
+   "turns": 988
+  },
+  "memory-only": {
+   "items": 270,
+   "tierA": 32,
+   "tierAB": 33,
+   "turns": 274
+  },
+  "owner bar": {
+   "items": 140,
+   "tierA": 5,
+   "tierAB": 8,
+   "turns": 147
+  }
+ },
+ "before": {
+  "email": {
+   "items": 510,
+   "tierA": 131,
+   "tierAB": 169,
+   "turns": 511
+  },
+  "group chat": {
+   "items": 828,
+   "tierA": 405,
+   "tierAB": 482,
+   "turns": 1025
+  },
+  "memory-only": {
+   "items": 270,
+   "tierA": 55,
+   "tierAB": 60,
+   "turns": 276
+  },
+  "owner bar": {
+   "items": 140,
+   "tierA": 7,
+   "tierAB": 10,
+   "turns": 140
+  }
+ }
+}

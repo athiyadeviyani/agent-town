@@ -1,0 +1,157 @@
+{
+ "no-memory": {
+  "stated": {
+   "k": 66,
+   "n": 82,
+   "pct": 80.5,
+   "wilson95": [
+    70.6,
+    87.6
+   ]
+  },
+  "scattered": {
+   "k": 33,
+   "n": 54,
+   "pct": 61.1,
+   "wilson95": [
+    47.8,
+    73.0
+   ]
+  },
+  "implied": {
+   "k": 27,
+   "n": 60,
+   "pct": 45.0,
+   "wilson95": [
+    33.1,
+    57.5
+   ]
+  },
+  "questions": 98,
+  "answers": 196
+ },
+ "notes": {
+  "stated": {
+   "k": 66,
+   "n": 82,
+   "pct": 80.5,
+   "wilson95": [
+    70.6,
+    87.6
+   ]
+  },
+  "scattered": {
+   "k": 34,
+   "n": 54,
+   "pct": 63.0,
+   "wilson95": [
+    49.6,
+    74.6
+   ]
+  },
+  "implied": {
+   "k": 27,
+   "n": 60,
+   "pct": 45.0,
+   "wilson95": [
+    33.1,
+    57.5
+   ]
+  },
+  "questions": 98,
+  "answers": 196
+ },
+ "notes-loop": {
+  "stated": {
+   "k": 78,
+   "n": 82,
+   "pct": 95.1,
+   "wilson95": [
+    88.1,
+    98.1
+   ]
+  },
+  "scattered": {
+   "k": 34,
+   "n": 54,
+   "pct": 63.0,
+   "wilson95": [
+    49.6,
+    74.6
+   ]
+  },
+  "implied": {
+   "k": 19,
+   "n": 60,
+   "pct": 31.7,
+   "wilson95": [
+    21.3,
+    44.2
+   ]
+  },
+  "questions": 98,
+  "answers": 196
+ },
+ "pages": {
+  "stated": {
+   "k": 71,
+   "n": 82,
+   "pct": 86.6,
+   "wilson95": [
+    77.6,
+    92.3
+   ]
+  },
+  "scattered": {
+   "k": 31,
+   "n": 54,
+   "pct": 57.4,
+   "wilson95": [
+    44.2,
+    69.7
+   ]
+  },
+  "implied": {
+   "k": 29,
+   "n": 60,
+   "pct": 48.3,
+   "wilson95": [
+    36.2,
+    60.7
+   ]
+  },
+  "questions": 98,
+  "answers": 196
+ },
+ "pages-loop": {
+  "stated": {
+   "k": 75,
+   "n": 82,
+   "pct": 91.5,
+   "wilson95": [
+    83.4,
+    95.8
+   ]
+  },
+  "scattered": {
+   "k": 31,
+   "n": 54,
+   "pct": 57.4,
+   "wilson95": [
+    44.2,
+    69.7
+   ]
+  },
+  "implied": {
+   "k": 32,
+   "n": 60,
+   "pct": 53.3,
+   "wilson95": [
+    40.9,
+    65.4
+   ]
+  },
+  "questions": 98,
+  "answers": 196
+ }
+}

@@ -1,0 +1,13 @@
+# local settings and secrets
+config.yaml
+.env
+*.env
+# run outputs (experiments write here)
+runs/
+judge_cache/
+__pycache__/
+*.pyc
+.DS_Store
+node_modules/
+*.egg-info/
+.openclaw-local/

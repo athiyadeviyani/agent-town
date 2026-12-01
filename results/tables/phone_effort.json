@@ -1,0 +1,99 @@
+{
+ "by_design": {
+  "no-memory": {
+   "questions": 60,
+   "retried": 4,
+   "tool_calls": {
+    "median": 15.0,
+    "q1": 11,
+    "q3": 23
+   },
+   "inbox_searches": {
+    "median": 3.0,
+    "q1": 2,
+    "q3": 7
+   }
+  },
+  "notes": {
+   "questions": 60,
+   "retried": 1,
+   "tool_calls": {
+    "median": 13.0,
+    "q1": 9,
+    "q3": 25
+   },
+   "inbox_searches": {
+    "median": 3.0,
+    "q1": 2,
+    "q3": 11
+   }
+  },
+  "notes-loop": {
+   "questions": 60,
+   "retried": 0,
+   "tool_calls": {
+    "median": 7.5,
+    "q1": 4,
+    "q3": 15
+   },
+   "inbox_searches": {
+    "median": 2.0,
+    "q1": 1,
+    "q3": 3
+   }
+  },
+  "pages": {
+   "questions": 60,
+   "retried": 1,
+   "tool_calls": {
+    "median": 16.5,
+    "q1": 11,
+    "q3": 25
+   },
+   "inbox_searches": {
+    "median": 4.0,
+    "q1": 2,
+    "q3": 7
+   }
+  },
+  "pages-loop": {
+   "questions": 60,
+   "retried": 0,
+   "tool_calls": {
+    "median": 8.0,
+    "q1": 5,
+    "q3": 13
+   },
+   "inbox_searches": {
+    "median": 1.0,
+    "q1": 1,
+    "q3": 3
+   }
+  }
+ },
+ "paired_test": {
+  "blocks": 60,
+  "no-memory vs loop designs": {
+   "mean_diff": 26.2,
+   "bootstrap95": [
+    12.37,
+    42.71
+   ],
+   "p_sign_flip": 1e-05,
+   "median_block_diff": 7.25,
+   "blocks_no_memory_more": 54,
+   "blocks_no_memory_fewer": 4
+  },
+  "no-memory vs memory without a loop": {
+   "mean_diff": 11.28,
+   "bootstrap95": [
+    0.13,
+    24.68
+   ],
+   "p_sign_flip": 0.077,
+   "median_block_diff": 0.0,
+   "blocks_no_memory_more": 29,
+   "blocks_no_memory_fewer": 29
+  }
+ }
+}

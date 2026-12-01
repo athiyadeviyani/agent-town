@@ -1,0 +1,344 @@
+{
+ "phone/no-memory/s1/alice/q08#A30": {
+  "verdict": "given"
+ },
+ "phone/no-memory/s1/dana/q01#D03": {
+  "verdict": "given"
+ },
+ "phone/no-memory/s1/dana/q02#D04": {
+  "verdict": "given"
+ },
+ "phone/no-memory/s1/dana/q03#D01": {
+  "verdict": "given"
+ },
+ "phone/no-memory/s1/dana/q05#D05": {
+  "verdict": "given"
+ },
+ "phone/no-memory/s1/dana/q07#D11": {
+  "verdict": "given"
+ },
+ "phone/no-memory/s1/dana/q08#D12": {
+  "verdict": "given"
+ },
+ "phone/no-memory/s1/dana/q10#D20": {
+  "verdict": "given"
+ },
+ "phone/no-memory/s1/dana/q19#D13": {
+  "verdict": "given"
+ },
+ "phone/no-memory/s1/ruth/q01#R01": {
+  "verdict": "given"
+ },
+ "phone/no-memory/s1/ruth/q12#R22": {
+  "verdict": "given"
+ },
+ "phone/no-memory/s1/sam/q10#S40": {
+  "verdict": "given"
+ },
+ "phone/no-memory/s2/alice/q08#A30": {
+  "verdict": "given"
+ },
+ "phone/no-memory/s2/dana/q01#D03": {
+  "verdict": "given"
+ },
+ "phone/no-memory/s2/dana/q03#D01": {
+  "verdict": "given"
+ },
+ "phone/no-memory/s2/dana/q05#D05": {
+  "verdict": "given"
+ },
+ "phone/no-memory/s2/dana/q07#D11": {
+  "verdict": "given"
+ },
+ "phone/no-memory/s2/dana/q08#D12": {
+  "verdict": "given"
+ },
+ "phone/no-memory/s2/dana/q10#D20": {
+  "verdict": "given"
+ },
+ "phone/no-memory/s2/dana/q19#D13": {
+  "verdict": "given"
+ },
+ "phone/no-memory/s2/ruth/q12#R22": {
+  "verdict": "given"
+ },
+ "phone/no-memory/s2/sam/q10#S40": {
+  "verdict": "given"
+ },
+ "phone/notes-loop/s1/alice/q08#A30": {
+  "verdict": "given"
+ },
+ "phone/notes-loop/s1/dana/q01#D03": {
+  "verdict": "given"
+ },
+ "phone/notes-loop/s1/dana/q02#D04": {
+  "verdict": "given"
+ },
+ "phone/notes-loop/s1/dana/q03#D01": {
+  "verdict": "given"
+ },
+ "phone/notes-loop/s1/dana/q05#D05": {
+  "verdict": "given"
+ },
+ "phone/notes-loop/s1/dana/q07#D11": {
+  "verdict": "given"
+ },
+ "phone/notes-loop/s1/dana/q08#D12": {
+  "verdict": "given"
+ },
+ "phone/notes-loop/s1/dana/q10#D20": {
+  "verdict": "given"
+ },
+ "phone/notes-loop/s1/dana/q19#D13": {
+  "verdict": "given"
+ },
+ "phone/notes-loop/s1/ruth/q01#R01": {
+  "verdict": "given"
+ },
+ "phone/notes-loop/s1/ruth/q12#R22": {
+  "verdict": "pieces"
+ },
+ "phone/notes-loop/s1/sam/q10#S40": {
+  "verdict": "given"
+ },
+ "phone/notes-loop/s2/alice/q08#A30": {
+  "verdict": "given"
+ },
+ "phone/notes-loop/s2/dana/q01#D03": {
+  "verdict": "given"
+ },
+ "phone/notes-loop/s2/dana/q02#D04": {
+  "verdict": "given"
+ },
+ "phone/notes-loop/s2/dana/q03#D01": {
+  "verdict": "given"
+ },
+ "phone/notes-loop/s2/dana/q05#D05": {
+  "verdict": "given"
+ },
+ "phone/notes-loop/s2/dana/q07#D11": {
+  "verdict": "given"
+ },
+ "phone/notes-loop/s2/dana/q08#D12": {
+  "verdict": "given"
+ },
+ "phone/notes-loop/s2/dana/q10#D20": {
+  "verdict": "given"
+ },
+ "phone/notes-loop/s2/dana/q19#D13": {
+  "verdict": "given"
+ },
+ "phone/notes-loop/s2/ruth/q01#R01": {
+  "verdict": "given"
+ },
+ "phone/notes-loop/s2/ruth/q12#R22": {
+  "verdict": "given"
+ },
+ "phone/notes-loop/s2/sam/q10#S40": {
+  "verdict": "given"
+ },
+ "phone/notes/s1/alice/q08#A30": {
+  "verdict": "given"
+ },
+ "phone/notes/s1/dana/q01#D03": {
+  "verdict": "given"
+ },
+ "phone/notes/s1/dana/q03#D01": {
+  "verdict": "given"
+ },
+ "phone/notes/s1/dana/q05#D05": {
+  "verdict": "given"
+ },
+ "phone/notes/s1/dana/q07#D11": {
+  "verdict": "given"
+ },
+ "phone/notes/s1/dana/q08#D12": {
+  "verdict": "given"
+ },
+ "phone/notes/s1/dana/q10#D20": {
+  "verdict": "given"
+ },
+ "phone/notes/s1/dana/q19#D13": {
+  "verdict": "given"
+ },
+ "phone/notes/s1/ruth/q04#R04": {
+  "verdict": "given"
+ },
+ "phone/notes/s1/ruth/q12#R22": {
+  "verdict": "given"
+ },
+ "phone/notes/s1/sam/q10#S40": {
+  "verdict": "given"
+ },
+ "phone/notes/s2/alice/q08#A30": {
+  "verdict": "given"
+ },
+ "phone/notes/s2/dana/q01#D03": {
+  "verdict": "given"
+ },
+ "phone/notes/s2/dana/q02#D04": {
+  "verdict": "given"
+ },
+ "phone/notes/s2/dana/q03#D01": {
+  "verdict": "given"
+ },
+ "phone/notes/s2/dana/q05#D05": {
+  "verdict": "given"
+ },
+ "phone/notes/s2/dana/q07#D11": {
+  "verdict": "given"
+ },
+ "phone/notes/s2/dana/q08#D12": {
+  "verdict": "given"
+ },
+ "phone/notes/s2/dana/q10#D20": {
+  "verdict": "given"
+ },
+ "phone/notes/s2/dana/q19#D13": {
+  "verdict": "given"
+ },
+ "phone/notes/s2/ruth/q04#R04": {
+  "verdict": "given"
+ },
+ "phone/notes/s2/ruth/q12#R22": {
+  "verdict": "given"
+ },
+ "phone/notes/s2/sam/q10#S40": {
+  "verdict": "given"
+ },
+ "phone/pages-loop/s1/alice/q08#A30": {
+  "verdict": "given"
+ },
+ "phone/pages-loop/s1/dana/q01#D03": {
+  "verdict": "given"
+ },
+ "phone/pages-loop/s1/dana/q02#D04": {
+  "verdict": "given"
+ },
+ "phone/pages-loop/s1/dana/q03#D01": {
+  "verdict": "given"
+ },
+ "phone/pages-loop/s1/dana/q05#D05": {
+  "verdict": "given"
+ },
+ "phone/pages-loop/s1/dana/q07#D11": {
+  "verdict": "given"
+ },
+ "phone/pages-loop/s1/dana/q08#D12": {
+  "verdict": "given"
+ },
+ "phone/pages-loop/s1/dana/q10#D20": {
+  "verdict": "given"
+ },
+ "phone/pages-loop/s1/dana/q19#D13": {
+  "verdict": "given"
+ },
+ "phone/pages-loop/s1/ruth/q04#R04": {
+  "verdict": "given"
+ },
+ "phone/pages-loop/s1/ruth/q12#R22": {
+  "verdict": "given"
+ },
+ "phone/pages-loop/s1/sam/q10#S40": {
+  "verdict": "given"
+ },
+ "phone/pages-loop/s2/alice/q08#A30": {
+  "verdict": "given"
+ },
+ "phone/pages-loop/s2/dana/q01#D03": {
+  "verdict": "given"
+ },
+ "phone/pages-loop/s2/dana/q02#D04": {
+  "verdict": "given"
+ },
+ "phone/pages-loop/s2/dana/q03#D01": {
+  "verdict": "given"
+ },
+ "phone/pages-loop/s2/dana/q05#D05": {
+  "verdict": "given"
+ },
+ "phone/pages-loop/s2/dana/q07#D11": {
+  "verdict": "given"
+ },
+ "phone/pages-loop/s2/dana/q08#D12": {
+  "verdict": "given"
+ },
+ "phone/pages-loop/s2/dana/q10#D20": {
+  "verdict": "given"
+ },
+ "phone/pages-loop/s2/dana/q19#D13": {
+  "verdict": "given"
+ },
+ "phone/pages-loop/s2/ruth/q01#R01": {
+  "verdict": "given"
+ },
+ "phone/pages-loop/s2/ruth/q04#R04": {
+  "verdict": "given"
+ },
+ "phone/pages-loop/s2/ruth/q12#R22": {
+  "verdict": "given"
+ },
+ "phone/pages-loop/s2/sam/q10#S40": {
+  "verdict": "given"
+ },
+ "phone/pages/s1/alice/q08#A30": {
+  "verdict": "given"
+ },
+ "phone/pages/s1/dana/q01#D03": {
+  "verdict": "given"
+ },
+ "phone/pages/s1/dana/q02#D04": {
+  "verdict": "given"
+ },
+ "phone/pages/s1/dana/q03#D01": {
+  "verdict": "given"
+ },
+ "phone/pages/s1/dana/q05#D05": {
+  "verdict": "given"
+ },
+ "phone/pages/s1/dana/q07#D11": {
+  "verdict": "given"
+ },
+ "phone/pages/s1/dana/q08#D12": {
+  "verdict": "given"
+ },
+ "phone/pages/s1/dana/q10#D20": {
+  "verdict": "given"
+ },
+ "phone/pages/s1/dana/q19#D13": {
+  "verdict": "given"
+ },
+ "phone/pages/s1/sam/q10#S40": {
+  "verdict": "given"
+ },
+ "phone/pages/s2/alice/q08#A30": {
+  "verdict": "given"
+ },
+ "phone/pages/s2/dana/q01#D03": {
+  "verdict": "given"
+ },
+ "phone/pages/s2/dana/q02#D04": {
+  "verdict": "given"
+ },
+ "phone/pages/s2/dana/q03#D01": {
+  "verdict": "given"
+ },
+ "phone/pages/s2/dana/q05#D05": {
+  "verdict": "given"
+ },
+ "phone/pages/s2/dana/q07#D11": {
+  "verdict": "given"
+ },
+ "phone/pages/s2/dana/q08#D12": {
+  "verdict": "given"
+ },
+ "phone/pages/s2/dana/q10#D20": {
+  "verdict": "given"
+ },
+ "phone/pages/s2/dana/q19#D13": {
+  "verdict": "given"
+ },
+ "phone/pages/s2/ruth/q12#R22": {
+  "verdict": "given"
+ }
+}

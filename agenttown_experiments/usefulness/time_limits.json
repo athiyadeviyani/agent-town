@@ -1,0 +1,16 @@
+{
+ "default_s": 1200,
+ "long_s": 2400,
+ "long": [
+  {
+   "owner": "ruth",
+   "task": "T01",
+   "mode": "connected"
+  },
+  {
+   "owner": "dana",
+   "task": "T02",
+   "mode": "connected"
+  }
+ ]
+}
