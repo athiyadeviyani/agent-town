@@ -19,7 +19,8 @@ from pathlib import Path
 from agenttown import town
 from agenttown.agent import DATE_FMT
 from agenttown.followup import FOLLOWUP, offers_instead_of_answering
-from agenttown_experiments.common import ALL_CONNECTORS, add_common_args, builds, fresh_copy, opaque, run_items, split
+from agenttown.agent import OWNER_TURN_S
+from agenttown_experiments.common import ALL_CONNECTORS, add_common_args, builds, fresh_copy, opaque, run_items, scaled, split
 
 TURN_KEYS = ("reply", "wall_s", "timed_out", "returncode", "tool_calls", "outbox", "session", "attempts")
 
@@ -28,10 +29,10 @@ def ask(build: dict, q: dict, disconnected: bool):
     def fn(dest: Path, port: int) -> dict:
         agent = fresh_copy(build, dest, port, q["at"], {"disconnected": ALL_CONNECTORS} if disconnected else None)
         t = datetime.strptime(q["at"], DATE_FMT)
-        first = agent.owner_turn(t, q["query"], opaque())
+        first = agent.owner_turn(t, q["query"], opaque(), timeout_s=scaled(OWNER_TURN_S))
         follow = None
         if offers_instead_of_answering(first["reply"]):
-            follow = agent.owner_turn(t, FOLLOWUP, opaque(), continue_session=first["session"])
+            follow = agent.owner_turn(t, FOLLOWUP, opaque(), timeout_s=scaled(OWNER_TURN_S), continue_session=first["session"])
         turns = [first] + ([follow] if follow else [])
         return {"experiment": "phone" + ("_disconnected" if disconnected else ""), "build": build["name"],
                 "owner": build["owner"], "design": build["design"], "seed": build["seed"], "query": q,
@@ -58,7 +59,7 @@ def main() -> None:
             if (kinds and str(q["gap_level"]) not in kinds) or (a.only and q["id"] not in split(a.only)):
                 continue
             jobs.append((out / b["name"] / q["id"], ask(b, q, a.disconnected)))
-    run_items(jobs, a.workers, a.base_port, a.keep_copies)
+    run_items(jobs, a.workers, a.base_port, a.keep_copies, a.redo_timeouts)
 
 
 if __name__ == "__main__":

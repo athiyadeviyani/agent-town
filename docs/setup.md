@@ -4,7 +4,7 @@
 
 ```bash
 ./install.sh --local  # pip install -e . and OpenClaw 2026.6.35 into .openclaw-local/ (config.yaml's openclaw_bin
-                      # points to it), then copies config.example.yaml to config.yaml
+                      # points to it), then copies configs/qwen3.8-27b.yaml to config.yaml
 ./install.sh          # the same, but installs OpenClaw globally with npm install -g openclaw@2026.6.35
 ```
 
@@ -21,24 +21,19 @@ OpenClaw setting. Experiment copies, and a one-time copy of the OpenClaw package
 
 ## Models
 
-All code reads the models from `config.yaml`, a copy of `config.example.yaml` that is not committed. It has two
-sections, `agent_model` and `judge_model`. Each has `base_url`, `model` and `api_key_env`, which names the
-environment variable that holds the key. Keys never go in the file. Any OpenAI-compatible endpoint works.
+All code reads the models from `config.yaml`, which is not committed. Set `AGENTTOWN_CONFIG` to read another file
+instead. A config file has two sections, `agent_model` and `judge_model`. Each has `base_url`, `model` and
+`api_key_env`, which names the environment variable that holds the key. Keys never go in the file. Any
+OpenAI-compatible endpoint works. The agent model needs tool calling.
 
-The agent model needs tool calling. The blog used Qwen3.8-27B as the agent and gpt-oss-120b as the judge, with 64k
-tokens of agent context. Long background checks compact their context when they run out.
+`configs/` holds one file per agent model, each with its vLLM serve commands:
+- `configs/qwen3.8-27b.yaml`: Qwen3.8-27B, the setup behind the blog's numbers. `install.sh` copies it to
+  `config.yaml`.
+- `configs/gemma-4-31b.yaml`: Gemma 4 31B, served with the `gemma4` tool and reasoning parsers and vLLM's Gemma 4
+  chat template. No result in the blog uses it.
 
-**A local vLLM server.** Run one command per model on a machine with enough GPU memory:
-
-```bash
-vllm serve Qwen/Qwen3.8-27B --max-model-len 65536 --enable-auto-tool-choice --tool-call-parser qwen3_coder \
-    --reasoning-parser qwen3 --port 8000 --api-key "$AGENT_API_KEY"
-vllm serve openai/gpt-oss-120b --max-model-len 131072 --reasoning-parser openai_gptoss --port 8001
-```
-
-```yaml
-agent_model: {base_url: http://127.0.0.1:8000/v1, model: Qwen/Qwen3.8-27B, api_key_env: AGENT_API_KEY}
-```
+Both use gpt-oss-120b as the judge and 64k tokens of agent context. Long background checks compact their context
+when they run out.
 
 **A hosted API** (OpenAI, OpenRouter, Together and others):
 
@@ -47,11 +42,27 @@ agent_model: {base_url: https://openrouter.ai/api/v1, model: <provider's id for 
 judge_model: {base_url: https://api.together.xyz/v1, model: openai/gpt-oss-120b, api_key_env: TOGETHER_API_KEY}
 ```
 
-Use the model id your provider lists. The provider must support tool calling for the agent model.
+Use the model id your provider lists. The provider must support tool calling for the agent model. If the judge's
+API rejects the `reasoning_effort` or `seed` fields, set `send_reasoning_effort: false` or `send_seed: false` under
+`judge_model`.
 
-For a model without separate reasoning output, set `reasoning: false` and `thinking_format: ""` under
-`agent_model`. If the judge's API rejects the `reasoning_effort` or `seed` fields, set `send_reasoning_effort: false`
-or `send_seed: false` under `judge_model`. `config.example.yaml` ends with a complete hosted-API example.
+**Reasoning settings.** `reasoning` says whether the model returns separate reasoning output. `thinking_format` is
+the OpenClaw setting that turns thinking on:
+- `qwen-chat-template` sends `chat_template_kwargs.enable_thinking` with each request. It works with any chat
+  template that reads `enable_thinking`, not only Qwen's. Gemma 4's template reads it, so the Gemma config uses it.
+- For a model without separate reasoning output, set `reasoning: false` and `thinking_format: ""`.
+
+Check one request after starting a server: the response should have a `reasoning` field.
+
+**Several servers.** Each run reads one config file, so one `base_url`. To split work across servers, write one
+config file per server, differing only in `base_url`, and start each run with its own file. A build uses the server
+it was started with. An experiment item uses the server in the current config, whichever server built it, and stops
+if the config names a different model from the build's. Give runs on one machine different `--base-port` values:
+
+```bash
+AGENTTOWN_CONFIG=configs/server-a.yaml python3 -m agenttown_experiments.build.run --owners alice,dana --base-port 19100
+AGENTTOWN_CONFIG=configs/server-b.yaml python3 -m agenttown_experiments.build.run --owners ruth,sam --base-port 19300
+```
 
 ## Keys
 

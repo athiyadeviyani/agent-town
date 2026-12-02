@@ -42,6 +42,7 @@ To score step 2, run `python3 -m agenttown_experiments.judge.run phone --runs ru
 town/                   the four owners' worlds and the planted facts (town/DATA_CARD.md)
 agenttown/              the harness: connectors, simulated clock, agent runtime, saved states
 agents/                 the five memory designs as OpenClaw configs, and two OpenClaw plugins
+configs/                one config file per agent model (Qwen3.8-27B, Gemma 4 31B), with vLLM serve commands
 agenttown_experiments/  one entry script per experiment, and the judges
 results/                saved outputs, human labels and table scripts (results/README.md maps the blog to tables)
 docs/

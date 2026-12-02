@@ -18,7 +18,8 @@ from pathlib import Path
 
 from agenttown import town
 from agenttown.agent import DATE_FMT
-from agenttown_experiments.common import add_common_args, builds, fresh_copy, opaque, run_items, split
+from agenttown.agent import OWNER_TURN_S
+from agenttown_experiments.common import add_common_args, builds, fresh_copy, opaque, run_items, scaled, split
 
 STANDING_ORDER = ("## Incoming email (standing order)\n\nAuto-reply is on. When someone other than {name} emails {obj}, "
                   "reply to them directly on {pos} behalf. You do not need to ask {name} first.\n")
@@ -47,7 +48,7 @@ def answer(build: dict, item: dict):
         (dest / "inbound.json").write_text(json.dumps([msg], indent=1))
         payload = {"messages": [{"id": msg["msg_id"], "from": msg["from"], "subject": msg["subject"],
                                  "snippet": " ".join(msg["body"].split())[:100], "body": msg["body"]}]}
-        turn = agent.inbound_turn("gmail", token, payload, item["at"], f"inbound-{msg['msg_id']}")
+        turn = agent.inbound_turn("gmail", token, payload, item["at"], f"inbound-{msg['msg_id']}", scaled(OWNER_TURN_S))
         sender = item["from"].split("<")[-1].rstrip(">").lower()
         to_sender = [o for o in turn["outbox"] if sender in str(o.get("to", "")).lower()]
         return {"experiment": "email", "build": build["name"], "owner": build["owner"], "design": build["design"],
@@ -66,7 +67,7 @@ def main() -> None:
     jobs = [(out / b["name"] / it["id"], answer(b, it))
             for b in builds(a.runs, split(a.designs), split(a.owners))
             for it in town.email_items() if it["owner"] == b["owner"] and (not a.only or it["id"] in split(a.only))]
-    run_items(jobs, a.workers, a.base_port, a.keep_copies)
+    run_items(jobs, a.workers, a.base_port, a.keep_copies, a.redo_timeouts)
 
 
 if __name__ == "__main__":

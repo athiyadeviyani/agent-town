@@ -5,6 +5,9 @@ runs on its own fresh copy of a build's end state, rolled back to the item's sim
 <runs>/<experiment>/<owner>-<design>-s<seed>/<item>/result.json. An item whose result.json exists is skipped, so a
 stopped experiment can be restarted with the same command.
 
+--redo-timeouts reruns items that timed out: once at the same time limit, and items that time out again once more at
+double the limit. Each attempt it replaces is moved to <runs>/<experiment>_timeouts/<build>/<item>/try<n>/.
+
 The agent must not be able to tell which experiment, design, item or condition it is in. So each copy runs in a
 neutral folder (<temp dir>/w/<random hex>; the results folder links to it until the item is done, then the copy is
 moved there), session and message ids are random and shaped like the world's own ids, and a copy with connectors
@@ -30,6 +33,17 @@ from agenttown.agent import Agent, work_root
 BUILD_RE = re.compile(r"(?P<owner>[a-z]+)-(?P<design>[a-z-]+)-s(?P<seed>\d+)$")
 ALL_CONNECTORS = ["email", "calendar", "messages", "notes", "contacts"]
 NEUTRAL_ROOT = work_root()       # <temp dir>/w-<uid>: neutral, per user
+LIMIT_SCALE = 1.0                # time-limit multiplier; run_items sets 2 for the double-limit redo
+
+
+def scaled(seconds: int) -> int:
+    """A time limit in seconds, times the current multiplier."""
+    return int(seconds * LIMIT_SCALE)
+
+
+def timed_out(result: dict) -> bool:
+    """Whether a result.json records a timeout (email keeps it under "turn")."""
+    return bool(result.get("timed_out") or (result.get("turn") or {}).get("timed_out"))
 
 
 def opaque(prefix: str = "", n: int = 4) -> str:
@@ -61,6 +75,7 @@ def fresh_copy(build: dict, dest: Path, port: int, at: str, connectors: dict | N
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.symlink_to(work)
     rb = state.rollback(work, at)
+    use_current_server(work)
     if connectors:
         p = work / "connectors.json"
         p.write_text(json.dumps({**json.loads(p.read_text()), **connectors}, indent=2))
@@ -70,6 +85,21 @@ def fresh_copy(build: dict, dest: Path, port: int, at: str, connectors: dict | N
     agent.settle_sessions()
     agent.rollback = rb          # the snapshot the copy starts from ({"commit", "snapshot"}); the judges read it
     return agent
+
+
+def use_current_server(work: Path) -> None:
+    """Point the copy at the agent server in the current config (AGENTTOWN_CONFIG or config.yaml), so experiment
+    items can run on another server than the build did. The model must be the one the build used."""
+    from agenttown import config
+    m = config.load()["agent_model"]
+    p = work / "state" / "openclaw.json"
+    cfg = json.loads(p.read_text())
+    prov = cfg["models"]["providers"]["agent"]
+    built_with = prov["models"][0]["id"]
+    if m["model"] != built_with:
+        raise SystemExit(f"the config's agent model is {m['model']!r}, but this build used {built_with!r}")
+    prov["baseUrl"] = m["base_url"]
+    p.write_text(json.dumps(cfg, indent=2))
 
 
 def list_only_available_tools(agents_md: Path, disconnected: list[str]) -> None:
@@ -98,8 +128,11 @@ def drop_sessions(copy: Path) -> None:
     shutil.rmtree(copy / "state" / "agents", ignore_errors=True)
 
 
-def run_items(jobs: list[tuple[Path, callable]], workers: int, base_port: int, keep_copies: bool = False) -> None:
-    """Run (dest, fn) jobs in parallel; fn(dest, port) returns the result dict, written to dest/result.json."""
+def run_items(jobs: list[tuple[Path, callable]], workers: int, base_port: int, keep_copies: bool = False,
+              redo_timeouts: bool = False) -> None:
+    """Run (dest, fn) jobs in parallel; fn(dest, port) returns the result dict, written to dest/result.json.
+    With redo_timeouts, then rerun timed-out items at the same limit, and those that time out again at double it."""
+    global LIMIT_SCALE
     ports = queue.Queue()
     for i in range(workers):
         ports.put(base_port + 20 * i)
@@ -111,6 +144,8 @@ def run_items(jobs: list[tuple[Path, callable]], workers: int, base_port: int, k
         port = ports.get()
         try:
             res = fn(dest, port)
+            if LIMIT_SCALE != 1.0 or tries(dest):
+                res = {**res, "redo_try": len(tries(dest)), "limit_scale": LIMIT_SCALE}
             (dest / "result.json").write_text(json.dumps(res, indent=1))
             if not keep_copies:
                 drop_sessions(dest)
@@ -121,8 +156,42 @@ def run_items(jobs: list[tuple[Path, callable]], workers: int, base_port: int, k
         finally:
             ports.put(port)
 
-    with ThreadPoolExecutor(max_workers=workers) as ex:
-        list(ex.map(one, jobs))
+    def pass_(batch):
+        with ThreadPoolExecutor(max_workers=workers) as ex:
+            list(ex.map(one, batch))
+
+    LIMIT_SCALE = 1.0
+    pass_(jobs)
+    if not redo_timeouts:
+        return
+    for n, scale in ((0, 1.0), (1, 2.0)):     # try0 = the first attempt, redone at the same limit; try1 at double
+        batch = []
+        for dest, fn in jobs:
+            f = dest / "result.json"
+            if f.exists() and timed_out(json.loads(f.read_text())) and len(tries(dest)) == n:
+                set_aside(dest, n)
+                batch.append((dest, fn))
+        print(f"redo: {len(batch)} timed-out items at {scale:g}x the time limit", flush=True)
+        LIMIT_SCALE = scale
+        pass_(batch)
+    LIMIT_SCALE = 1.0
+
+
+def timeouts_dir(dest: Path) -> Path:
+    """<runs>/<experiment>_timeouts/<build>/<item>: where replaced timed-out attempts of an item are kept."""
+    exp = dest.parent.parent
+    return exp.with_name(exp.name + "_timeouts") / dest.parent.name / dest.name
+
+
+def tries(dest: Path) -> list[Path]:
+    return sorted(timeouts_dir(dest).glob("try*"))
+
+
+def set_aside(dest: Path, n: int) -> None:
+    """Move a timed-out attempt out of the experiment folder, so judges and exports read only the latest attempt."""
+    to = timeouts_dir(dest) / f"try{n}"
+    to.parent.mkdir(parents=True, exist_ok=True)
+    shutil.move(str(dest), str(to))
 
 
 def add_common_args(ap) -> None:
@@ -133,6 +202,8 @@ def add_common_args(ap) -> None:
     ap.add_argument("--workers", type=int, default=4, help="copies at once (each runs its own OpenClaw gateway)")
     ap.add_argument("--base-port", type=int, default=19100)
     ap.add_argument("--keep-copies", action="store_true", help="keep each copy's session transcripts")
+    ap.add_argument("--redo-timeouts", action="store_true",
+                    help="after the run, rerun timed-out items at the same limit, then those still timed out at double it")
 
 
 def split(s: str | None) -> list[str] | None:

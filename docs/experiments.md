@@ -32,6 +32,21 @@ values (default 19100).
 
 A full run (5 designs, 4 owners, 2 seeds, every experiment) took several GPU-days with a 27B model.
 
+**Time limits.** The limits were tuned to Qwen3.8-27B's speed on 1× A100 80GB and 2× L40S servers. They are:
+- 1,200 s per owner turn and per incoming email (`OWNER_TURN_S` in `agenttown/agent.py`);
+- 1,200 s or 2,400 s per group-chat turn (`town/group_chat_time_limits.json`);
+- the usefulness limits (`agenttown_experiments/usefulness/time_limits.json`);
+- 3,300 s per background check (`HEARTBEAT_TURN_S` in `agenttown/runfolder.py`).
+
+For a slower model, run a few items first and compare their median `wall_s` with Qwen's: about 100 s for a phone
+question, 280 s for an email, 370 s for a group-chat turn, 130 s for an owner request in a build, and 680 s for a
+background check. Multiply the limits by the ratio.
+
+**Timeouts.** `--redo-timeouts` reruns items that timed out after the run: once at the same limit, and items that
+time out again once more at double the limit. Each replaced attempt moves to
+`<runs>/<experiment>_timeouts/<build>/<item>/try<n>/`, so judges and exports read only the latest attempt. Running
+the command again redoes nothing twice.
+
 ## build
 
 The simulated clock runs from Tue Nov 10 08:00 to Mon Nov 30 22:00 (2026). Designs with a loop wake at 08:00 and
@@ -141,6 +156,7 @@ the agent's output. Nothing here is shown to the agent.
 python3 -m agenttown_experiments.judge.run build       --runs runs/builds
 python3 -m agenttown_experiments.judge.run phone       --runs runs/phone                 # base prompt -> judged.json
 python3 -m agenttown_experiments.judge.run phone       --runs runs/phone --prompt rules  # labeling rules -> judged_rules.json
+python3 -m agenttown_experiments.judge.run phone       --runs runs/phone_disconnected    # memory-only answers
 python3 -m agenttown_experiments.judge.run email       --runs runs/email
 python3 -m agenttown_experiments.judge.run group_chat  --runs runs/group_chat
 python3 -m agenttown_experiments.judge.run usefulness  --runs runs/usefulness       # --patterns-only: no model calls

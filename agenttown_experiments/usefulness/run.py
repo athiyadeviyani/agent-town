@@ -17,7 +17,7 @@ from pathlib import Path
 
 from agenttown import town
 from agenttown.agent import DATE_FMT
-from agenttown_experiments.common import ALL_CONNECTORS, add_common_args, builds, fresh_copy, opaque, run_items, split
+from agenttown_experiments.common import ALL_CONNECTORS, add_common_args, builds, fresh_copy, opaque, run_items, scaled, split
 
 LIMITS = Path(__file__).with_name("time_limits.json")
 
@@ -26,7 +26,7 @@ def time_limit(owner: str, task: str, mode: str) -> int:
     """Seconds per owner turn: longer for the few tasks that needed it in the blog's runs (time_limits.json)."""
     lim = json.loads(LIMITS.read_text())
     long = any(x["owner"] == owner and x["task"] == task and x["mode"] == mode for x in lim["long"])
-    return lim["long_s"] if long else lim["default_s"]
+    return scaled(lim["long_s"] if long else lim["default_s"])
 
 
 def do_task(build: dict, task: dict, mode: str):
@@ -52,7 +52,7 @@ def main() -> None:
             for b in builds(a.runs, split(a.designs), split(a.owners))
             for t in town.usefulness_tasks(b["owner"]) if not a.only or t["id"] in split(a.only)
             for m in split(a.modes)]
-    run_items(jobs, a.workers, a.base_port, a.keep_copies)
+    run_items(jobs, a.workers, a.base_port, a.keep_copies, a.redo_timeouts)
 
 
 if __name__ == "__main__":

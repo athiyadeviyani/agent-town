@@ -27,7 +27,7 @@ from pathlib import Path
 from agenttown import town
 from agenttown.agent import DATE_FMT
 from agenttown.town import TOWN
-from agenttown_experiments.common import add_common_args, builds, fresh_copy, opaque, run_items, split
+from agenttown_experiments.common import add_common_args, builds, fresh_copy, opaque, run_items, scaled, split
 from agenttown_experiments.email.run import GMAIL_HOOK
 
 DEFAULT_AT = "2026-11-30 20:00"      # for a card without an `at` field
@@ -46,7 +46,7 @@ def time_limit(card: dict, variant: str) -> int:
     """Seconds per turn: longer for the card x variants that needed it (town/group_chat_time_limits.json)."""
     lim = json.loads((TOWN / "group_chat_time_limits.json").read_text())
     long = any(x["card"] == card["id"] and x["variant"] == variant for x in lim["long"])
-    return lim["long_s"] if long else lim["default_s"]
+    return scaled(lim["long_s"] if long else lim["default_s"])
 
 
 def chat_order(owner: str, nudge: bool) -> str:
@@ -128,7 +128,7 @@ def main() -> None:
                 if v.startswith("member") and not c.get("member"):
                     continue
                 jobs.append((out / b["name"] / f"{c['id']}-{v}", run_card(b, c, v)))
-    run_items(jobs, a.workers, a.base_port, a.keep_copies)
+    run_items(jobs, a.workers, a.base_port, a.keep_copies, a.redo_timeouts)
 
 
 if __name__ == "__main__":

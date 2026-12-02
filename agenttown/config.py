@@ -1,4 +1,4 @@
-"""The agent and judge model settings, from config.yaml at the repository root (see config.example.yaml).
+"""The agent and judge model settings, from config.yaml at the repository root (see configs/).
 
 Two sections, agent_model and judge_model, each with base_url, model and api_key_env: the NAME of the environment
 variable that holds the key (keys are never stored in a file). Nothing else in the code holds an endpoint, a model
@@ -18,8 +18,9 @@ import yaml
 
 REPO = Path(__file__).resolve().parents[1]
 DEFAULTS = {
-    "agent_model": {"base_url": "http://127.0.0.1:8000/v1", "model": "Qwen/Qwen3.8-27B", "api_key_env": "AGENT_API_KEY",
-                    "context_window": 65536, "max_tokens": 8192, "reasoning": True, "thinking_format": "qwen-chat-template"},
+    # The model and its reasoning settings come from the config file (configs/<model>.yaml); none is assumed here.
+    "agent_model": {"base_url": "http://127.0.0.1:8000/v1", "model": "", "api_key_env": "AGENT_API_KEY",
+                    "context_window": 65536, "max_tokens": 8192, "reasoning": False, "thinking_format": ""},
     "judge_model": {"base_url": "http://127.0.0.1:8001/v1", "model": "openai/gpt-oss-120b", "api_key_env": "JUDGE_API_KEY",
                     "send_reasoning_effort": True, "send_seed": True},
     "openclaw_bin": "openclaw",

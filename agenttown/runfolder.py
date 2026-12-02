@@ -105,6 +105,8 @@ def plugins_block(d: dict, run_dir: Path) -> dict:
 
 def openclaw_config(d: dict, run_dir: Path, port: int, token: str, loop_prompt: str) -> dict:
     m = config.load()["agent_model"]
+    if not m["model"]:
+        raise SystemExit("set agent_model.model in config.yaml (copy a file from configs/, or point AGENTTOWN_CONFIG at one)")
     ws = run_dir / "workspace"
     heartbeat = {
         # The harness wakes every background check itself; the scheduled interval is set far out so none fires alone.

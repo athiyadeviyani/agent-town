@@ -8,7 +8,7 @@ set -euo pipefail
 cd "$(dirname "$0")"
 python3 -c 'import sys; sys.exit(0 if sys.version_info >= (3, 10) else "Python 3.10+ is needed")'
 python3 -m pip install -e .
-[ -f config.yaml ] || cp config.example.yaml config.yaml
+[ -f config.yaml ] || cp configs/qwen3.8-27b.yaml config.yaml
 if [ "${1:-}" = "--local" ]; then
   npm install --prefix .openclaw-local openclaw@2026.6.35
   bin="$PWD/.openclaw-local/node_modules/.bin/openclaw"

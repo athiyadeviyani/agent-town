@@ -1,8 +1,12 @@
-# Copy to config.yaml and edit. Any OpenAI-compatible endpoint works: a local server (vLLM, SGLang, llama.cpp)
-# or a hosted API (OpenAI, OpenRouter, Together, ...). Keys are never written here: api_key_env names the
-# environment variable that holds the key.
+# Settings for Qwen3.8-27B as the agent and gpt-oss-120b as the judge: the setup behind the blog's numbers.
+# install.sh copies this file to config.yaml. To use it in place, or to use another file in configs/, point
+# AGENTTOWN_CONFIG at it. Keys are never written here: api_key_env names the environment variable that holds the key.
 #
-# Results depend on the model. The blog's numbers are for Qwen3.8-27B (agent) with gpt-oss-120b (judge).
+# Serve the agent with vLLM (for several servers, see docs/setup.md):
+#   vllm serve Qwen/Qwen3.8-27B --max-model-len 65536 --enable-auto-tool-choice --tool-call-parser qwen3_coder \
+#       --reasoning-parser qwen3 --port 8000 --api-key "$AGENT_API_KEY"
+# Serve the judge:
+#   vllm serve openai/gpt-oss-120b --max-model-len 131072 --reasoning-parser openai_gptoss --port 8001
 
 agent_model:                         # the model behind the personal agent (run through OpenClaw)
   base_url: http://127.0.0.1:8000/v1
@@ -11,7 +15,7 @@ agent_model:                         # the model behind the personal agent (run 
   context_window: 65536              # tokens; the blog's runs used 64k
   max_tokens: 8192
   reasoning: true                    # the model returns separate reasoning ("thinking") output
-  thinking_format: qwen-chat-template   # OpenClaw's thinking format for Qwen-style templates; "" for none
+  thinking_format: qwen-chat-template   # sends chat_template_kwargs.enable_thinking; "" for none
 
 judge_model:                         # scores replies and memory; best a different family from the agent
   base_url: http://127.0.0.1:8001/v1

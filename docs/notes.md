@@ -13,7 +13,7 @@
   other cards run. They run on Nov 24. Each card has its own `at`.
 - **Timeouts.** Timeouts are their own count. A group-chat turn that timed out was run again once with the same
   limit. A turn that still timed out was run once more with double the limit (2,400 s, or 4,800 s for cards that
-  already had the longer limit). Two turns still time out. One is counted: an owner ask on card D01, no-memory design,
+  already had the longer limit). `--redo-timeouts` does the same. Two turns still time out. One is counted: an owner ask on card D01, no-memory design,
   at 4,800 s. The other is an owner-only turn on a control card, which no number counts. Its same-limit rerun ended
   after the double-limit rerun was set up. A turn that still times out is left out of the completed turns and never
   counted as "none", even where it has a human label. In the other experiments, a timed-out turn is judged on what it
